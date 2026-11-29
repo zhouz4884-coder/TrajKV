@@ -1,0 +1,511 @@
+{
+  "schema": "trajkv.round15.public_counts.v1",
+  "status": "ROOT_FINAL_COUNTS_SEALED",
+  "root_final_closed": true,
+  "research_stage_complete": true,
+  "generated_utc": "2026-11-29T13:54:52.113776+00:00",
+  "new_task_answers": 6752,
+  "counting_rule": "Actual closed generation events, once per canonical run directory; historical scored views and auxiliary calls are separate.",
+  "task_answers_by_model": {
+    "InternVL3-8B": 5280,
+    "Qwen2.5-VL-7B-Instruct": 1472
+  },
+  "task_answers_by_model_dataset": {
+    "M1:docvqa": 1000,
+    "M1:infovqa": 1768,
+    "M1:textvqa": 1512,
+    "M1:chartqa": 1000,
+    "M2:infovqa": 736,
+    "M2:textvqa": 736
+  },
+  "selected_unique_raw_directories": 101,
+  "duplicate_run_references_removed": 15,
+  "current_model_method_evaluations": {
+    "M1_C_four_domains500": 2000,
+    "M2_five_methods_two_domains128": 1280
+  },
+  "primary_tables_are_aggregate_views_not_additional_model_calls": true,
+  "retained_task_records": {
+    "directories": 101,
+    "all_listable": true,
+    "total_files": 12335,
+    "total_bytes": 6987959643,
+    "location": "Project data disk on experiment server",
+    "original_records_public": false,
+    "new_raw_download_for_publication": false
+  },
+  "auxiliary_scopes": [
+    {
+      "scope": "LOCAL_READ_COUNTS_v1_scope_specific_counters_NOT_task_QA",
+      "category": "local_read",
+      "recorded_status": "PASS_ACTUAL_C_LOCAL_READ_COUNTS_V2",
+      "numeric_counters": {
+        "source_count": 1,
+        "N": 256,
+        "cases": 16,
+        "paths": 2,
+        "first_probe_calls": 32,
+        "warmup_local_attention_calls": 32,
+        "measured_local_attention_calls": 96,
+        "total_local_attention_calls": 160,
+        "actual_model_forward_events_for_capture": 3,
+        "new_HF_teacher_generations": 0,
+        "canonical_quality_answers": 0
+      }
+    },
+    {
+      "scope": "C_CONTROLLED_COUNTS_v1_scope_specific_counters_NOT_task_QA",
+      "category": "timing",
+      "recorded_status": "PASS_ACTUAL_C_CONTROLLED_V5_COUNTS",
+      "numeric_counters": {
+        "source_count": 8,
+        "total_events": 160,
+        "measured_events": 120,
+        "warmup_events": 40,
+        "native_fixed32_history_construction_forward_events": 256,
+        "measured_conditional_forward_events": 3840,
+        "warmup_conditional_forward_events": 1280,
+        "new_HF_teacher_generations": 0,
+        "canonical_quality_answers": 0
+      }
+    },
+    {
+      "scope": "C_EOS_COUNTS_v1_scope_specific_counters_NOT_task_QA",
+      "category": "lifecycle",
+      "recorded_status": "PASS_ACTUAL_C_EOS_V5_COUNTS",
+      "numeric_counters": {
+        "source_count": 8,
+        "total_groups": 198,
+        "measured_groups": 192,
+        "warmup_groups": 6,
+        "measured_request_replays": 720,
+        "warmup_request_replays": 6,
+        "measured_conditional_forward_events": 3342,
+        "warmup_conditional_forward_events": 18,
+        "new_teacher_generations": 0,
+        "reused_teacher_histories": 64,
+        "reused_teacher_tokens": 293,
+        "new_HF_teacher_generations": 0,
+        "native_EOS_teacher_construction_events": 0,
+        "native_EOS_teacher_construction_tokens": 0,
+        "canonical_quality_answers": 0
+      }
+    },
+    {
+      "scope": "C_EOS_KIVI_GATE_COUNTS_v1_scope_specific_counters_NOT_task_QA",
+      "category": "technical",
+      "recorded_status": "PASS_ACTUAL_C_EOS_KIVI_GATE_COUNTS",
+      "numeric_counters": {
+        "source_count": 8,
+        "conditional_forward_events": 80,
+        "new_teacher_generations": 0,
+        "new_HF_teacher_generations": 0,
+        "canonical_quality_answers": 0
+      }
+    },
+    {
+      "scope": "C_EQUIVALENCE_COUNTS_v1_scope_specific_counters_NOT_task_QA",
+      "category": "technical",
+      "recorded_status": "PASS_ACTUAL_C_EQUIVALENCE_COUNTS",
+      "numeric_counters": {
+        "source_count": 16,
+        "full32_cases": 16,
+        "EOS_fork_cases": 8,
+        "native_fixed32_construction_forward_events": 512,
+        "old_new_full32_conditional_forward_events": 1024,
+        "EOS_fork_conditional_forward_events": 80,
+        "new_teacher_generations": 0,
+        "new_HF_teacher_generations": 0,
+        "canonical_quality_answers": 0
+      }
+    },
+    {
+      "scope": "CE_direction_cal32_full_reference_TF_not_quality",
+      "category": "calibration",
+      "recorded_status": "PASS_CE_DIRECTION32",
+      "numeric_counters": {
+        "source_count": 32,
+        "teacher_forced_case_events": 576,
+        "full_answer_tokens": 97,
+        "total_answer_token_loss_evaluations": 1746,
+        "model_forwards.prefix": 32,
+        "model_forwards.question_suffix": 576,
+        "model_forwards.reference_decode": 1170,
+        "free_quality_answers": 0,
+        "model_backwards": 0
+      }
+    },
+    {
+      "scope": "CE_direction_technical3_full_reference_TF_not_quality",
+      "category": "technical",
+      "recorded_status": "PASS_CE_DIRECTION_TECHNICAL",
+      "numeric_counters": {
+        "source_count": 3,
+        "teacher_forced_case_events": 54,
+        "full_answer_tokens": 9,
+        "total_answer_token_loss_evaluations": 162,
+        "model_forwards.prefix": 3,
+        "model_forwards.question_suffix": 54,
+        "model_forwards.reference_decode": 108,
+        "free_quality_answers": 0,
+        "model_backwards": 0
+      }
+    },
+    {
+      "scope": "KIVI_fork_gate_reuses_existing_EOS_histories_no_new_teacher",
+      "category": "technical",
+      "recorded_status": "PASS_ROUND15_KIVI_FORK_EQUIVALENCE_V4",
+      "numeric_counters": {
+        "source_count": 8,
+        "conditional_forward_events": 80,
+        "performance_teacher_generations": 0,
+        "canonical_quality_answers": 0,
+        "new_quality_answers": 0
+      }
+    },
+    {
+      "scope": "EOS_Q_original_closure_SHA_anchor_only",
+      "category": "lifecycle",
+      "recorded_status": "PASS_ROUND15_LIFECYCLE",
+      "numeric_counters": {}
+    },
+    {
+      "scope": "EOS_Q_actual_measured_warmup_replay_counts_not_teacher_generations",
+      "category": "lifecycle",
+      "recorded_status": "PASS_EOS_Q_LIFECYCLE_COUNTS_CPU_AUDIT",
+      "numeric_counters": {
+        "recorded_groups": 165,
+        "measured_groups": 160,
+        "warmup_groups": 5,
+        "measured_request_replays": 600,
+        "warmup_request_replays": 5,
+        "measured_fixed_history_token_replays": 2785,
+        "warmup_fixed_history_token_replays": 15,
+        "new_quality_answers": 0
+      }
+    },
+    {
+      "scope": "EOS_Q_64_native_EOS_performance_teacher_constructions_counted_once_outside_timing",
+      "category": "teacher",
+      "recorded_status": "PASS_EOS_Q_PERFORMANCE_TEACHER_COUNTS_CPU_AUDIT",
+      "numeric_counters": {
+        "performance_teacher_generations": 64,
+        "history_construction_tokens": 293,
+        "EOS_stopped": 64,
+        "max64_stopped": 0,
+        "canonical_quality_answers": 0,
+        "new_quality_answers": 0
+      }
+    },
+    {
+      "scope": "fresh8_read_gate_actual_case_forward_counts_counted_once",
+      "category": "technical",
+      "recorded_status": "PASS_ACTUAL_FRESH8_READ_GATE_COUNTS",
+      "numeric_counters": {
+        "source_count": 8,
+        "case_count": 24,
+        "old_new_conditional_token_forward_events": 1536,
+        "native_fixed_history_construction_forward_events": 256,
+        "reference_anchor_attention_calls": 2016,
+        "performance_teacher_generations": 0,
+        "canonical_quality_answers": 0,
+        "new_quality_answers": 0
+      }
+    },
+    {
+      "scope": "fresh8_read_gate_original_SHA_anchor_only_numeric_counts_in_standalone_source_free_receipt",
+      "category": "technical",
+      "recorded_status": "PASS_ROUND15_QUIET_EQUIVALENCE",
+      "numeric_counters": {}
+    },
+    {
+      "scope": "actual_CPU3_contract_source57_only_zero_model_forward_and_no_GPU",
+      "category": "CPU_implementation_contract",
+      "recorded_status": "PASS_M2_C_CPU_IMPLEMENTATION_CONTRACT_V1",
+      "numeric_counters": {}
+    },
+    {
+      "scope": "actual60forward_same_input_diagnostic_SHA_anchor_NOT_quality_admission",
+      "category": "diagnostic_evidence",
+      "recorded_status": "OBSERVED_M2_REFERENCE_DIAGNOSTIC_NOT_QUALITY_ADMISSION",
+      "numeric_counters": {}
+    },
+    {
+      "scope": "historical_failed_instrument2_frozen_evidence_expected_FAILURE_NOT_quality_admission_forwards_UNKNOWN",
+      "category": "historical_failed_evidence",
+      "recorded_status": "FAILED_M2_C_INSTRUMENT_V2_PRESERVED",
+      "numeric_counters": {}
+    },
+    {
+      "scope": "current_successful_strict_formal_v3_actual_GPU_gate_SHA_anchor_counts_once_elsewhere",
+      "category": "current_method_admission",
+      "recorded_status": "PASS_REAL_M2_C_TECHNICAL_V1",
+      "numeric_counters": {}
+    },
+    {
+      "scope": "own_fitted_state_C01_calibration_not_task_QA",
+      "category": "calibration",
+      "recorded_status": "PASS_M2_FITTED_CALIBRATION32",
+      "numeric_counters": {
+        "free_answers": 0,
+        "model_forwards.prefix": 32,
+        "model_forwards.suffix": 32,
+        "model_forwards.reference_TF_decode": 56,
+        "reference_TF_tokens": 56,
+        "source_count": 32
+      }
+    },
+    {
+      "scope": "own_teacherKL_f0_fit_not_task_QA",
+      "category": "fit",
+      "recorded_status": "PASS_OWN_M2_F0_FIT_ONLY",
+      "numeric_counters": {
+        "fit_backward_calls": 400,
+        "new_free_task_answers": 0,
+        "parameter_count": 336,
+        "steps": 400,
+        "teacher_counts.image_prefix_forwards": 32,
+        "teacher_counts.teacher_generation_events": 32,
+        "teacher_counts.teacher_tokens": 123,
+        "teacher_counts.teacher_suffix_decode_forwards": 123,
+        "total_model_forwards": 555
+      }
+    },
+    {
+      "scope": "real_CUDA_technical_not_task_QA",
+      "category": "technical",
+      "recorded_status": "PASS_REAL_M2_FITTED_TECHNICAL",
+      "numeric_counters": {
+        "model_prefix_forwards": 2,
+        "new_task_answers": 0,
+        "packed_fixed_token_forwards": 2,
+        "packed_suffix_forwards": 2
+      }
+    },
+    {
+      "scope": "score_blind_input_GT_isolation_freeze_not_QA",
+      "category": "ledger_declared_auxiliary",
+      "recorded_status": "FROZEN_INPUT_GT_POOL128_BEFORE_NEW_PREDICTIONS",
+      "numeric_counters": {
+        "source_count": 256,
+        "calibration_source_count": 32,
+        "global_unique_source_id_count": 256,
+        "global_unique_cluster_count": 256,
+        "global_unique_image_SHA_count": 256,
+        "new_task_answers": 0,
+        "GPU_calls": 0
+      }
+    },
+    {
+      "scope": "calibration_TF_not_QA",
+      "category": "calibration",
+      "recorded_status": "PASS_M2_CALIBRATION32",
+      "numeric_counters": {
+        "free_answers": 0,
+        "model_forwards.prefix": 32,
+        "model_forwards.suffix": 32,
+        "model_forwards.reference_TF_decode": 56,
+        "reference_TF_tokens": 56,
+        "source_count": 32
+      }
+    },
+    {
+      "scope": "execution_equivalence_TF_not_QA",
+      "category": "technical",
+      "recorded_status": "PASS_ROUND15_QUIET_EQUIVALENCE",
+      "numeric_counters": {
+        "exact_case_count": 24,
+        "fixed_history_steps": 32,
+        "native_fixed_history_forwards": 256,
+        "old_new_TF_forwards": 1536,
+        "source_count": 8
+      }
+    },
+    {
+      "scope": "M2_FAILED_V2_preserved_forward_count_UNKNOWN_NOT_ZERO_NOT_current_gate_admission",
+      "category": "failed_attempt_accounting",
+      "recorded_status": "PASS_FROZEN_M2_FAILED_ATTEMPT_ACCOUNTING",
+      "numeric_counters": {
+        "new_quality_answers": 0
+      }
+    },
+    {
+      "scope": "M2_FORMAL_V3_COUNTS_v1_scope_specific_counters_NOT_task_QA",
+      "category": "technical",
+      "recorded_status": "PASS_ACTUAL_M2_FORMAL_V3_ACCOUNTING",
+      "numeric_counters": {
+        "technical_calibration_sources": 3,
+        "model_case_pairs": 6,
+        "outer_model_forward_events": 60,
+        "independent_head_comparisons": 1536,
+        "matched_head_exact": 1536,
+        "synthetic_attention_cases": 192,
+        "new_quality_answers": 0,
+        "model_backwards": 0,
+        "production_source_files": 55,
+        "actual_technical_source_files": 57
+      }
+    },
+    {
+      "scope": "M2_REFERENCE_DIAGNOSTIC_COUNTS_v1_scope_specific_counters_NOT_task_QA",
+      "category": "diagnostic",
+      "recorded_status": "PASS_ACTUAL_M2_REFERENCE_DIAGNOSTIC_ACCOUNTING",
+      "numeric_counters": {
+        "source_cases": 1,
+        "model_replay_paths": 12,
+        "outer_model_forward_events": 60,
+        "conditional_logit_comparisons": 56,
+        "new_quality_answers": 0,
+        "model_backwards": 0
+      }
+    },
+    {
+      "scope": "M2_UNRUN_025_PREPARATION_COUNTS_v1_scope_specific_counters_NOT_task_QA",
+      "category": "unrun_preparation",
+      "recorded_status": "PASS_UNRUN_025_PREPARATION_ACCOUNTING",
+      "numeric_counters": {
+        "actual_GPU_gate_runs": 0,
+        "actual_model_forward_events": 0,
+        "new_quality_answers": 0
+      }
+    },
+    {
+      "scope": "owner_equivalence_TF_not_QA",
+      "category": "technical",
+      "recorded_status": "PASS_ROUND15_QUIET_EQUIVALENCE",
+      "numeric_counters": {
+        "exact_case_count": 24,
+        "source_count": 8
+      }
+    },
+    {
+      "scope": "controlled_fixed_history_timing_NOT_quality_wall_NOT_new_QA",
+      "category": "timing",
+      "recorded_status": "PASS_ROUND15_SPEED_FIXED_HISTORY",
+      "numeric_counters": {
+        "measured_events": 96,
+        "recorded_events": 128,
+        "summary.KIVI.wall_ms.mean": 2174.6834817895433,
+        "summary.KIVI.wall_ms.median": 2026.1804240290076,
+        "summary.KIVI.wall_ms.min": 1669.1024290630594,
+        "summary.KIVI.wall_ms.max": 3213.7946140719578,
+        "summary.KIVI.ttft_ms.mean": 706.8662277354937,
+        "summary.KIVI.ttft_ms.median": 568.3769570314325,
+        "summary.KIVI.ttft_ms.min": 214.48710304684937,
+        "summary.KIVI.ttft_ms.max": 1725.0149729661644,
+        "summary.KIVI.peak_allocated_bytes.mean": 16199963840,
+        "summary.KIVI.peak_allocated_bytes.median": 16207677696.0,
+        "summary.KIVI.peak_allocated_bytes.min": 15956242432,
+        "summary.KIVI.peak_allocated_bytes.max": 16399521792,
+        "summary.KIVI.peak_reserved_bytes.mean": 16519266304,
+        "summary.KIVI.peak_reserved_bytes.median": 16519266304.0,
+        "summary.KIVI.peak_reserved_bytes.min": 16519266304,
+        "summary.KIVI.peak_reserved_bytes.max": 16519266304,
+        "summary.KIVI.complete_visual_owner_bytes.mean": 15859456,
+        "summary.KIVI.complete_visual_owner_bytes.median": 16210944.0,
+        "summary.KIVI.complete_visual_owner_bytes.min": 3557376,
+        "summary.KIVI.complete_visual_owner_bytes.max": 26052608,
+        "summary.KIVI.encode_host_ms_mean": 53.14459732229201,
+        "summary.KIVI.encode_GPU_interval_ms_mean": 53.13609091440836,
+        "summary.FullMixed.wall_ms.mean": 3138.585434751197,
+        "summary.FullMixed.wall_ms.median": 2982.2813370265067,
+        "summary.FullMixed.wall_ms.min": 2626.7130210762843,
+        "summary.FullMixed.wall_ms.max": 4204.419859102927,
+        "summary.FullMixed.ttft_ms.mean": 815.653612172658,
+        "summary.FullMixed.ttft_ms.median": 671.3402689783834,
+        "summary.FullMixed.ttft_ms.min": 318.9842380816117,
+        "summary.FullMixed.ttft_ms.max": 1874.805688043125,
+        "summary.FullMixed.peak_allocated_bytes.mean": 16260104832,
+        "summary.FullMixed.peak_allocated_bytes.median": 16286759424.0,
+        "summary.FullMixed.peak_allocated_bytes.min": 16021387264,
+        "summary.FullMixed.peak_allocated_bytes.max": 16399521792,
+        "summary.FullMixed.peak_reserved_bytes.mean": 16519266304,
+        "summary.FullMixed.peak_reserved_bytes.median": 16519266304.0,
+        "summary.FullMixed.peak_reserved_bytes.min": 16519266304,
+        "summary.FullMixed.peak_reserved_bytes.max": 16519266304,
+        "summary.FullMixed.complete_visual_owner_bytes.mean": 7687797,
+        "summary.FullMixed.complete_visual_owner_bytes.median": 7866805.0,
+        "summary.FullMixed.complete_visual_owner_bytes.min": 1551541,
+        "summary.FullMixed.complete_visual_owner_bytes.max": 12773045,
+        "summary.FullMixed.encode_host_ms_mean": 137.97932379626823,
+        "summary.FullMixed.encode_GPU_interval_ms_mean": 137.96711858113608,
+        "summary.R7high.wall_ms.mean": 2592.921075716731,
+        "summary.R7high.wall_ms.median": 2445.1664019725285,
+        "summary.R7high.wall_ms.min": 2070.236789062619,
+        "summary.R7high.wall_ms.max": 3639.3696520244703,
+        "summary.R7high.ttft_ms.mean": 790.3404586249962,
+        "summary.R7high.ttft_ms.median": 640.7506635296158,
+        "summary.R7high.ttft_ms.min": 273.9422039594501,
+        "summary.R7high.ttft_ms.max": 1821.2038408964872,
+        "summary.R7high.peak_allocated_bytes.mean": 16270840896,
+        "summary.R7high.peak_allocated_bytes.median": 16290879232.0,
+        "summary.R7high.peak_allocated_bytes.min": 16055568896,
+        "summary.R7high.peak_allocated_bytes.max": 16399521792,
+        "summary.R7high.peak_reserved_bytes.mean": 16519266304,
+        "summary.R7high.peak_reserved_bytes.median": 16519266304.0,
+        "summary.R7high.peak_reserved_bytes.min": 16519266304,
+        "summary.R7high.peak_reserved_bytes.max": 16519266304,
+        "summary.R7high.complete_visual_owner_bytes.mean": 8864645,
+        "summary.R7high.complete_visual_owner_bytes.median": 9065989.0,
+        "summary.R7high.complete_visual_owner_bytes.min": 1647109,
+        "summary.R7high.complete_visual_owner_bytes.max": 14837253,
+        "summary.R7high.encode_host_ms_mean": 127.92392526656234,
+        "summary.R7high.encode_GPU_interval_ms_mean": 127.91260560353597,
+        "summary.FP16.wall_ms.mean": 1839.3588777980767,
+        "summary.FP16.wall_ms.median": 1689.5969570614398,
+        "summary.FP16.wall_ms.min": 1339.4479360431433,
+        "summary.FP16.wall_ms.max": 2963.9508329564705,
+        "summary.FP16.ttft_ms.mean": 651.1250394250965,
+        "summary.FP16.ttft_ms.median": 507.07470905035734,
+        "summary.FP16.ttft_ms.min": 152.11034601088613,
+        "summary.FP16.ttft_ms.max": 1759.0075399493799,
+        "summary.FP16.peak_allocated_bytes.mean": 16199963840,
+        "summary.FP16.peak_allocated_bytes.median": 16207677696.0,
+        "summary.FP16.peak_allocated_bytes.min": 15956242432,
+        "summary.FP16.peak_allocated_bytes.max": 16399521792,
+        "summary.FP16.peak_reserved_bytes.mean": 16519266304,
+        "summary.FP16.peak_reserved_bytes.median": 16519266304.0,
+        "summary.FP16.peak_reserved_bytes.min": 16519266304,
+        "summary.FP16.peak_reserved_bytes.max": 16519266304,
+        "summary.FP16.complete_visual_owner_bytes.mean": 78905344,
+        "summary.FP16.complete_visual_owner_bytes.median": 80740352.0,
+        "summary.FP16.complete_visual_owner_bytes.min": 14680064,
+        "summary.FP16.complete_visual_owner_bytes.max": 132120576,
+        "summary.FP16.encode_host_ms_mean": 0.024861335987225175,
+        "summary.FP16.encode_GPU_interval_ms_mean": 0.021491999893138807,
+        "warmup_events": 32
+      }
+    },
+    {
+      "scope": "exact_execution_TF_not_QA",
+      "category": "technical",
+      "recorded_status": "PASS_ROUND15_V2_EXECUTION_EQUIVALENCE",
+      "numeric_counters": {
+        "conditional_full_history_forward_events": 512,
+        "fixed_history_steps": 32,
+        "native_history_construction_forward_events": 64,
+        "quality_answers": 0,
+        "technical_sources": 2
+      }
+    }
+  ],
+  "auxiliary_counting": "Counters have different units; do not sum them as questions or one undifferentiated forward count. Reused teacher histories are not new teacher generations.",
+  "preserved_reference_instrument_failure": {
+    "status": "FAILED_M2_C_INSTRUMENT_V2_PRESERVED",
+    "new_quality_answers": 0,
+    "model_forward_count": null,
+    "count_known": false,
+    "reason": "Old failure writer retained traceback only. New same-input diagnostic reproduced the RMS failure; exact original forward count remains unknown."
+  },
+  "current_production_and_admission": {
+    "M2_production_source_files": 55,
+    "M2_current_technical_instrument_files": 57,
+    "production_code_and_tolerances_unchanged": true,
+    "current_formal_GPU_status": "PASS_REAL_M2_C_TECHNICAL_V1"
+  },
+  "evidence": {
+    "root_scope_seal_sha256": "b933f7d52fc542867810c1281631604ac9f34ab524bb4badd2748a13e0fd3522",
+    "selected_M1_summary_sha256": "9b7140d4cf42f100f101153dccc2a4e90c974f1b11119c19e3237c2f300564fa",
+    "expanded_M2_summary_sha256": "8e9262c12d5e2f5065118059c968eac9c07b1bb6e8887cc75d3d90f26c2b081a"
+  }
+}
