@@ -1,0 +1,32 @@
+{
+  "schema": "trajkv.round19.public_final_method_identity.v1",
+  "status": "FROZEN",
+  "method_identity": "C_final_VID_C_mid_v1",
+  "raw_arm_identity": "C_V_Identity",
+  "model_scope": [
+    "M1_InternVL3_8B",
+    "M2_Qwen2_5_VL_7B"
+  ],
+  "budget_scope": "C-mid compatible full physical owner, actual bit rate depends on N",
+  "definition": {
+    "K": "original centered K; row norm-Half then fK-Half; original G416 WHT and native K residuals",
+    "V": "native V target; Half source mean, WHT G416 normalized row code and per-row Half gain; native-target residuals legally reencoded",
+    "active_V_affine": false,
+    "original_static_ranking_coverage_depth0_and_cap": true,
+    "all_visual_positions_retained": true,
+    "test_question_unavailable_to_encoder": true,
+    "text_KV_original_FP16": true,
+    "calibration": "K inherits original joint336 K2/V1 proxy fit; no112-only retraining performed",
+    "physical_format": "same full storage union and original896B inactive V compatibility slots charged",
+    "codec_bytes": "(4040+18*s)*N+61065; M2 actual native int64 delta +8B",
+    "byte_saving_vs_C_reference": 0,
+    "controlled_speedup_or_training_cost_reduction_claimed": false,
+    "ordinary_V_encoding": "direct native identity; dtype overflow fallback remains exact old identity expression"
+  },
+  "calibration_and_ranking": "Model-specific procedures are fully specified in CALIBRATION_RECIPE.zh.md; all numerical assets and inherited joint proxy calibration remain explicit.",
+  "decision_basis": "Only frozen candidate; both independent NI panels and observed Doc guards passed; clean GPU reproduction passed; all six final-context component contrasts passed original Holm tests.",
+  "original_candidate_freeze_sha256": "6f15390e186f8c0d35d2734d24dd44d3920a514394476bcfe77396fb10ada12d",
+  "actual_final_method_freeze_sha256": "d29b1d5e058e51431c0f906a28a42630fb89cdef9b450f48c66f1fc3067e86ee",
+  "historical_C_reference_points_not_relabelled": true,
+  "public_raw_replay_claimed": false
+}
