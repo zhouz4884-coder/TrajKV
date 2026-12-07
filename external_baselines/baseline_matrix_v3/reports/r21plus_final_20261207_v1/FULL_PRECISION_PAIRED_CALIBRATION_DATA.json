@@ -1,0 +1,279 @@
+{
+  "schema": "trajkv.round21.altcal_Doc_GQA128_known_M1admin109_M2original108_paired.v2",
+  "status": "PASS_R21_ALTCAL_EXACT_DOC_GQA128_PAIRED_DESCRIPTIVE_STATISTICS",
+  "fixture_only": false,
+  "models": {
+    "M1": {
+      "methods": [
+        "C_final_VID_C_mid_v1",
+        "CoreKV-AltCal"
+      ],
+      "joint_source_components": 256,
+      "bootstrap": {
+        "replicates": 20000,
+        "seed": 20261205,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "within_model_parent_image_connected_component",
+        "joint_cluster_count": 256
+      },
+      "domain": [
+        {
+          "dataset": "Doc",
+          "questions": 128,
+          "A_mean_pp": 91.32440476190476,
+          "AltCal_mean_pp": 89.04575892857143,
+          "paired_delta_pp": -2.2786458333333286,
+          "CI95_pp": [
+            -5.256410256410263,
+            0.06459948320413389
+          ],
+          "cost": {
+            "C_final_VID_C_mid_v1": {
+              "pooled_full_owner_bpe": 1.548583984375,
+              "pooled_exact": {
+                "numerator": 6343,
+                "denominator": 4096
+              },
+              "owner_bytes_sum": 1278748800,
+              "elements_sum": 6606028800,
+              "question_prefix_executions": 128,
+              "question_mean_bpe": 1.5486423093445447,
+              "dedup_parent_mean_bpe": 1.5486423093445447,
+              "dedup_parent_status": "verified",
+              "dedup_parent_unavailable_reasons": [],
+              "unique_domain_qualified_parents": 128,
+              "dedup_identity": "(dataset,parent); exact image equality alone is not prefix equality"
+            },
+            "CoreKV-AltCal": {
+              "pooled_full_owner_bpe": 1.548583984375,
+              "pooled_exact": {
+                "numerator": 6343,
+                "denominator": 4096
+              },
+              "owner_bytes_sum": 1278748800,
+              "elements_sum": 6606028800,
+              "question_prefix_executions": 128,
+              "question_mean_bpe": 1.5486423093445447,
+              "dedup_parent_mean_bpe": 1.5486423093445447,
+              "dedup_parent_status": "verified",
+              "dedup_parent_unavailable_reasons": [],
+              "unique_domain_qualified_parents": 128,
+              "dedup_identity": "(dataset,parent); exact image equality alone is not prefix equality"
+            }
+          }
+        },
+        {
+          "dataset": "GQA",
+          "questions": 128,
+          "A_mean_pp": 71.09375,
+          "AltCal_mean_pp": 72.65625,
+          "paired_delta_pp": 1.5625,
+          "CI95_pp": [
+            -2.2222222222222143,
+            5.426356589147289
+          ],
+          "cost": {
+            "C_final_VID_C_mid_v1": {
+              "pooled_full_owner_bpe": 1.5505401421777951,
+              "pooled_exact": {
+                "numerator": 1022513,
+                "denominator": 659456
+              },
+              "owner_bytes_sum": 1177934976,
+              "elements_sum": 6077546496,
+              "question_prefix_executions": 128,
+              "question_mean_bpe": 1.5579643006227455,
+              "dedup_parent_mean_bpe": 1.5579643006227455,
+              "dedup_parent_status": "verified",
+              "dedup_parent_unavailable_reasons": [],
+              "unique_domain_qualified_parents": 128,
+              "dedup_identity": "(dataset,parent); exact image equality alone is not prefix equality"
+            },
+            "CoreKV-AltCal": {
+              "pooled_full_owner_bpe": 1.5505401421777951,
+              "pooled_exact": {
+                "numerator": 1022513,
+                "denominator": 659456
+              },
+              "owner_bytes_sum": 1177934976,
+              "elements_sum": 6077546496,
+              "question_prefix_executions": 128,
+              "question_mean_bpe": 1.5579643006227455,
+              "dedup_parent_mean_bpe": 1.5579643006227455,
+              "dedup_parent_status": "verified",
+              "dedup_parent_unavailable_reasons": [],
+              "unique_domain_qualified_parents": 128,
+              "dedup_identity": "(dataset,parent); exact image equality alone is not prefix equality"
+            }
+          }
+        }
+      ],
+      "Doc_GQA_equal_domain_descriptive_macro": {
+        "domains": [
+          "Doc",
+          "GQA"
+        ],
+        "A_mean_pp": 81.20907738095238,
+        "AltCal_mean_pp": 80.85100446428572,
+        "paired_delta_pp": -0.3580729166666643,
+        "CI95_pp": [
+          -2.686988384800155,
+          1.9318806079472495
+        ],
+        "CI_rule": "direct difference within same joint replicate; never add domain CIs",
+        "CI_crossing_zero_not_equivalence": true
+      }
+    },
+    "M2": {
+      "methods": [
+        "C_final_VID_C_mid_v1",
+        "CoreKV-AltCal"
+      ],
+      "joint_source_components": 256,
+      "bootstrap": {
+        "replicates": 20000,
+        "seed": 20261205,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "within_model_parent_image_connected_component",
+        "joint_cluster_count": 256
+      },
+      "domain": [
+        {
+          "dataset": "Doc",
+          "questions": 128,
+          "A_mean_pp": 91.24427127823867,
+          "AltCal_mean_pp": 92.3312277999778,
+          "paired_delta_pp": 1.0869565217391255,
+          "CI95_pp": [
+            0.0,
+            3.0020703933747517
+          ],
+          "cost": {
+            "C_final_VID_C_mid_v1": {
+              "pooled_full_owner_bpe": 1.563925721998356,
+              "pooled_exact": {
+                "numerator": 222110883,
+                "denominator": 142021376
+              },
+              "owner_bytes_sum": 888443532,
+              "elements_sum": 4544684032,
+              "question_prefix_executions": 128,
+              "question_mean_bpe": 1.5642001994421566,
+              "dedup_parent_mean_bpe": 1.5642001994421566,
+              "dedup_parent_status": "verified",
+              "dedup_parent_unavailable_reasons": [],
+              "unique_domain_qualified_parents": 128,
+              "dedup_identity": "(dataset,parent); exact image equality alone is not prefix equality"
+            },
+            "CoreKV-AltCal": {
+              "pooled_full_owner_bpe": 1.563925721998356,
+              "pooled_exact": {
+                "numerator": 222110883,
+                "denominator": 142021376
+              },
+              "owner_bytes_sum": 888443532,
+              "elements_sum": 4544684032,
+              "question_prefix_executions": 128,
+              "question_mean_bpe": 1.5642001994421566,
+              "dedup_parent_mean_bpe": 1.5642001994421566,
+              "dedup_parent_status": "verified",
+              "dedup_parent_unavailable_reasons": [],
+              "unique_domain_qualified_parents": 128,
+              "dedup_identity": "(dataset,parent); exact image equality alone is not prefix equality"
+            }
+          }
+        },
+        {
+          "dataset": "GQA",
+          "questions": 128,
+          "A_mean_pp": 71.875,
+          "AltCal_mean_pp": 70.3125,
+          "paired_delta_pp": -1.5625,
+          "CI95_pp": [
+            -4.032258064516128,
+            0.0
+          ],
+          "cost": {
+            "C_final_VID_C_mid_v1": {
+              "pooled_full_owner_bpe": 1.685748250937797,
+              "pooled_exact": {
+                "numerator": 60858263,
+                "denominator": 36101632
+              },
+              "owner_bytes_sum": 243433052,
+              "elements_sum": 1155252224,
+              "question_prefix_executions": 128,
+              "question_mean_bpe": 1.700231687373387,
+              "dedup_parent_mean_bpe": 1.700231687373387,
+              "dedup_parent_status": "verified",
+              "dedup_parent_unavailable_reasons": [],
+              "unique_domain_qualified_parents": 128,
+              "dedup_identity": "(dataset,parent); exact image equality alone is not prefix equality"
+            },
+            "CoreKV-AltCal": {
+              "pooled_full_owner_bpe": 1.685748250937797,
+              "pooled_exact": {
+                "numerator": 60858263,
+                "denominator": 36101632
+              },
+              "owner_bytes_sum": 243433052,
+              "elements_sum": 1155252224,
+              "question_prefix_executions": 128,
+              "question_mean_bpe": 1.700231687373387,
+              "dedup_parent_mean_bpe": 1.700231687373387,
+              "dedup_parent_status": "verified",
+              "dedup_parent_unavailable_reasons": [],
+              "unique_domain_qualified_parents": 128,
+              "dedup_identity": "(dataset,parent); exact image equality alone is not prefix equality"
+            }
+          }
+        }
+      ],
+      "Doc_GQA_equal_domain_descriptive_macro": {
+        "domains": [
+          "Doc",
+          "GQA"
+        ],
+        "A_mean_pp": 81.55963563911934,
+        "AltCal_mean_pp": 81.3218638999889,
+        "paired_delta_pp": -0.23777173913043725,
+        "CI95_pp": [
+          -1.6369047619047592,
+          1.0397743864017117
+        ],
+        "CI_rule": "direct difference within same joint replicate; never add domain CIs",
+        "CI_crossing_zero_not_equivalence": true
+      }
+    }
+  },
+  "domains": [
+    "Doc",
+    "GQA"
+  ],
+  "contrast": "CoreKV-AltCal - C_final_VID_C_mid_v1",
+  "macro": "equal Doc/GQA domain question ratios, per same joint source-component draw",
+  "four_domain_macro_claimed": false,
+  "P_value": null,
+  "noninferiority_claimed": false,
+  "search_or_multiple_test_family_added": false,
+  "shared_cross_model_images_not_independent_n": true,
+  "bootstrap_replicates": 20000,
+  "seed": 20261205,
+  "new_answers": 0,
+  "GPU_calls": 0,
+  "figures_generated": 0,
+  "source_lock_commitment": "af558ff3a4d7c9d0e71f467e1c1db16b176ab9d1cd5e9aaf0933b5f308811fdf",
+  "original_scores_recomputed": false,
+  "source_public_sha256": "4aede108fd370d12cfb22e27f0adb354ff77008b471c8fb02243088ea65e3660",
+  "full_source_bindings_remain_server": true
+}

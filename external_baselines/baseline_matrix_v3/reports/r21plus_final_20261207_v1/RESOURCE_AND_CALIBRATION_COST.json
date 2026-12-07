@@ -1,0 +1,708 @@
+{
+  "schema": "trajkv.round21.public.resource_and_calibration_cost.v1",
+  "method_identity": "C_final_VID_C_mid_v1",
+  "method_freeze_sha256": "d29b1d5e058e51431c0f906a28a42630fb89cdef9b450f48c66f1fc3067e86ee",
+  "date": "2026-12-06",
+  "units": {
+    "wall": "seconds",
+    "memory": "bytes",
+    "counts": "actual recorded attempts/returns or explicitly named source/question counts; not independent sample sizes"
+  },
+  "measurement_semantics": {
+    "total_pipeline_wall_s": "Original pipeline perf_counter span including its setup, sequential subprocesses and exports; not active GPU time.",
+    "process_wall_s": "Parent wrapper span around each component subprocess, including process startup/return.",
+    "metrics_wall_s": "Component-local perf_counter span before model/program setup through numeric program and result validation; measured before final event synchronize and receipt write. Distinct from parent process wall.",
+    "cuda_default_stream_event_span_s": "Default-stream elapsed interval including launch/idle gaps; not active-kernel GPU seconds.",
+    "allocator_peak": "Per-component own process CUDA allocator high-water mark after reset; not NVML board/process peak, resident cache cost or simultaneous sum across stages.",
+    "GPU_calls_null": "Missing call-count value for GPU components; not zero GPU usage. M1_targets records zero and runs on CPU.",
+    "original_fit_summary_formal_quality_admitted_false": "Fit-stage status only; separate paired quality evaluation has completed 512 new AltCal answers. That subsequent evaluation is excluded from these calibration timers.",
+    "cross_model_time_comparison": "The M1 and M2 recipes/access roles differ; these uncontrolled actual times are resource disclosure, not a controlled speed comparison.",
+    "null": "Unrecorded or unavailable under this exact scope; not zero and not inferred from another run."
+  },
+  "new_full_recipe_AltCal": {
+    "M1": {
+      "model_name": "InternVL3-8B",
+      "native_dtype": "FP16",
+      "method_alias": "CoreKV-AltCal",
+      "active_K_factors": 112,
+      "aggregate_provenance": {
+        "relative_path": "results/round21/altcal/M1_FULL_ORIGINAL_RECIPE_ADMINFIX_v4_g1/PUBLIC_CALIBRATION_SUMMARY.json",
+        "sha256": "d457863e6dda1fa844611351fe495c1f6d08b32a953bf4782fc2aae74e38d36c",
+        "bytes": 18561,
+        "source_mtime_unix": 1796501055,
+        "source_graph_leaf_count": 109
+      },
+      "fit_complete": {
+        "relative_path": "results/round21/altcal/M1_FULL_ORIGINAL_RECIPE_ADMINFIX_v4_g1/complete.json",
+        "sha256": "3d6462fff6be9dc08fa2f4367134be4deaa7c11238f34ddc982de5c2400ac4ec",
+        "bytes": 17277
+      },
+      "fit_manifest": {
+        "relative_path": "results/round21/altcal/M1_FULL_ORIGINAL_RECIPE_ADMINFIX_v4_g1/manifest.json",
+        "sha256": "5719a15799d9204d10bb91f76578e1c4db52505895d5230d29e25cfb1abdd69b",
+        "bytes": 45377
+      },
+      "original_public_calibration_summary": {
+        "schema": "trajkv.round21.altcal_worker.v1",
+        "status": "PASS_R21_ALTCAL_COMPLETE_ORIGINAL_FULL_RECIPE_NOT_QUALITY_ADMISSION",
+        "model_id": "M1",
+        "method_alias": "CoreKV-AltCal",
+        "new_task_answers": 0,
+        "source_counts": {
+          "factor": 32,
+          "exchange_doc": 4,
+          "exchange_text": 4,
+          "gradient": 16
+        },
+        "question_counts": {
+          "factor": 83,
+          "exchange_doc": 8,
+          "exchange_text": 6,
+          "gradient": 16
+        },
+        "unique_source_union": 36,
+        "unique_image_union": 36,
+        "unique_question_union": 89,
+        "full_joint_parameters": 336,
+        "full_factor_steps": 400,
+        "full_rank_units": 224,
+        "components": [
+          {
+            "stage": "M1_f0",
+            "metrics": {
+              "wall_s": 307.3399755929131,
+              "GPU_calls": null,
+              "formal_task_answers": 0,
+              "references_read": false,
+              "cuda_default_stream_event_span_s": 304.87734375,
+              "cuda_span_scope": "component stream elapsed incl launch/idle gaps; NOT active-kernel GPU seconds",
+              "peak_allocated_bytes": 18757542912,
+              "peak_reserved_bytes": 19000197120,
+              "peak_scope": "own process CUDA allocator; physical NVML board/process peak requires Root monitor"
+            },
+            "counts": {
+              "model_loads": 1,
+              "model_forward_attempts": 973,
+              "native_teacher_prefix_attempts": 83,
+              "model_forward_returns": 973,
+              "native_teacher_prefix_returns": 83,
+              "native_teacher_suffix_or_decode_attempts": 407,
+              "native_teacher_suffix_or_decode_returns": 407,
+              "factor_student_TF_attempts": 400,
+              "factor_student_TF_returns": 400,
+              "backward_attempts": 400,
+              "backward_returns": 400,
+              "optimizer_step_attempts": 400,
+              "optimizer_step_returns": 400,
+              "factor_final_diagnostic_TF_attempts": 83,
+              "factor_final_diagnostic_TF_returns": 83
+            }
+          },
+          {
+            "stage": "M1_gradient",
+            "metrics": {
+              "wall_s": 122.58513169107027,
+              "GPU_calls": null,
+              "formal_task_answers": 0,
+              "references_read": false,
+              "cuda_default_stream_event_span_s": 120.15909375,
+              "cuda_span_scope": "component stream elapsed incl launch/idle gaps; NOT active-kernel GPU seconds",
+              "peak_allocated_bytes": 17259283456,
+              "peak_reserved_bytes": 17607688192,
+              "peak_scope": "own process CUDA allocator; physical NVML board/process peak requires Root monitor"
+            },
+            "counts": {
+              "model_loads": 1,
+              "model_forward_attempts": 115,
+              "gradient_or_exchange_native_and_TF_attempts": 115,
+              "model_forward_returns": 115,
+              "gradient_or_exchange_native_and_TF_returns": 115,
+              "backward_attempts": 16,
+              "backward_returns": 16
+            }
+          },
+          {
+            "stage": "M1_targets",
+            "metrics": {
+              "wall_s": 0.20227248594164848,
+              "GPU_calls": 0,
+              "formal_task_answers": 0,
+              "references_read": true
+            },
+            "counts": null
+          },
+          {
+            "stage": "M1_exchange",
+            "metrics": {
+              "wall_s": 304.8783163030166,
+              "GPU_calls": null,
+              "formal_task_answers": 0,
+              "references_read": true,
+              "cuda_default_stream_event_span_s": 302.84509375,
+              "cuda_span_scope": "component stream elapsed incl launch/idle gaps; NOT active-kernel GPU seconds",
+              "peak_allocated_bytes": 16434295296,
+              "peak_reserved_bytes": 16496197632,
+              "peak_scope": "own process CUDA allocator; physical NVML board/process peak requires Root monitor"
+            },
+            "counts": {
+              "model_loads": 1,
+              "model_forward_attempts": 1199,
+              "gradient_or_exchange_native_and_TF_attempts": 1199,
+              "model_forward_returns": 1199,
+              "gradient_or_exchange_native_and_TF_returns": 1199
+            }
+          }
+        ],
+        "total_pipeline_wall_s": 745.7464841611218,
+        "source_sha256": {
+          "code/round21_altcal_m1_vendor_v1/SOURCE_MANIFEST.json": "37efa3086888b463f309501114cbe8de0d30e6ca7cb6e66e2a9a69efb6a670a7",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/affine_rate_bank.py": "8090240cd1ee5edde07d1252c41f4dfcaa8aebf167a2b7d890d37ae57edcd2c0",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/calibrate_direction_metadata.py": "a10f401071c3124cd2fba24677883f157a04fa032449514bb4272b118ea105db",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/calibrate_gradient_rank_round5.py": "dd7676bf5230e6a7dd4f19b8825649359de6df8f82863860261b6f86b66c774a",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/fast_wht.py": "9dc73998f66d5b7bafc96a5aa3db57974d1ca8e604e432e7539625f104d90ee3",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/fused_learned_direction.py": "0f3b78a14cf62468b2a3ba3a60ece3e37a010eed454ecf82bef5a88f198295b3",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/fused_masked.py": "1c46ceb968e679f9b9c66c79ba9ab92bde61944df431be3928bfd13009f1c8f9",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/fused_postscale.py": "e95d99b1a27562656218338c11bf900b610dc308d2ca1630f1e740a55e4cf135",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/fused_rates.py": "58e036a878966aa6813ffe9c13d64a11f7dbc8c86785d9234517f420e3659b63",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/learned_direction_bank.py": "0ee57d34ba74dd426aecb51e985efe3df50852a5e67b624122789719b7547c40",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/masked_bank.py": "7c313fddfdadc81939235b0a4fd843540961f8841c69d7400101b33a66737d9d",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/metadata_direction_bank.py": "bea958a75c8df84702b20ba32836ae6f4f7ffaae8f6a1024ea6de3c18659ff61",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/quantizers.py": "314bc458c9c2d84579b2a02cb8a45908e0099b613368be40a07669ca5d273e38",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/rate_bank.py": "ef30a5a6f14d5b71c950a9ec12f05c5f1925ee01c6a6cefb3bb384852c587b20",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round6_depth_attention.py": "f96277c726c39f2880e8618525b4bdcbac0049e68e7c4d3e2eb699fa24dfd945",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round6_depth_bank.py": "1d423bf03cdc76c0650776230d6a1093710e9c9fb8ac2cd84974d791aa65c6f7",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round6_depth_codec.py": "333ef93165fd786bc40015f6f8c775ce3de20bb98da26ffa6555c38cba5f12d4",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round7_calibration_targets.py": "27dc5fb3f1a012b33f10a7cccf16dd7e59ee3b044b7a11e7c5a1412fb86a3ba2",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round7_exchange_key.py": "005c807f07c3c9786fa348202704de72a565f849a59d372349c05b004778062d",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round7_exchange_policy.py": "83db6d90b4b23014b79139d134baa682677118a950993246f3465a1f63224174",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round7_key_artifacts.py": "f429aa502dae27b7616e8dfca63ac6d498d16f18d8bf2db4ad674b5039760485",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round7_key_attention.py": "b054e8629083b7685ad9e02289b500008b45fbeadbd2bc48455f91d0b6a728a0",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round7_key_bank.py": "38b6e0ea2486a900e404fa6347c91972198795f8972dc7ab2bf90527fbc1cdc5",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round7_key_codec.py": "80c2c16220097242b25d3f843a3b57569590131c02618e766e35f0f0791ab651",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round7_key_layout.py": "7b9773f65103062dd51c8ccc64d9b5047f88112d951b6eb10e7938f8fc3f5a04",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/session_boundary.py": "cfcfc2c4263cada8672b1084da77b7670990d23c3dd2af2f490e00304f799419",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/textvqa_metric.py": "b1a8e90abbf35e32e1e6c146c36c4a47ad72b71e73011f97cc3729aa1402b4c5",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/bytes.py": "00625b902a29027075c13d64ca9019753e4aa153215aea6f349d25902a848115",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/experiments/bank.py": "f1ab22bf04f592263246bac82c415fd9a2b8c6adb4d813a5b46d056f08987ee5",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/experiments/check_fused_progressive.py": "b7578afafcb4bc522bc0742b99e4ee5ab49307fb120b3475dc553900076dac55",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/experiments/fused_progressive.py": "d0130e31d055f2c2ced6de1cc26a5cbfa99eea0642eb60ce5f4b6c359cd6520c",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/experiments/self_probe.py": "7742694cfd90583202a557fc92cc90ecb1604e24ec63e4827dafa6ea609bc3a7",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/build_p163_theory_derived_wake_gate.py": "21839e323d73320faf3bde6c26d428a2f2aa0c8b51c30189b4bb21935359b7f6",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/build_p167_full_crr_ceiling.py": "1a6831d079623cf0670725e33e7777424b3b51626361af4aa84dc781fa3813c3",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/build_p173_anls_audit.py": "6c11e3f34646e15cb1be80076720a869a03d78154fcb91db20113d5cd7043af3",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/build_p30_e2e_quality_anchor.py": "e835d852d8d7426f80bf39fd8cd9d064a2037c63fdeeba8805a0d0e18eef2313",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/build_p43_cross_model_kv_carry_smoke.py": "cae577a95c7430dc5374f321fafd508d63c3cd30331be56a1e0e5c2c6aac86d7",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/internvl_custom_adapter.py": "41236387ceff3e4a7a274fc96d48054ea1944bece628f0327482213a0311b2ef",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p169_searchable_key_crr.py": "1d5c1529bad68a538b76f6ad4d8d76fd453131aa6e95ba4810ebe665c4bfa3a2",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p16_0_kv_cache_quantizer.py": "4b4b1ad71618a7efd0b9fed4454ef430d9012d5352847912ec440a5c8d4feb5a",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p171_lowbit_shadow.py": "9959a9bbab444d0559ef8b00e8ece3b04649d5de8242a41a9c87e8df80b53ab8",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p176_kivi_codec.py": "1c278ebd1f648170696208ffed89a01e96960c18670610948d742262ad6b7cbb",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p180_multiturn_core.py": "ce14af74525db6066e59c4a7a0c0f8d66fc768c12b00aa9c94b35016f969f4d3",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p184_working_set.py": "6df5e1836c7a4dd0092a5ed53a8e66de1fff831f4a3db1c692f99223e1e51b69",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p185_model_state.py": "437dbb5e9bd34e699ddc1f589834d207248074e214dfa821143781cd4fe3c4af",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p185_segmented_kernel.py": "bf09b996f098aea5027f25de54b50aef78f305225de105d9b8c9343751eb3f64",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p185_single_state.py": "ca4bce75c1e80c0a99eb18451323f2d0c2a07a8c707a3238f1a4e8d5d9114b3c",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p186_packed_state.py": "1226e5309e3ccfcc54ba8c16ae063a685ee100a1359e77bb45d8da5392784041",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p201_refinement.py": "a1b8b84b9dbc655c21ead0bffa032be1ae4af97b5da4768112fe2a6106e58afb",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p202_fused.py": "3389b6689cedee6b50ebba1792f73c1e1bcaa17ceeacf3cb36de4c37002e4bd1",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p202_refinement.py": "292aca3d0f793c164b1d4204af21573cd4092597eb3f25055ded6d879afa04aa",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/relift_packed_dormant.py": "2c74d167a089132e31405a906ae7bd96f8f6471f5913af880ee08a72d97fdd03",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/run_p16_0_b1_vkv_only_qf_smoke.py": "311fa7e50aa1958f065cda982e6f5227c48999410ec61bc829c7359d2c0c5f9a",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/run_p175_modern_replication.py": "599c7cf81251dc093fd6dff1d9350790bbf0e1401f60972bc183b51c5523dd05",
+          "code/round21_altcal_m1_vendor_v1/legacy/third_party/KIVI/quant/new_pack.py": "3f1140b0faff2cb524a3eb684167e403dffd488477b301826497462fd36fe540",
+          "code/round21_altcal_m1_vendor_v1/legacy/third_party/KIVI/LICENSE": "5625d841c93261618cb394196b646e57d4caf804669fb7c7adfb5e64ce5ab964",
+          "code/round21_altcal_m1_vendor_v1/SOURCE_SUPPLEMENT_v1.json": "0b32ee15fb82d6a2915b5cc6d32a3296ac5e1baf5c16256f0165ee62471cd6df",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/sparse_v_residual_attention.py": "74856ef0d428981892bd028043c4859facbda145cdb86402f6b8f45c231efbe2",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/sparse_v_residual_bank.py": "98021ba90bcf1a7e6810e5f1f05544d3bf81fba668a0d520b54293c39be0a8bd",
+          "code/round21_altcal_worker_v1.py": "709b5800a5ec84c04bdfdcedba20bbf6e206d0914b58cd799d6b551267c71f67",
+          "code/round21_altcal_inputs_v1.py": "02c0f811fc2144b667c9207960554b7da50b798aea1ccca87c613400a674f8cc",
+          "code/round14_m2_common_v1.py": "b5cb5b3fdf474935714cbb05398de088a9f5166ce7a39844301050f9c9ae9a24",
+          "code/round14_m2_codec_v1.py": "81f0ba91e695226218d631ce0c1978d5954a92aca783c5b84b68a26b441ec5ee",
+          "code/round14_m2_bank_v1.py": "7a4b6bb77463a7ab3424259653a0162a77607492b5828e393abe9299932c5a77",
+          "code/round14_m2_attention_v1.py": "4c30cac90fd515e48dd03622c69e4e111c869c04e09cd82ad79c5fd6146492b4",
+          "code/round14_m2_dc_v1.py": "ead08da1d5375b85a9de9d27f6342b16d396a1dadf7c78f2e63c2cc989cab47b",
+          "code/round14_m2_dc_selector_v1.py": "8ce7fa42ed87631ddcf79d79bfac7d351b9573a9f1fbde23eaded62709a3d2bc",
+          "code/round14_m2_calibration_v1.py": "6e80e68b0da62c7cedaf5de5188c23f6cc8874e8d4b7025e5b715ca9c20deec3",
+          "code/round14_m2_runner_v1.py": "a8a06edaf22744e312d9f65f3187a3c683ebef3b0590c662d5ece0aac80a56bd",
+          "code/round14_m2_check_v1.py": "636e4eb7f04b537caf98e07647d540b84e9aa4c59cc2b661333ef69810825227",
+          "code/round12_static_codec_v1.py": "ffece79b6e4a61a9c3d473e8e63f681935c4d790f88fc5714da19b950f633417",
+          "code/qwen_protocol.py": "1be51e44c8884fd4787f87de487350e78aeeff6dbffd8efb3dfcd7e7be5099b4",
+          "code/cache_bridge.py": "36b860522276895dd361120d315d745a785fd020cbddbff9e75051e26a907025",
+          "code/attention_bridge.py": "eef35d19dfc04fab12f0b6f9ba618a8b34ed48f4488edd566ea4578fb3311876",
+          "code/model_registry.py": "969b39c1df27b63166f4b783187084022cf8548799a6c08178b8665b54d13c58",
+          "code/evaluate.py": "dbb556d87827c146e596b1e01de6c58a7a8b08f788c4c13d18129f4b1f13f75c",
+          "code/ownership.py": "8443adca9e991663e42da6eff0609b54eb7ef0b13fee8ac09f4e12d1894a8456",
+          "code/dataset_registry.py": "4aaf39f4d0725080e66a926754ba50c33247f115253c36e55433805d79bf0983",
+          "code/round14_m2_check_v2.py": "b15f73f60c44fc00994b261ee43931827f16959039c14c71b266e36bca4be4dd",
+          "code/round15_m2_common_v1.py": "84d808e1644a557ac9fac9ba2788eeb02321070457f750c6af82236bfe7bed1a",
+          "code/round15_m2_check_v1.py": "4316a19ebf3e8dbfb67e659079928979d2574cad6df7ee280cd63df22c5f0aa0",
+          "code/round15_m2_calibration_v1.py": "c2b110b899ecb30449a53c7eac93ecaaf028b2d37311d39ab31eb29f22f25ba1",
+          "code/round15_m2_runner_v1.py": "b9c071884ac8ac392b9dd366dea3a01e5299f910045272dbf1d30b1239776549",
+          "code/round15_m2_attention_v2.py": "9e6882d416d6289fda49d0e0732237094ce19c99850e426b33f5f49014a09ad8",
+          "code/round15_m2_bank_v2.py": "4eede20c57d0a41a8041e8829ac356f99d5415ed172a9992b49a067b06c0e9c1",
+          "code/round15_m2_dc_v2.py": "e444d4f2320b137bcc91067f349a73177865ced4f18e444f0023589326b31df8",
+          "code/round15_m2_common_v2.py": "958f6d59539e503c71736a483f1a935dffd025c5712a0daa0427b82c5264db0e",
+          "code/round15_m2_check_v2.py": "dfd7a1c8465b8a6b941b3bafa3b9139571032a60ac4d27dc0ac49bda63a7572f",
+          "code/round15_m2_calibration_v2.py": "9ab06cb66611c56afb948f524a25f775cfd310685a370036a6fea1fb259c9695",
+          "code/round15_m2_runner_v2.py": "e0b8617f73f58e53a7e688910d11c4db9210fb0013347e700603f88635d6b7e4",
+          "code/round15_m2_fitted_bank_v1.py": "09437ddb89313cef2630a2b5bff4adced8836678e67bb17debcdf72f6ae33309",
+          "code/round15_m2_fit_f0_v1.py": "6aeda7a178ea0cd764da3eba30bf413ee36348302bd4de6b6360199d17e122e1",
+          "code/round15_m2_fitted_common_v1.py": "63a726280001b99f1e9de0e7fcbe372d58a30404980ecfc2d1c6e3aea70f27c4",
+          "code/round15_m2_fitted_check_v1.py": "18048f0d0564ff52d2abfc5d31d8981ccacaa551ad774b928a6385e230004ef2",
+          "code/round15_m2_fitted_calibration_v1.py": "6c338b393e19afdbd1ae8eb5fa1d8c1a07a2d3dd419227750928f7b267213929",
+          "code/round15_m2_fitted_runner_v1.py": "462e994cd58f6fa05d0186aaea1355585d3f33e1ecb25aaeea7442181fae2507",
+          "code/round15_m2_grad_cache_v1.py": "646680e01e14282c892516db0851fedef9821f24dfa564f9e602e8d847fb8869",
+          "code/round15_m2_fit_f0_v2.py": "0ed82b4a026ff1441e6c5b60b888f944d805c4a03f18f5180e754a8ea8d62bb4",
+          "code/round15_m2_fitted_common_v2.py": "428dd8f153d9cafec862bacd1918e98af6a1041ba085ba9f156146426cf5f39e",
+          "code/round15_m2_fitted_check_v2.py": "bc17d8085d017bf4bfa1474d003248c31db7479244bdd7e9ca516aa8652121d1",
+          "code/round15_m2_fitted_calibration_v2.py": "7799bc9f5fa388c3c6ce26d59b9ef47ebbb0ec95fcb80d38de385115905b06da",
+          "code/round15_m2_fitted_runner_v2.py": "83f93eee30e101e64edf122692003a4017224266d6e6c17a31e834e9e5e94120",
+          "code/round15_m2_admission_v1.py": "3b6fb9c377cb1d15716b2be4cf8af04f2fca764885ae5d06af2af4eb90145b44",
+          "code/round15_m2_fit_f0_v3.py": "4ff8c15697ad5d2c70653003447282d54ff80e529f79d2174f0f6c93a9b015fe",
+          "code/round15_m2_fitted_common_v3.py": "98707cc89c703a5c83e93353341fb6767a3917aaaaf2c536b0c51f8ffcb39cb8",
+          "code/round15_m2_fitted_check_v3.py": "a57e4aed4525c802e5ecd7896491490d76c6f4a48e069780801c4968225e1516",
+          "code/round15_m2_fitted_calibration_v3.py": "08743554c5ba75bd832a8772cf25e2c7a57a9895c530e75d3560a86c660e9c92",
+          "code/round15_m2_fitted_runner_v3.py": "5d4b5e851889d744c30601ab59326e9e8f8762f301a0e3f0b444e306405d3b80",
+          "code/round21_altcal_worker_v2.py": "bc684f11fa9cc4f1f62a6ebcd397e7d3e3080b4c45f9f902eb0157d08eac113a"
+        },
+        "registry_sha256": "6992447c66a1135147b2f4c478c4fd756f5e8b64b3e0fe10cadf8ad84fd8f75e",
+        "native_model_precheck_sha256": "e3b12a8b570c6b7936dba0bd63f5aeb8c871a76036e31268495277f7c6d452f5",
+        "reference_locks": [
+          {
+            "sha256": "04aec6e232e4cd596f462ae3bfc82b54ab89b7ba53e8f13153556dc37aea338b",
+            "bytes": 1042
+          },
+          {
+            "sha256": "f4296f502f0b39dbcf4b1287d06820953c49f98128ff08332aac8a0315b1ba78",
+            "bytes": 1607
+          }
+        ],
+        "frozen_C_final_mid_replaced": false,
+        "formal_quality_admitted": false,
+        "actual_launch_is_Root_responsibility": true,
+        "execution_variant": "M1_LEGACY_PATHS_4TUPLE_ADMIN_FIX_v2",
+        "execution_worker": "code/round21_altcal_worker_v2.py",
+        "legacy_worker_sha256": "709b5800a5ec84c04bdfdcedba20bbf6e206d0914b58cd799d6b551267c71f67",
+        "numeric_components_unchanged": true
+      },
+      "component_process_wrappers": [
+        {
+          "stage": "M1_f0",
+          "process_wall_s": 314.10704188607633,
+          "receipt": {
+            "relative_path": "results/round21/altcal/M1_FULL_ORIGINAL_RECIPE_ADMINFIX_v4_g1/private/components/M1_f0_receipt.json",
+            "sha256": "e3d3ccba5f01f6a7b41970193f4d2bf5083614979e86f065848ef37a93a74457"
+          }
+        },
+        {
+          "stage": "M1_gradient",
+          "process_wall_s": 124.03717477992177,
+          "receipt": {
+            "relative_path": "results/round21/altcal/M1_FULL_ORIGINAL_RECIPE_ADMINFIX_v4_g1/private/components/M1_gradient_receipt.json",
+            "sha256": "8635b5572f766515ed7a00bbb186928d9235db8ab50fef4dae443bcd4fecb551"
+          }
+        },
+        {
+          "stage": "M1_targets",
+          "process_wall_s": 0.4506159939337522,
+          "receipt": {
+            "relative_path": "results/round21/altcal/M1_FULL_ORIGINAL_RECIPE_ADMINFIX_v4_g1/private/components/M1_targets_receipt.json",
+            "sha256": "43cc288b9fb99a3e1ca0d013342731fea26d3dc19e20bb7c3759433ee9823fcf"
+          }
+        },
+        {
+          "stage": "M1_exchange",
+          "process_wall_s": 306.82309058797546,
+          "receipt": {
+            "relative_path": "results/round21/altcal/M1_FULL_ORIGINAL_RECIPE_ADMINFIX_v4_g1/private/components/M1_exchange_receipt.json",
+            "sha256": "c6034ad34bb9e221b8b0175e6edf3687c18ce3ffda3ccd8f19f209ba5c38988c"
+          }
+        }
+      ],
+      "unrecorded_fields": {
+        "teacher_generated_tokens_actual": null,
+        "active_kernel_GPU_hours": null,
+        "reserved_GPU_hours": null,
+        "physical_NVML_board_peak_bytes": null,
+        "physical_NVML_process_peak_bytes": null,
+        "formal_quality_512_answer_generation_and_scoring_wall_s": null
+      },
+      "cost_scope": "Calibration plus ranking pipeline only; excludes subsequent formal quality answers and scoring. Original per-component metrics/counts are preserved without filling missing values.",
+      "ranking_timing": {
+        "single_unified_ranking_region_wall_s": null,
+        "scope": "M1 has separately timed gradient, targets and exchange components; no single timer for their full combined ranking region."
+      }
+    },
+    "M2": {
+      "model_name": "Qwen2.5-VL-7B",
+      "native_dtype": "FP16",
+      "method_alias": "CoreKV-AltCal",
+      "active_K_factors": 112,
+      "aggregate_provenance": {
+        "relative_path": "results/round21/altcal/M2_FULL_ORIGINAL_RECIPE_NEW_SOURCE_v3_g1/PUBLIC_CALIBRATION_SUMMARY.json",
+        "sha256": "ed86af977376888df4400e7f3f8ecdb206ce5fac369246c48da5cae4a39b2cd7",
+        "bytes": 17560,
+        "source_mtime_unix": 1796495561,
+        "source_graph_leaf_count": 108
+      },
+      "fit_complete": {
+        "relative_path": "results/round21/altcal/M2_FULL_ORIGINAL_RECIPE_NEW_SOURCE_v3_g1/complete.json",
+        "sha256": "8fdc134bb8739d0fa8772bbb968fff0850c85ffccb0b52823ffa640d33efa4ca",
+        "bytes": 16262
+      },
+      "fit_manifest": {
+        "relative_path": "results/round21/altcal/M2_FULL_ORIGINAL_RECIPE_NEW_SOURCE_v3_g1/manifest.json",
+        "sha256": "059ed0d991db64339d2e3ad2d9655d10c34e5d9c503285dda8dbb0394e834222",
+        "bytes": 42391
+      },
+      "original_public_calibration_summary": {
+        "schema": "trajkv.round21.altcal_worker.v1",
+        "status": "PASS_R21_ALTCAL_COMPLETE_ORIGINAL_FULL_RECIPE_NOT_QUALITY_ADMISSION",
+        "model_id": "M2",
+        "method_alias": "CoreKV-AltCal",
+        "new_task_answers": 0,
+        "source_counts": {
+          "factor": 32
+        },
+        "question_counts": {
+          "factor": 32
+        },
+        "unique_source_union": 32,
+        "unique_image_union": 32,
+        "unique_question_union": 32,
+        "full_joint_parameters": 336,
+        "full_factor_steps": 400,
+        "full_rank_units": 224,
+        "components": [
+          {
+            "stage": "M2_f0",
+            "metrics": {
+              "wall_s": 398.7488343119621,
+              "GPU_calls": null,
+              "formal_task_answers": 0,
+              "references_read": false,
+              "cuda_default_stream_event_span_s": 395.0099375,
+              "cuda_span_scope": "component stream elapsed incl launch/idle gaps; NOT active-kernel GPU seconds",
+              "peak_allocated_bytes": 18343797760,
+              "peak_reserved_bytes": 18448646144,
+              "peak_scope": "own process CUDA allocator; physical NVML board/process peak requires Root monitor"
+            },
+            "counts": {
+              "model_loads": 1,
+              "model_forward_attempts": 573,
+              "native_teacher_prefix_attempts": 173,
+              "model_forward_returns": 573,
+              "native_teacher_prefix_returns": 173,
+              "factor_student_TF_attempts": 400,
+              "factor_student_TF_returns": 400,
+              "backward_attempts": 400,
+              "backward_returns": 400,
+              "optimizer_step_attempts": 400,
+              "optimizer_step_returns": 400
+            }
+          },
+          {
+            "stage": "M2_technical",
+            "metrics": {
+              "wall_s": 86.96718706516549,
+              "GPU_calls": null,
+              "formal_task_answers": 0,
+              "references_read": false,
+              "cuda_default_stream_event_span_s": 82.6998203125,
+              "cuda_span_scope": "component stream elapsed incl launch/idle gaps; NOT active-kernel GPU seconds",
+              "peak_allocated_bytes": 16883887616,
+              "peak_reserved_bytes": 17144217600,
+              "peak_scope": "own process CUDA allocator; physical NVML board/process peak requires Root monitor"
+            },
+            "counts": {
+              "model_loads": 1,
+              "model_forward_attempts": 6,
+              "new_fitted_technical_forward_attempts": 6,
+              "model_forward_returns": 6,
+              "new_fitted_technical_forward_returns": 6
+            }
+          },
+          {
+            "stage": "M2_rank",
+            "metrics": {
+              "wall_s": 147.64194882893935,
+              "GPU_calls": null,
+              "formal_task_answers": 0,
+              "references_read": true,
+              "cuda_default_stream_event_span_s": 145.15915625,
+              "cuda_span_scope": "component stream elapsed incl launch/idle gaps; NOT active-kernel GPU seconds",
+              "peak_allocated_bytes": 16889262080,
+              "peak_reserved_bytes": 17173577728,
+              "peak_scope": "own process CUDA allocator; physical NVML board/process peak requires Root monitor"
+            },
+            "counts": {
+              "model_loads": 1,
+              "model_forward_attempts": 123,
+              "rank_native_prefix_attempts": 32,
+              "model_forward_returns": 123,
+              "rank_native_prefix_returns": 32,
+              "rank_student_suffix_attempts": 32,
+              "rank_student_suffix_returns": 32,
+              "rank_reference_TF_attempts": 59,
+              "rank_reference_TF_returns": 59
+            }
+          }
+        ],
+        "total_pipeline_wall_s": 639.8586443590466,
+        "source_sha256": {
+          "code/round21_altcal_m1_vendor_v1/SOURCE_MANIFEST.json": "37efa3086888b463f309501114cbe8de0d30e6ca7cb6e66e2a9a69efb6a670a7",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/affine_rate_bank.py": "8090240cd1ee5edde07d1252c41f4dfcaa8aebf167a2b7d890d37ae57edcd2c0",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/calibrate_direction_metadata.py": "a10f401071c3124cd2fba24677883f157a04fa032449514bb4272b118ea105db",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/calibrate_gradient_rank_round5.py": "dd7676bf5230e6a7dd4f19b8825649359de6df8f82863860261b6f86b66c774a",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/fast_wht.py": "9dc73998f66d5b7bafc96a5aa3db57974d1ca8e604e432e7539625f104d90ee3",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/fused_learned_direction.py": "0f3b78a14cf62468b2a3ba3a60ece3e37a010eed454ecf82bef5a88f198295b3",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/fused_masked.py": "1c46ceb968e679f9b9c66c79ba9ab92bde61944df431be3928bfd13009f1c8f9",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/fused_postscale.py": "e95d99b1a27562656218338c11bf900b610dc308d2ca1630f1e740a55e4cf135",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/fused_rates.py": "58e036a878966aa6813ffe9c13d64a11f7dbc8c86785d9234517f420e3659b63",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/learned_direction_bank.py": "0ee57d34ba74dd426aecb51e985efe3df50852a5e67b624122789719b7547c40",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/masked_bank.py": "7c313fddfdadc81939235b0a4fd843540961f8841c69d7400101b33a66737d9d",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/metadata_direction_bank.py": "bea958a75c8df84702b20ba32836ae6f4f7ffaae8f6a1024ea6de3c18659ff61",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/quantizers.py": "314bc458c9c2d84579b2a02cb8a45908e0099b613368be40a07669ca5d273e38",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/rate_bank.py": "ef30a5a6f14d5b71c950a9ec12f05c5f1925ee01c6a6cefb3bb384852c587b20",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round6_depth_attention.py": "f96277c726c39f2880e8618525b4bdcbac0049e68e7c4d3e2eb699fa24dfd945",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round6_depth_bank.py": "1d423bf03cdc76c0650776230d6a1093710e9c9fb8ac2cd84974d791aa65c6f7",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round6_depth_codec.py": "333ef93165fd786bc40015f6f8c775ce3de20bb98da26ffa6555c38cba5f12d4",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round7_calibration_targets.py": "27dc5fb3f1a012b33f10a7cccf16dd7e59ee3b044b7a11e7c5a1412fb86a3ba2",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round7_exchange_key.py": "005c807f07c3c9786fa348202704de72a565f849a59d372349c05b004778062d",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round7_exchange_policy.py": "83db6d90b4b23014b79139d134baa682677118a950993246f3465a1f63224174",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round7_key_artifacts.py": "f429aa502dae27b7616e8dfca63ac6d498d16f18d8bf2db4ad674b5039760485",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round7_key_attention.py": "b054e8629083b7685ad9e02289b500008b45fbeadbd2bc48455f91d0b6a728a0",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round7_key_bank.py": "38b6e0ea2486a900e404fa6347c91972198795f8972dc7ab2bf90527fbc1cdc5",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round7_key_codec.py": "80c2c16220097242b25d3f843a3b57569590131c02618e766e35f0f0791ab651",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/round7_key_layout.py": "7b9773f65103062dd51c8ccc64d9b5047f88112d951b6eb10e7938f8fc3f5a04",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/session_boundary.py": "cfcfc2c4263cada8672b1084da77b7670990d23c3dd2af2f490e00304f799419",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/textvqa_metric.py": "b1a8e90abbf35e32e1e6c146c36c4a47ad72b71e73011f97cc3729aa1402b4c5",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/bytes.py": "00625b902a29027075c13d64ca9019753e4aa153215aea6f349d25902a848115",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/experiments/bank.py": "f1ab22bf04f592263246bac82c415fd9a2b8c6adb4d813a5b46d056f08987ee5",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/experiments/check_fused_progressive.py": "b7578afafcb4bc522bc0742b99e4ee5ab49307fb120b3475dc553900076dac55",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/experiments/fused_progressive.py": "d0130e31d055f2c2ced6de1cc26a5cbfa99eea0642eb60ce5f4b6c359cd6520c",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/experiments/self_probe.py": "7742694cfd90583202a557fc92cc90ecb1604e24ec63e4827dafa6ea609bc3a7",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/build_p163_theory_derived_wake_gate.py": "21839e323d73320faf3bde6c26d428a2f2aa0c8b51c30189b4bb21935359b7f6",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/build_p167_full_crr_ceiling.py": "1a6831d079623cf0670725e33e7777424b3b51626361af4aa84dc781fa3813c3",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/build_p173_anls_audit.py": "6c11e3f34646e15cb1be80076720a869a03d78154fcb91db20113d5cd7043af3",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/build_p30_e2e_quality_anchor.py": "e835d852d8d7426f80bf39fd8cd9d064a2037c63fdeeba8805a0d0e18eef2313",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/build_p43_cross_model_kv_carry_smoke.py": "cae577a95c7430dc5374f321fafd508d63c3cd30331be56a1e0e5c2c6aac86d7",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/internvl_custom_adapter.py": "41236387ceff3e4a7a274fc96d48054ea1944bece628f0327482213a0311b2ef",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p169_searchable_key_crr.py": "1d5c1529bad68a538b76f6ad4d8d76fd453131aa6e95ba4810ebe665c4bfa3a2",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p16_0_kv_cache_quantizer.py": "4b4b1ad71618a7efd0b9fed4454ef430d9012d5352847912ec440a5c8d4feb5a",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p171_lowbit_shadow.py": "9959a9bbab444d0559ef8b00e8ece3b04649d5de8242a41a9c87e8df80b53ab8",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p176_kivi_codec.py": "1c278ebd1f648170696208ffed89a01e96960c18670610948d742262ad6b7cbb",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p180_multiturn_core.py": "ce14af74525db6066e59c4a7a0c0f8d66fc768c12b00aa9c94b35016f969f4d3",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p184_working_set.py": "6df5e1836c7a4dd0092a5ed53a8e66de1fff831f4a3db1c692f99223e1e51b69",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p185_model_state.py": "437dbb5e9bd34e699ddc1f589834d207248074e214dfa821143781cd4fe3c4af",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p185_segmented_kernel.py": "bf09b996f098aea5027f25de54b50aef78f305225de105d9b8c9343751eb3f64",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p185_single_state.py": "ca4bce75c1e80c0a99eb18451323f2d0c2a07a8c707a3238f1a4e8d5d9114b3c",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p186_packed_state.py": "1226e5309e3ccfcc54ba8c16ae063a685ee100a1359e77bb45d8da5392784041",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p201_refinement.py": "a1b8b84b9dbc655c21ead0bffa032be1ae4af97b5da4768112fe2a6106e58afb",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p202_fused.py": "3389b6689cedee6b50ebba1792f73c1e1bcaa17ceeacf3cb36de4c37002e4bd1",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/p202_refinement.py": "292aca3d0f793c164b1d4204af21573cd4092597eb3f25055ded6d879afa04aa",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/relift_packed_dormant.py": "2c74d167a089132e31405a906ae7bd96f8f6471f5913af880ee08a72d97fdd03",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/run_p16_0_b1_vkv_only_qf_smoke.py": "311fa7e50aa1958f065cda982e6f5227c48999410ec61bc829c7359d2c0c5f9a",
+          "code/round21_altcal_m1_vendor_v1/legacy/scripts/run_p175_modern_replication.py": "599c7cf81251dc093fd6dff1d9350790bbf0e1401f60972bc183b51c5523dd05",
+          "code/round21_altcal_m1_vendor_v1/legacy/third_party/KIVI/quant/new_pack.py": "3f1140b0faff2cb524a3eb684167e403dffd488477b301826497462fd36fe540",
+          "code/round21_altcal_m1_vendor_v1/legacy/third_party/KIVI/LICENSE": "5625d841c93261618cb394196b646e57d4caf804669fb7c7adfb5e64ce5ab964",
+          "code/round21_altcal_m1_vendor_v1/SOURCE_SUPPLEMENT_v1.json": "0b32ee15fb82d6a2915b5cc6d32a3296ac5e1baf5c16256f0165ee62471cd6df",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/sparse_v_residual_attention.py": "74856ef0d428981892bd028043c4859facbda145cdb86402f6b8f45c231efbe2",
+          "code/round21_altcal_m1_vendor_v1/TrajKV/code/a2/sparse_v_residual_bank.py": "98021ba90bcf1a7e6810e5f1f05544d3bf81fba668a0d520b54293c39be0a8bd",
+          "code/round21_altcal_worker_v1.py": "709b5800a5ec84c04bdfdcedba20bbf6e206d0914b58cd799d6b551267c71f67",
+          "code/round21_altcal_inputs_v1.py": "02c0f811fc2144b667c9207960554b7da50b798aea1ccca87c613400a674f8cc",
+          "code/round14_m2_common_v1.py": "b5cb5b3fdf474935714cbb05398de088a9f5166ce7a39844301050f9c9ae9a24",
+          "code/round14_m2_codec_v1.py": "81f0ba91e695226218d631ce0c1978d5954a92aca783c5b84b68a26b441ec5ee",
+          "code/round14_m2_bank_v1.py": "7a4b6bb77463a7ab3424259653a0162a77607492b5828e393abe9299932c5a77",
+          "code/round14_m2_attention_v1.py": "4c30cac90fd515e48dd03622c69e4e111c869c04e09cd82ad79c5fd6146492b4",
+          "code/round14_m2_dc_v1.py": "ead08da1d5375b85a9de9d27f6342b16d396a1dadf7c78f2e63c2cc989cab47b",
+          "code/round14_m2_dc_selector_v1.py": "8ce7fa42ed87631ddcf79d79bfac7d351b9573a9f1fbde23eaded62709a3d2bc",
+          "code/round14_m2_calibration_v1.py": "6e80e68b0da62c7cedaf5de5188c23f6cc8874e8d4b7025e5b715ca9c20deec3",
+          "code/round14_m2_runner_v1.py": "a8a06edaf22744e312d9f65f3187a3c683ebef3b0590c662d5ece0aac80a56bd",
+          "code/round14_m2_check_v1.py": "636e4eb7f04b537caf98e07647d540b84e9aa4c59cc2b661333ef69810825227",
+          "code/round12_static_codec_v1.py": "ffece79b6e4a61a9c3d473e8e63f681935c4d790f88fc5714da19b950f633417",
+          "code/qwen_protocol.py": "1be51e44c8884fd4787f87de487350e78aeeff6dbffd8efb3dfcd7e7be5099b4",
+          "code/cache_bridge.py": "36b860522276895dd361120d315d745a785fd020cbddbff9e75051e26a907025",
+          "code/attention_bridge.py": "eef35d19dfc04fab12f0b6f9ba618a8b34ed48f4488edd566ea4578fb3311876",
+          "code/model_registry.py": "969b39c1df27b63166f4b783187084022cf8548799a6c08178b8665b54d13c58",
+          "code/evaluate.py": "dbb556d87827c146e596b1e01de6c58a7a8b08f788c4c13d18129f4b1f13f75c",
+          "code/ownership.py": "8443adca9e991663e42da6eff0609b54eb7ef0b13fee8ac09f4e12d1894a8456",
+          "code/dataset_registry.py": "4aaf39f4d0725080e66a926754ba50c33247f115253c36e55433805d79bf0983",
+          "code/round14_m2_check_v2.py": "b15f73f60c44fc00994b261ee43931827f16959039c14c71b266e36bca4be4dd",
+          "code/round15_m2_common_v1.py": "84d808e1644a557ac9fac9ba2788eeb02321070457f750c6af82236bfe7bed1a",
+          "code/round15_m2_check_v1.py": "4316a19ebf3e8dbfb67e659079928979d2574cad6df7ee280cd63df22c5f0aa0",
+          "code/round15_m2_calibration_v1.py": "c2b110b899ecb30449a53c7eac93ecaaf028b2d37311d39ab31eb29f22f25ba1",
+          "code/round15_m2_runner_v1.py": "b9c071884ac8ac392b9dd366dea3a01e5299f910045272dbf1d30b1239776549",
+          "code/round15_m2_attention_v2.py": "9e6882d416d6289fda49d0e0732237094ce19c99850e426b33f5f49014a09ad8",
+          "code/round15_m2_bank_v2.py": "4eede20c57d0a41a8041e8829ac356f99d5415ed172a9992b49a067b06c0e9c1",
+          "code/round15_m2_dc_v2.py": "e444d4f2320b137bcc91067f349a73177865ced4f18e444f0023589326b31df8",
+          "code/round15_m2_common_v2.py": "958f6d59539e503c71736a483f1a935dffd025c5712a0daa0427b82c5264db0e",
+          "code/round15_m2_check_v2.py": "dfd7a1c8465b8a6b941b3bafa3b9139571032a60ac4d27dc0ac49bda63a7572f",
+          "code/round15_m2_calibration_v2.py": "9ab06cb66611c56afb948f524a25f775cfd310685a370036a6fea1fb259c9695",
+          "code/round15_m2_runner_v2.py": "e0b8617f73f58e53a7e688910d11c4db9210fb0013347e700603f88635d6b7e4",
+          "code/round15_m2_fitted_bank_v1.py": "09437ddb89313cef2630a2b5bff4adced8836678e67bb17debcdf72f6ae33309",
+          "code/round15_m2_fit_f0_v1.py": "6aeda7a178ea0cd764da3eba30bf413ee36348302bd4de6b6360199d17e122e1",
+          "code/round15_m2_fitted_common_v1.py": "63a726280001b99f1e9de0e7fcbe372d58a30404980ecfc2d1c6e3aea70f27c4",
+          "code/round15_m2_fitted_check_v1.py": "18048f0d0564ff52d2abfc5d31d8981ccacaa551ad774b928a6385e230004ef2",
+          "code/round15_m2_fitted_calibration_v1.py": "6c338b393e19afdbd1ae8eb5fa1d8c1a07a2d3dd419227750928f7b267213929",
+          "code/round15_m2_fitted_runner_v1.py": "462e994cd58f6fa05d0186aaea1355585d3f33e1ecb25aaeea7442181fae2507",
+          "code/round15_m2_grad_cache_v1.py": "646680e01e14282c892516db0851fedef9821f24dfa564f9e602e8d847fb8869",
+          "code/round15_m2_fit_f0_v2.py": "0ed82b4a026ff1441e6c5b60b888f944d805c4a03f18f5180e754a8ea8d62bb4",
+          "code/round15_m2_fitted_common_v2.py": "428dd8f153d9cafec862bacd1918e98af6a1041ba085ba9f156146426cf5f39e",
+          "code/round15_m2_fitted_check_v2.py": "bc17d8085d017bf4bfa1474d003248c31db7479244bdd7e9ca516aa8652121d1",
+          "code/round15_m2_fitted_calibration_v2.py": "7799bc9f5fa388c3c6ce26d59b9ef47ebbb0ec95fcb80d38de385115905b06da",
+          "code/round15_m2_fitted_runner_v2.py": "83f93eee30e101e64edf122692003a4017224266d6e6c17a31e834e9e5e94120",
+          "code/round15_m2_admission_v1.py": "3b6fb9c377cb1d15716b2be4cf8af04f2fca764885ae5d06af2af4eb90145b44",
+          "code/round15_m2_fit_f0_v3.py": "4ff8c15697ad5d2c70653003447282d54ff80e529f79d2174f0f6c93a9b015fe",
+          "code/round15_m2_fitted_common_v3.py": "98707cc89c703a5c83e93353341fb6767a3917aaaaf2c536b0c51f8ffcb39cb8",
+          "code/round15_m2_fitted_check_v3.py": "a57e4aed4525c802e5ecd7896491490d76c6f4a48e069780801c4968225e1516",
+          "code/round15_m2_fitted_calibration_v3.py": "08743554c5ba75bd832a8772cf25e2c7a57a9895c530e75d3560a86c660e9c92",
+          "code/round15_m2_fitted_runner_v3.py": "5d4b5e851889d744c30601ab59326e9e8f8762f301a0e3f0b444e306405d3b80"
+        },
+        "registry_sha256": "334fa354c42af7418039ca657169e3d3f93bfe5c249305db749c08ec4ff6416a",
+        "native_model_precheck_sha256": "2a5117cfbbd8b1f5187a73707e9d91c8e1ba6dfcd964fbc5c6b194243e374b6c",
+        "reference_locks": [
+          {
+            "sha256": "873362a4270470ada962692ba5615f66ce011f00abf57b5bcbe541915a92810a",
+            "bytes": 4973
+          }
+        ],
+        "frozen_C_final_mid_replaced": false,
+        "formal_quality_admitted": false,
+        "actual_launch_is_Root_responsibility": true
+      },
+      "component_process_wrappers": [
+        {
+          "stage": "M2_f0",
+          "process_wall_s": 401.155549824005,
+          "receipt": {
+            "relative_path": "results/round21/altcal/M2_FULL_ORIGINAL_RECIPE_NEW_SOURCE_v3_g1/private/components/M2_f0_receipt.json",
+            "sha256": "a1f49d82031a4a43a3ea6272080331071f46b0ac77f3cb4ee4520b553162d9ba"
+          }
+        },
+        {
+          "stage": "M2_technical",
+          "process_wall_s": 89.29592291312292,
+          "receipt": {
+            "relative_path": "results/round21/altcal/M2_FULL_ORIGINAL_RECIPE_NEW_SOURCE_v3_g1/private/components/M2_technical_receipt.json",
+            "sha256": "a9fb936d262df08aaa357a4a66bba2c3786af0794274cf5f8697b049c5e73f1a"
+          }
+        },
+        {
+          "stage": "M2_rank",
+          "process_wall_s": 149.0327960390132,
+          "receipt": {
+            "relative_path": "results/round21/altcal/M2_FULL_ORIGINAL_RECIPE_NEW_SOURCE_v3_g1/private/components/M2_rank_receipt.json",
+            "sha256": "71b75cd3ff340a05add0866cf97e46486ac882540203f24580c9dc4aff76ea67"
+          }
+        }
+      ],
+      "unrecorded_fields": {
+        "teacher_generated_tokens_actual": null,
+        "active_kernel_GPU_hours": null,
+        "reserved_GPU_hours": null,
+        "physical_NVML_board_peak_bytes": null,
+        "physical_NVML_process_peak_bytes": null,
+        "formal_quality_512_answer_generation_and_scoring_wall_s": null
+      },
+      "cost_scope": "Calibration plus ranking pipeline only; excludes subsequent formal quality answers and scoring. Original per-component metrics/counts are preserved without filling missing values.",
+      "ranking_timing": {
+        "single_unified_ranking_region_wall_s": 147.64194882893935,
+        "scope": "M2_rank component-local timer; parent wrapper process wall is separately preserved."
+      }
+    }
+  },
+  "historical_standard_assets": {
+    "M1": {
+      "standard_method": "C_final_VID_C_mid_v1",
+      "full_joint_parameters": 336,
+      "active_K_factors": 112,
+      "fit_updates": 400,
+      "ranking_units": 224,
+      "complete_offline_wall_s": null,
+      "complete_offline_GPU_hours": null,
+      "peak_allocated_bytes": null,
+      "peak_reserved_bytes": null,
+      "physical_NVML_peak_bytes": null,
+      "missing_cost_is_not_zero": true
+    },
+    "M2": {
+      "standard_method": "C_final_VID_C_mid_v1",
+      "full_joint_parameters": 336,
+      "active_K_factors": 112,
+      "fit_updates": 400,
+      "ranking_units": 224,
+      "complete_offline_wall_s": null,
+      "complete_offline_GPU_hours": null,
+      "peak_allocated_bytes": null,
+      "peak_reserved_bytes": null,
+      "physical_NVML_peak_bytes": null,
+      "missing_cost_is_not_zero": true
+    },
+    "M3": {
+      "standard_method": "C_final_VID_C_mid_v1 own nativeBF16 profile",
+      "model_name": "Qwen3-VL-4B-Instruct",
+      "native_dtype": "BF16",
+      "own_calibration_sources": 32,
+      "fit_updates": 400,
+      "full_joint_parameters": 864,
+      "active_K_factors": 288,
+      "ranking_units": 576,
+      "teacher_tokens_recorded": 123,
+      "teacher_prefix_source_count": 32,
+      "rank_prefix_restores": 32,
+      "rank_suffix_forwards": 32,
+      "rank_GT_TF_forwards": 56,
+      "fit_forward_calls": 400,
+      "fit_backward_calls": 400,
+      "fit_loss_positions": 1537,
+      "fit_layer_identity_checks": 14400,
+      "rank_physical_checks": 3168,
+      "fit_partial_timer_s": 585.1369879068807,
+      "fit_partial_timer_scope": "Timer begins after model/book/optimizer setup; includes 400 fit iterations and subsequent export/log writes; excludes initial model load and all teacher/rank stages. Not a full offline pipeline measurement.",
+      "complete_offline_wall_s": null,
+      "complete_offline_GPU_hours": null,
+      "peak_allocated_bytes": null,
+      "peak_reserved_bytes": null,
+      "physical_NVML_peak_bytes": null,
+      "missing_cost_is_not_zero": true,
+      "stage_evidence": {
+        "teacher": {
+          "path": "results/round20/calibration/R20_M3_TEACHER_PROXY_CAPTURE_v1_g0/complete.json",
+          "sha256": "7a5a19e518dd8ee0afa3b6a4b555ba3caa1de6e89cbec750264f278a21286bd3"
+        },
+        "fit": {
+          "path": "results/round20/calibration/R20_M3_OWN864_F0_FIT400_v1_g0/complete.json",
+          "sha256": "1c8ee9d4c4f066ac5a209b2fe5cc1bc2f77a41dcab468f337aca4bb91bc4901e"
+        },
+        "rank": {
+          "path": "results/round20/calibration/R20_M3_OWN576_C01_RANK_v5_g0/complete.json",
+          "sha256": "849ab0777baf3354d6a92fb0dede55c09d2dbac6fb6e66f35df9b43504c44953"
+        },
+        "numeric_export": {
+          "path": "results/round20/calibration/R20_M3_FINAL_ASSET_EXPORT_v1_CPU/complete.json",
+          "sha256": "dfa3be5d20ad180bde5f9de19dd72e0c1453dbd8cc048cf87a4315e8b508599b"
+        },
+        "numeric_assets": {
+          "path": "results/round20/calibration/R20_M3_FINAL_ASSET_EXPORT_v1_CPU/M3_FINAL_NUMERIC_ASSETS.json",
+          "sha256": "4b3a8d8c4b626aec185f55388ed1aacd89110f2d09c0f8f9fa11166a17faaa2e"
+        }
+      }
+    }
+  },
+  "historical_documentation_provenance": {
+    "relative_path": "audit/round21_preparation/R21_9_EXECUTION_ENTRY_EVIDENCE_MATRIX_v3.json",
+    "sha256": "b88baab898f357c2ed92f61bc57ac7e928c46d94c766818c77740dae109ee42c",
+    "report": "audit/round21_preparation/R21_9_EXECUTION_ENTRY_EVIDENCE_REPORT_v2.zh.md"
+  },
+  "disclosure": {
+    "raw_QA_or_tensors_read": false,
+    "new_GPU_calls_for_this_document": 0,
+    "new_model_loads_for_this_document": 0,
+    "new_answers_for_this_document": 0,
+    "figures_generated": 0,
+    "original_small_aggregate_metrics_and_counters_preserved": true,
+    "absolute_server_paths_or_connection_credentials_published": false,
+    "original_weights_source_images_and_large_evidence_remain_private": true
+  }
+}

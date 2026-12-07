@@ -1,0 +1,458 @@
+{
+  "schema": "trajkv.round21.two_model_samecap_reinvestment.v1",
+  "status": "ACTUAL_1024_GENERATED_SCORED_AND_PAIRED",
+  "formal_new_answers": 1024,
+  "historical_A_answers_reused": 512,
+  "models": {
+    "M1": {
+      "questions_by_domain": {
+        "Info": 128,
+        "Text": 128
+      },
+      "joint_parent_image_components": 256,
+      "bootstrap": {
+        "replicates": 20000,
+        "seed": 20261205,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "within_model_parent_image_connected_component",
+        "joint_cluster_count": 256
+      },
+      "methods": [
+        "C_final_VID_C_mid_v1",
+        "VID_NoCenter_Reinvest",
+        "VID_SharedGain_Reinvest"
+      ],
+      "absolute_quality_percent": {
+        "Info": {
+          "C_final_VID_C_mid_v1": 72.79315476190476,
+          "VID_NoCenter_Reinvest": 52.83714657738095,
+          "VID_SharedGain_Reinvest": 70.01302083333333
+        },
+        "Text": {
+          "C_final_VID_C_mid_v1": 83.125,
+          "VID_NoCenter_Reinvest": 62.5,
+          "VID_SharedGain_Reinvest": 77.65625
+        }
+      },
+      "macro_quality_percent": {
+        "C_final_VID_C_mid_v1": 77.95907738095238,
+        "VID_NoCenter_Reinvest": 57.668573288690474,
+        "VID_SharedGain_Reinvest": 73.83463541666666
+      },
+      "primary_tests": [
+        {
+          "contrast": "VID_NoCenter_Reinvest - A",
+          "method": "VID_NoCenter_Reinvest",
+          "reference": "C_final_VID_C_mid_v1",
+          "observed_macro_delta_pp": -20.290504092261905,
+          "delta_pp": -20.290504092261905,
+          "CI95_pp": [
+            -25.719620984331442,
+            -14.988420514635644
+          ],
+          "descriptive_marginal95": true,
+          "raw_p": 4.999750012499375e-05,
+          "holm_adjusted_p": 9.99950002499875e-05,
+          "reject": true,
+          "extreme_replicates": 0,
+          "replicates": 20000,
+          "seed": 20261205,
+          "p_rule": "(1+extreme_abs_ge_observed)/20001",
+          "test": "two-sided source-component paired signflip",
+          "family_size": 2,
+          "family_alpha": 0.05,
+          "all_declared_tests_retained": true,
+          "cost_gap": {
+            "direction": "a_minus_b",
+            "questions": 256,
+            "signed_bytes_sum": -4860416,
+            "signed_bytes_mean": -18986.0,
+            "signed_bytes_min": -25088,
+            "signed_bytes_max": -2048,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -25088.0,
+              -25088.0,
+              -25088.0,
+              -11264.0,
+              -2048.0
+            ],
+            "signed_question_mean_bpe_gap": -0.003053646995907738,
+            "signed_pooled_bpe_gap": -0.0031970024355547893
+          }
+        },
+        {
+          "contrast": "VID_SharedGain_Reinvest - A",
+          "method": "VID_SharedGain_Reinvest",
+          "reference": "C_final_VID_C_mid_v1",
+          "observed_macro_delta_pp": -4.1244419642857135,
+          "delta_pp": -4.1244419642857135,
+          "CI95_pp": [
+            -7.254266518787222,
+            -1.137054795006609
+          ],
+          "descriptive_marginal95": true,
+          "raw_p": 0.007149642517874106,
+          "holm_adjusted_p": 0.007149642517874106,
+          "reject": true,
+          "extreme_replicates": 142,
+          "replicates": 20000,
+          "seed": 20261205,
+          "p_rule": "(1+extreme_abs_ge_observed)/20001",
+          "test": "two-sided source-component paired signflip",
+          "family_size": 2,
+          "family_alpha": 0.05,
+          "all_declared_tests_retained": true,
+          "cost_gap": {
+            "direction": "a_minus_b",
+            "questions": 256,
+            "signed_bytes_sum": -6672384,
+            "signed_bytes_mean": -26064.0,
+            "signed_bytes_min": -36416,
+            "signed_bytes_max": -3648,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -36416.0,
+              -28224.0,
+              -28224.0,
+              -23104.0,
+              -3648.0
+            ],
+            "signed_question_mean_bpe_gap": -0.004383259727841332,
+            "signed_pooled_bpe_gap": -0.004388848176566946
+          }
+        }
+      ],
+      "domain_descriptions": {
+        "Info": [
+          {
+            "contrast": "VID_NoCenter_Reinvest - A",
+            "delta_pp": -19.95600818452381,
+            "CI95_pp": [
+              -27.901281179138326,
+              -12.218154761904778
+            ],
+            "descriptive_marginal95": true,
+            "p_value": null
+          },
+          {
+            "contrast": "VID_SharedGain_Reinvest - A",
+            "delta_pp": -2.7801339285714306,
+            "CI95_pp": [
+              -7.103215223097104,
+              1.3905617553717382
+            ],
+            "descriptive_marginal95": true,
+            "p_value": null
+          }
+        ],
+        "Text": [
+          {
+            "contrast": "VID_NoCenter_Reinvest - A",
+            "delta_pp": -20.625,
+            "CI95_pp": [
+              -28.062078019504884,
+              -13.658536585365852
+            ],
+            "descriptive_marginal95": true,
+            "p_value": null
+          },
+          {
+            "contrast": "VID_SharedGain_Reinvest - A",
+            "delta_pp": -5.46875,
+            "CI95_pp": [
+              -10.0,
+              -1.3223140495867796
+            ],
+            "descriptive_marginal95": true,
+            "p_value": null
+          }
+        ]
+      },
+      "descriptive_contrasts": [],
+      "costs": {
+        "C_final_VID_C_mid_v1": {
+          "pooled_full_owner_bpe": 1.5510818214393483,
+          "pooled_exact": {
+            "numerator": 1315913,
+            "denominator": 848384
+          },
+          "owner_bytes_sum": 2358116096,
+          "elements_sum": 12162433024,
+          "question_prefix_executions": 256,
+          "question_mean_bpe": 1.553010341768362,
+          "dedup_parent_mean_bpe": 1.553010341768362,
+          "dedup_parent_status": "verified",
+          "dedup_parent_unavailable_reasons": [],
+          "unique_domain_qualified_parents": 256,
+          "dedup_identity": "(dataset,parent); exact image equality alone is not prefix equality"
+        },
+        "VID_NoCenter_Reinvest": {
+          "pooled_full_owner_bpe": 1.5478848190037935,
+          "pooled_exact": {
+            "numerator": 9192405,
+            "denominator": 5938688
+          },
+          "owner_bytes_sum": 2353255680,
+          "elements_sum": 12162433024,
+          "question_prefix_executions": 256,
+          "question_mean_bpe": 1.5499566947724543,
+          "dedup_parent_mean_bpe": 1.5499566947724543,
+          "dedup_parent_status": "verified",
+          "dedup_parent_unavailable_reasons": [],
+          "unique_domain_qualified_parents": 256,
+          "dedup_identity": "(dataset,parent); exact image equality alone is not prefix equality"
+        },
+        "VID_SharedGain_Reinvest": {
+          "pooled_full_owner_bpe": 1.5466929732627812,
+          "pooled_exact": {
+            "numerator": 9185327,
+            "denominator": 5938688
+          },
+          "owner_bytes_sum": 2351443712,
+          "elements_sum": 12162433024,
+          "question_prefix_executions": 256,
+          "question_mean_bpe": 1.5486270820405208,
+          "dedup_parent_mean_bpe": 1.5486270820405208,
+          "dedup_parent_status": "verified",
+          "dedup_parent_unavailable_reasons": [],
+          "unique_domain_qualified_parents": 256,
+          "dedup_identity": "(dataset,parent); exact image equality alone is not prefix equality"
+        }
+      }
+    },
+    "M2": {
+      "questions_by_domain": {
+        "Info": 128,
+        "Text": 128
+      },
+      "joint_parent_image_components": 256,
+      "bootstrap": {
+        "replicates": 20000,
+        "seed": 20261205,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "within_model_parent_image_connected_component",
+        "joint_cluster_count": 256
+      },
+      "methods": [
+        "C_final_VID_C_mid_v1",
+        "VID_NoCenter_Reinvest",
+        "VID_SharedGain_Reinvest"
+      ],
+      "absolute_quality_percent": {
+        "Info": {
+          "C_final_VID_C_mid_v1": 83.50487764550265,
+          "VID_NoCenter_Reinvest": 1.6880580357142856,
+          "VID_SharedGain_Reinvest": 78.47635582010582
+        },
+        "Text": {
+          "C_final_VID_C_mid_v1": 87.03125,
+          "VID_NoCenter_Reinvest": 12.265625,
+          "VID_SharedGain_Reinvest": 83.4375
+        }
+      },
+      "macro_quality_percent": {
+        "C_final_VID_C_mid_v1": 85.26806382275132,
+        "VID_NoCenter_Reinvest": 6.976841517857142,
+        "VID_SharedGain_Reinvest": 80.95692791005291
+      },
+      "primary_tests": [
+        {
+          "contrast": "VID_NoCenter_Reinvest - A",
+          "method": "VID_NoCenter_Reinvest",
+          "reference": "C_final_VID_C_mid_v1",
+          "observed_macro_delta_pp": -78.29122230489418,
+          "delta_pp": -78.29122230489418,
+          "CI95_pp": [
+            -82.86638538842742,
+            -73.56654862274821
+          ],
+          "descriptive_marginal95": true,
+          "raw_p": 4.999750012499375e-05,
+          "holm_adjusted_p": 9.99950002499875e-05,
+          "reject": true,
+          "extreme_replicates": 0,
+          "replicates": 20000,
+          "seed": 20261205,
+          "p_rule": "(1+extreme_abs_ge_observed)/20001",
+          "test": "two-sided source-component paired signflip",
+          "family_size": 2,
+          "family_alpha": 0.05,
+          "all_declared_tests_retained": true,
+          "cost_gap": {
+            "direction": "a_minus_b",
+            "questions": 256,
+            "signed_bytes_sum": -2406422,
+            "signed_bytes_mean": -9400.0859375,
+            "signed_bytes_min": -18716,
+            "signed_bytes_max": -644,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -18716.0,
+              -12992.0,
+              -11390.0,
+              -4550.0,
+              -644.0
+            ],
+            "signed_question_mean_bpe_gap": -0.002448178324737753,
+            "signed_pooled_bpe_gap": -0.002490013794947649
+          }
+        },
+        {
+          "contrast": "VID_SharedGain_Reinvest - A",
+          "method": "VID_SharedGain_Reinvest",
+          "reference": "C_final_VID_C_mid_v1",
+          "observed_macro_delta_pp": -4.311135912698413,
+          "delta_pp": -4.311135912698413,
+          "CI95_pp": [
+            -7.391721586101087,
+            -1.4226515972957925
+          ],
+          "descriptive_marginal95": true,
+          "raw_p": 0.003749812509374531,
+          "holm_adjusted_p": 0.003749812509374531,
+          "reject": true,
+          "extreme_replicates": 74,
+          "replicates": 20000,
+          "seed": 20261205,
+          "p_rule": "(1+extreme_abs_ge_observed)/20001",
+          "test": "two-sided source-component paired signflip",
+          "family_size": 2,
+          "family_alpha": 0.05,
+          "all_declared_tests_retained": true,
+          "cost_gap": {
+            "direction": "a_minus_b",
+            "questions": 256,
+            "signed_bytes_sum": -4199728,
+            "signed_bytes_mean": -16405.1875,
+            "signed_bytes_min": -20032,
+            "signed_bytes_max": -4480,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -20032.0,
+              -19264.0,
+              -16128.0,
+              -13760.0,
+              -4480.0
+            ],
+            "signed_question_mean_bpe_gap": -0.004338330767787693,
+            "signed_pooled_bpe_gap": -0.004345613801331563
+          }
+        }
+      ],
+      "domain_descriptions": {
+        "Info": [
+          {
+            "contrast": "VID_NoCenter_Reinvest - A",
+            "delta_pp": -81.81681960978835,
+            "CI95_pp": [
+              -87.62186032813077,
+              -75.74294031585697
+            ],
+            "descriptive_marginal95": true,
+            "p_value": null
+          },
+          {
+            "contrast": "VID_SharedGain_Reinvest - A",
+            "delta_pp": -5.0285218253968225,
+            "CI95_pp": [
+              -9.618965569561166,
+              -0.9788308913309011
+            ],
+            "descriptive_marginal95": true,
+            "p_value": null
+          }
+        ],
+        "Text": [
+          {
+            "contrast": "VID_NoCenter_Reinvest - A",
+            "delta_pp": -74.765625,
+            "CI95_pp": [
+              -81.58274880095924,
+              -67.56092759746495
+            ],
+            "descriptive_marginal95": true,
+            "p_value": null
+          },
+          {
+            "contrast": "VID_SharedGain_Reinvest - A",
+            "delta_pp": -3.59375,
+            "CI95_pp": [
+              -7.878972653362894,
+              0.468842273622039
+            ],
+            "descriptive_marginal95": true,
+            "p_value": null
+          }
+        ]
+      },
+      "descriptive_contrasts": [],
+      "costs": {
+        "C_final_VID_C_mid_v1": {
+          "pooled_full_owner_bpe": 1.5739777908031387,
+          "pooled_exact": {
+            "numerator": 190142259,
+            "denominator": 120803648
+          },
+          "owner_bytes_sum": 1521138072,
+          "elements_sum": 7731433472,
+          "question_prefix_executions": 256,
+          "question_mean_bpe": 1.5769502152845394,
+          "dedup_parent_mean_bpe": 1.5769502152845394,
+          "dedup_parent_status": "verified",
+          "dedup_parent_unavailable_reasons": [],
+          "unique_domain_qualified_parents": 256,
+          "dedup_identity": "(dataset,parent); exact image equality alone is not prefix equality"
+        },
+        "VID_NoCenter_Reinvest": {
+          "pooled_full_owner_bpe": 1.571487777008191,
+          "pooled_exact": {
+            "numerator": 759365825,
+            "denominator": 483214592
+          },
+          "owner_bytes_sum": 1518731650,
+          "elements_sum": 7731433472,
+          "question_prefix_executions": 256,
+          "question_mean_bpe": 1.5745020369598015,
+          "dedup_parent_mean_bpe": 1.5745020369598015,
+          "dedup_parent_status": "verified",
+          "dedup_parent_unavailable_reasons": [],
+          "unique_domain_qualified_parents": 256,
+          "dedup_identity": "(dataset,parent); exact image equality alone is not prefix equality"
+        },
+        "VID_SharedGain_Reinvest": {
+          "pooled_full_owner_bpe": 1.5696321770018071,
+          "pooled_exact": {
+            "numerator": 189617293,
+            "denominator": 120803648
+          },
+          "owner_bytes_sum": 1516938344,
+          "elements_sum": 7731433472,
+          "question_prefix_executions": 256,
+          "question_mean_bpe": 1.5726118845167516,
+          "dedup_parent_mean_bpe": 1.5726118845167516,
+          "dedup_parent_status": "verified",
+          "dedup_parent_unavailable_reasons": [],
+          "unique_domain_qualified_parents": 256,
+          "dedup_identity": "(dataset,parent); exact image equality alone is not prefix equality"
+        }
+      }
+    }
+  },
+  "source_public_sha256": {
+    "M1": "9846f765bbcea570f663c7dc64429fb24c48fad93fe35fcea3a06ce7f30beb39",
+    "M2": "501f9af3dadb9d13078dc08ad7ce1469bc131c578a039829b5482c92235b1aca"
+  },
+  "family_lock_sha256": "4569f8126b9157eb8a7ae8c67574b9ac26c552a2c9fe970fa1f15430b4b5b18e",
+  "same_cap_not_identical_bytes": true,
+  "all_alternatives_max_legal_original_residual_prefix": true,
+  "cross_model_sources_not_pooled_as_independent": true,
+  "no_new_compression_method_selected": true,
+  "figures_generated": 0
+}

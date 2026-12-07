@@ -1,0 +1,162 @@
+{
+  "schema": "corekv.round21.own_M2_Comm_fit_admission_resource.v1",
+  "status": "COMPLETED_FIT_AND_TECHNICAL_ADMISSION_COSTS",
+  "model": "Qwen2.5-VL-7B",
+  "native_dtype": "FP16",
+  "fit": {
+    "actual_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "original_key_heads": 4,
+    "key_rows_per_head": 8192,
+    "key_residual_stages": 21,
+    "key_EM_updates_per_stage": 100,
+    "value_updates_all28": 2800000,
+    "value_encoder_forwards_all28": 5600000,
+    "source_images_per_layer": 32,
+    "prior_paid_management_GPU_s": 2140.0615582466125,
+    "completed_remaining27_producer_wall_sum_s": 38705.688335733954,
+    "all28_producer_wall_sum_s": 40153.87366115791,
+    "producer_wall_is_not_active_kernel_time": true
+  },
+  "shards": [
+    {
+      "layers": [
+        0
+      ],
+      "producer_wall_s": 1448.185325423954,
+      "peak_allocated_bytes": 440713728,
+      "peak_reserved_bytes": 505413632,
+      "peak_scope": "current process CUDA allocator, not board HBM or serving peak",
+      "producer_complete_sha256": "6eb6df772aeb5899783892f2404898d4bb3e4bc0cec4195a42fca3edad2f2a0d"
+    },
+    {
+      "layers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "producer_wall_s": 20125.30067255092,
+      "peak_allocated_bytes": 440713728,
+      "peak_reserved_bytes": 520093696,
+      "peak_scope": "current process CUDA allocator, not board HBM or serving peak",
+      "producer_complete_sha256": "2b165177fe23f0f5032f9dfc051db206855ac6bccab2b249e27933c12430ad08"
+    },
+    {
+      "layers": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "producer_wall_s": 18580.387663183035,
+      "peak_allocated_bytes": 440713728,
+      "peak_reserved_bytes": 520093696,
+      "peak_scope": "current process CUDA allocator, not board HBM or serving peak",
+      "producer_complete_sha256": "429107b9d79823c6f1703f276bcbc1059f0c55a9c1ea96a1561251199975a693"
+    }
+  ],
+  "cost_admission": {
+    "status": "ADMITTED_FULL_FAITHFUL_RECIPE",
+    "admitted": true,
+    "test_quality_used": false,
+    "full_original_recipe_preserved": true,
+    "remaining_schedule_allows": true,
+    "expected_new_fit_and_2000QA_gpu_hours": 27.474009414099047,
+    "accepted_new_gpu_hours_cap": 48,
+    "formal2000_management_forecast_GPU_s": 49388.528232,
+    "actual_T0_postload_GPU_reservation_proxy_s": 66.007369588,
+    "additional_nonoverlapping_paid_GPU_s": 1406.148395188
+  },
+  "technical_intervals": [
+    {
+      "dataset": "infovqa",
+      "technical_case_wall_s": 20.263796862,
+      "formal_questions": 500,
+      "fixed_management_forecast_multiplier": 1.5,
+      "formal500_budget_proxy_GPU_s": 15197.847646499999
+    },
+    {
+      "dataset": "textvqa",
+      "technical_case_wall_s": 13.871865947,
+      "formal_questions": 500,
+      "fixed_management_forecast_multiplier": 1.5,
+      "formal500_budget_proxy_GPU_s": 10403.89946025
+    },
+    {
+      "dataset": "docvqa",
+      "technical_case_wall_s": 18.963823105,
+      "formal_questions": 500,
+      "fixed_management_forecast_multiplier": 1.5,
+      "formal500_budget_proxy_GPU_s": 14222.867328749999
+    },
+    {
+      "dataset": "chartqa",
+      "technical_case_wall_s": 12.751885062,
+      "formal_questions": 500,
+      "fixed_management_forecast_multiplier": 1.5,
+      "formal500_budget_proxy_GPU_s": 9563.913796499999
+    }
+  ],
+  "cost_limits": {
+    "active_kernel_GPU_hours": null,
+    "formal_Comm_latency_or_serving_benchmark": false,
+    "all500_statistical_latency_upper_bound": false,
+    "calibration_wall_not_serving_latency": true,
+    "startup_future_IO_reserve_seconds": 7200,
+    "unchanged_original_quality_floor_seconds": 21600,
+    "fixed_technical_proxy_multiplier": 1.5,
+    "decoding_constants_bytes": 67923968,
+    "single_prefix_and_fixed_shared_fee_reported_separately": true
+  },
+  "source_summary_sha256": "712809716b05ab01057c86867e8ca8a170ae155ca717f6cd162f6542b1111702",
+  "source_finance_sha256": "7fa68657d8e18ca77d0de7d170504d677de7b131cabd75ce85503a26db644113",
+  "formal_quality_is_reported_separately": true
+}

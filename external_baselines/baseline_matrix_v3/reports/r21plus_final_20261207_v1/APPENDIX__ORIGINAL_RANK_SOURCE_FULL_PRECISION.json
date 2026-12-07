@@ -1,0 +1,222 @@
+{
+  "schema": "corekv.r21plus.appendix.original_C01_rank_source_diagnostics.v1",
+  "status": "EXISTING_ORIGINAL_RANK_SOURCE_DIAGNOSTICS_CLOSED",
+  "fixture_only": false,
+  "models": [
+    {
+      "model": "M2",
+      "layers": 28,
+      "KV_heads": 4,
+      "units": 224,
+      "sources": 32,
+      "original_rank_file_sha256": "d7528aceb1cdd8174e4dee46320bfa576dd7a5f7c23f32f2f8c7caf148c023b0",
+      "original_aggregate_and_order_reproduced_exactly": true,
+      "target": "original fitted K2_G4_256 / channel-Lloyd V1 compressed-student full visible attention and native W_O C0-C1",
+      "not_E1_native_query_proxy": true,
+      "negative_benefits_clipped": false,
+      "source_domain_counts": {
+        "infovqa": 16,
+        "textvqa": 8,
+        "docvqa": 8
+      },
+      "zero_RMS_sources": 0,
+      "normalization": "benefit/source RMS across fixed units; equal domain weight for variance and normalized stability; models remain separate",
+      "status": "PASS_EXISTING_ORIGINAL_C01_SOURCE_UNIT_DIAGNOSTICS",
+      "source_parent_image_clusters": 32,
+      "bootstrap": {
+        "replicates": 20000,
+        "seed": 20261205,
+        "attempted_joint_draws": 21228,
+        "rejected_empty_domain_joint_draws": 1228,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial source clusters, conditioned jointly on all identified requested domain/metric/fixed-head denominator patterns nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "global domain-qualified parent/image connected component; shared source same draw across all models",
+        "joint_cluster_count": 32,
+        "linked_models_not_independent_n": true,
+        "denominator_patterns": 6,
+        "numpy_version": "1.26.4",
+        "weight_matrix_sha256": "78bb83a77a6f7571b64c3bc56a0c4d8d8eb0051fa703697ae79e41a124a20b88",
+        "reuse": "original macro-v2 bootstrap code object; only observes accepted cluster weights",
+        "metric_scale": "original unbounded units; no score scaling"
+      },
+      "variance_components": {
+        "between_unit": {
+          "point": 0.6827235999373201,
+          "CI95": [
+            0.6509423128454022,
+            0.732729625696675
+          ],
+          "replicates": 20000
+        },
+        "within_unit_across_sources": {
+          "point": 0.2437075051140234,
+          "CI95": [
+            0.19458674556639183,
+            0.2756325441061204
+          ],
+          "replicates": 20000
+        },
+        "total_source_unit": {
+          "point": 0.9264311050513435,
+          "CI95": [
+            0.9217801810949051,
+            0.9311035774747625
+          ],
+          "replicates": 20000
+        }
+      },
+      "stability": {
+        "original_proxy": {
+          "point": 0.9906149903907752,
+          "CI95": [
+            0.9718900277599829,
+            0.9898719303865043
+          ],
+          "undefined_draws": 0,
+          "replicates": 20000
+        },
+        "source_RMS_equal_domain": {
+          "point": 0.9851996583386718,
+          "CI95": [
+            0.9616527332906256,
+            0.9866197950032031
+          ],
+          "undefined_draws": 0,
+          "replicates": 20000
+        }
+      },
+      "split_rule": "identity-hash sorted parent/image components, alternating folds within each domain",
+      "split_source_counts": {
+        "0": 16,
+        "1": 16
+      },
+      "between_to_within_threshold_or_success_gate": null,
+      "units_not_resampled": true,
+      "stability_scope": "within-calibration source split conditional on all original fitted factors/book; not independent-source method confirmation or new rank deployment"
+    },
+    {
+      "model": "M3",
+      "layers": 36,
+      "KV_heads": 8,
+      "units": 576,
+      "sources": 32,
+      "original_rank_file_sha256": "c304e495dc3fac5f46bd2e6c94a383ea1c3ce08791de77462c8fe782ff11bfca",
+      "original_aggregate_and_order_reproduced_exactly": true,
+      "target": "original fitted K2_G4_256 / channel-Lloyd V1 compressed-student full visible attention and native W_O C0-C1",
+      "not_E1_native_query_proxy": true,
+      "negative_benefits_clipped": false,
+      "source_domain_counts": {
+        "infovqa": 16,
+        "textvqa": 8,
+        "docvqa": 8
+      },
+      "zero_RMS_sources": 0,
+      "normalization": "benefit/source RMS across fixed units; equal domain weight for variance and normalized stability; models remain separate",
+      "status": "PASS_EXISTING_ORIGINAL_C01_SOURCE_UNIT_DIAGNOSTICS",
+      "source_parent_image_clusters": 32,
+      "bootstrap": {
+        "replicates": 20000,
+        "seed": 20261205,
+        "attempted_joint_draws": 21228,
+        "rejected_empty_domain_joint_draws": 1228,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial source clusters, conditioned jointly on all identified requested domain/metric/fixed-head denominator patterns nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "global domain-qualified parent/image connected component; shared source same draw across all models",
+        "joint_cluster_count": 32,
+        "linked_models_not_independent_n": true,
+        "denominator_patterns": 6,
+        "numpy_version": "1.26.4",
+        "weight_matrix_sha256": "78bb83a77a6f7571b64c3bc56a0c4d8d8eb0051fa703697ae79e41a124a20b88",
+        "reuse": "original macro-v2 bootstrap code object; only observes accepted cluster weights",
+        "metric_scale": "original unbounded units; no score scaling"
+      },
+      "variance_components": {
+        "between_unit": {
+          "point": 0.6730501319305184,
+          "CI95": [
+            0.6212899836116134,
+            0.7445679520909314
+          ],
+          "replicates": 20000
+        },
+        "within_unit_across_sources": {
+          "point": 0.2972837073550222,
+          "CI95": [
+            0.2261981009834716,
+            0.3487345603849559
+          ],
+          "replicates": 20000
+        },
+        "total_source_unit": {
+          "point": 0.9703338392855406,
+          "CI95": [
+            0.9674055758234428,
+            0.9729923867001933
+          ],
+          "replicates": 20000
+        }
+      },
+      "stability": {
+        "original_proxy": {
+          "point": 0.9804425690101224,
+          "CI95": [
+            0.9491032106347174,
+            0.9788311575364832
+          ],
+          "undefined_draws": 0,
+          "replicates": 20000
+        },
+        "source_RMS_equal_domain": {
+          "point": 0.9764814256649839,
+          "CI95": [
+            0.9405144801949114,
+            0.9750687887750232
+          ],
+          "undefined_draws": 0,
+          "replicates": 20000
+        }
+      },
+      "split_rule": "identity-hash sorted parent/image components, alternating folds within each domain",
+      "split_source_counts": {
+        "0": 16,
+        "1": 16
+      },
+      "between_to_within_threshold_or_success_gate": null,
+      "units_not_resampled": true,
+      "stability_scope": "within-calibration source split conditional on all original fitted factors/book; not independent-source method confirmation or new rank deployment"
+    }
+  ],
+  "source_sha256": {
+    "code/round21_source_registry_v1.py": "60f3b1cc622f536dbe7ec03ad032edc5c495399d354b25cd86fdc2d64f826845",
+    "code/round21_e1_core_statistics_v1.py": "3dc92dae1d0d537ec75a32d6a918bf670c1c09950d896179d37ef20d51cedf0e",
+    "code/round21_macro_statistics_v2.py": "e5cdcbd2a3dce4f24c0430135315385673332ad4d93489f32f6e8c1dc61d2681",
+    "code/r21plus_appendix_rank_statistics_v1.py": "0468dbc8d4ca6fe6290a494e879c665c9bae6e847f7d3152c78ed4e2d6aca4d0"
+  },
+  "input_pin_sha256": [
+    {
+      "complete": "ed249d3f8d3c5e609f1ce2985614ee1f9ff1ae6c6273f713cd0a992d26e5fbf8",
+      "ranking": "d7528aceb1cdd8174e4dee46320bfa576dd7a5f7c23f32f2f8c7caf148c023b0",
+      "inputs": "e11e5ebdf492f2b37e99da9c3a66ce6336831f8d0d262bf2a38c228a74d37096"
+    },
+    {
+      "complete": "849ab0777baf3354d6a92fb0dede55c09d2dbac6fb6e66f35df9b43504c44953",
+      "ranking": "c304e495dc3fac5f46bd2e6c94a383ea1c3ce08791de77462c8fe782ff11bfca",
+      "calibration_manifest": "04e1c68d986a41f236d8c2f274263c1b0a71b64df77e9e5ebfb9eb1e820325e9"
+    }
+  ],
+  "M1_final_policy_not_aliased_to_other_objectives": true,
+  "new_answers": 0,
+  "GPU_calls": 0,
+  "question_reference_teacher_token_or_PT_values_decoded": false,
+  "new_rank_chosen_or_deployed": false,
+  "actual_source_public_sha256": "27f8a5335c2e03054815165590511c8fc299a9b49cce5bd2f31f0789a12edda7",
+  "reported_quantity_units": {
+    "variance_components": "dimensionless source-RMS-normalized benefit; domain weights equal",
+    "stability": "Spearman of fixed unit coordinates, conditional on same fitted assets",
+    "bootstrap_metadata_scope": "Generic metadata retained from frozen helper; here32 calibration-parent/image clusters, not E1 scientific64 panel and not unit bootstrap"
+  }
+}

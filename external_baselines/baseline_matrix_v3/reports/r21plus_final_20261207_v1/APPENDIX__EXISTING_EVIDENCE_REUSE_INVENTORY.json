@@ -1,0 +1,66 @@
+{
+  "schema": "corekv.r21plus.appendix.historical_reuse_inventory.v1",
+  "status": "EXISTING_AGGREGATE_ASSETS_EXPORTED_WITH_IDENTITIES_PRESERVED",
+  "artifacts": [
+    {
+      "artifact": "HISTORICAL_VID_NI_AND_DOC_GUARD.csv",
+      "source_artifact": "NI_AND_DOC.csv",
+      "source_sha256": "6cb8b5c2ab1c25881f128cfcfa1b423981161fe9b05db83b2957ef9933c4e6ae",
+      "bytes": 2695,
+      "scope": "R19 final VID vs historical C-reference; two-domain NI and old Doc guard remain distinct",
+      "new_GPU_answers": 0
+    },
+    {
+      "artifact": "HISTORICAL_FINAL_VID_CONTEXT_PAIRED.csv",
+      "source_artifact": "FINAL_CONTEXT_PAIRED.csv",
+      "source_sha256": "e063f827a82faed833558955ad21e72f3c5f7182a2750e2e71e4f9b1b8828d04",
+      "bytes": 5852,
+      "scope": "R19 final VID direct controls/own-fitted Basic/V residual; old family/selection roles preserved",
+      "new_GPU_answers": 0
+    },
+    {
+      "artifact": "R20_VID_SERVICE_Q_CURVES.csv",
+      "source_artifact": "SERVICE3072_Q_CURVES_v1.csv",
+      "source_sha256": "8bb12e83c40e9b3c77aab0a3fdadc35a182eae7ad3afa0d715e39e7e15320829",
+      "bytes": 16602,
+      "scope": "48 cumulative Q1-Q4 points from3072 original events, not48 new sources",
+      "new_GPU_answers": 0
+    },
+    {
+      "artifact": "R20_VID_SERVICE_PHASES.csv",
+      "source_artifact": "SERVICE3072_PHASE_RESULTS_v1.csv",
+      "source_sha256": "a8435cbbc7b3f7f474fe98bac242a6b020ceb0b949188c9edee4ec24e659dd6d",
+      "bytes": 11208,
+      "scope": "24 all256/postfill192 phase views of12 banks; nested subsets not new events",
+      "new_GPU_answers": 0
+    },
+    {
+      "artifact": "R20_VID_SERVICE_PREFIX_RESOURCES.csv",
+      "source_artifact": "SERVICE3072_PREFIX_RESOURCE_UNITS_v1.csv",
+      "source_sha256": "ce82fa9470218ffa8fce3b696631758a30a5e6cd2cfd11f22d960f237df1843d",
+      "bytes": 4711,
+      "scope": "12 method-seed aggregate resource rows; density/pool ledger distinct from measured residency",
+      "new_GPU_answers": 0
+    },
+    {
+      "artifact": "HISTORICAL_CARTESIAN_GQA_COMMUNITY.csv",
+      "source_artifact": "GQA_COMMUNITY_PAIRED.csv",
+      "source_sha256": "db13295006e195b858352b653eeea1f143d0e647e71f8fddc1cfdf618203ff03",
+      "bytes": 1840,
+      "scope": "exact four selected original community contrasts; no new scores/CI",
+      "new_GPU_answers": 0
+    }
+  ],
+  "historical_Cref_not_relabelled_as_Cfinal": true,
+  "new_events_or_model_answers": 0,
+  "current_p0_family_reuse": {
+    "P0_main_snapshot": "88 cells/19 comparisons",
+    "D_extended_current_main": "92 cells/20 comparisons; current D results supplied separately",
+    "old_P0_snapshot_overwritten": false
+  },
+  "remaining_source_audit_status": {
+    "R19_NI_current_cal_rank_AltCal_intersection": "requires current incremental CPU identity audit; original NI only proves its own historical contract",
+    "ranking_variance": "M1 final policy includes gradient initial rank then finite GT exchange; per-source gradient proxy cannot be called its complete final objective. M2/M3 C01 matrices require same-profile identity and aggregate-rank reproduction.",
+    "service_fine_prefill_encode_decode": "must inspect original valid trace fields; do not derive missing components from TTFT/TPOT differences"
+  }
+}

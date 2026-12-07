@@ -1,0 +1,4532 @@
+{
+  "schema": "corekv.r21plus.appendix.E1_existing_scalar_DiD.v1",
+  "status": "PASS_EXISTING_E1_SCALAR_PAIRED_DID",
+  "fixture_only": false,
+  "source_combinations": 192,
+  "independent_source_clusters": 64,
+  "models": 3,
+  "targets": [
+    {
+      "name": "lambda1_source_mean_Drel__base_gap",
+      "estimator": "paired_source_mean",
+      "terms": [
+        {
+          "series": "lambda/1/raw/base/Drel",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda/1/centered/base/Drel",
+          "coefficient": -1.0
+        }
+      ],
+      "required": true,
+      "frame": "same native source/query; fixed selected residual coverage"
+    },
+    {
+      "name": "lambda1_source_mean_Drel__refined_gap",
+      "estimator": "paired_source_mean",
+      "terms": [
+        {
+          "series": "lambda/1/raw/refined/Drel",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda/1/centered/refined/Drel",
+          "coefficient": -1.0
+        }
+      ],
+      "required": true,
+      "frame": "same native source/query; fixed selected residual coverage"
+    },
+    {
+      "name": "lambda1_source_mean_Drel__DiD_base_gap_minus_refined_gap",
+      "estimator": "paired_source_mean",
+      "terms": [
+        {
+          "series": "lambda/1/raw/base/Drel",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda/1/centered/base/Drel",
+          "coefficient": -1.0
+        },
+        {
+          "series": "lambda/1/raw/refined/Drel",
+          "coefficient": -1.0
+        },
+        {
+          "series": "lambda/1/centered/refined/Drel",
+          "coefficient": 1.0
+        }
+      ],
+      "required": true,
+      "frame": "same native source/query; fixed selected residual coverage"
+    },
+    {
+      "name": "lambda1_source_mean_Drel_after_read_cast__base_gap",
+      "estimator": "paired_source_mean",
+      "terms": [
+        {
+          "series": "lambda/1/raw/base/Drel_after_read_cast",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda/1/centered/base/Drel_after_read_cast",
+          "coefficient": -1.0
+        }
+      ],
+      "required": true,
+      "frame": "same native source/query; fixed selected residual coverage"
+    },
+    {
+      "name": "lambda1_source_mean_Drel_after_read_cast__refined_gap",
+      "estimator": "paired_source_mean",
+      "terms": [
+        {
+          "series": "lambda/1/raw/refined/Drel_after_read_cast",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda/1/centered/refined/Drel_after_read_cast",
+          "coefficient": -1.0
+        }
+      ],
+      "required": true,
+      "frame": "same native source/query; fixed selected residual coverage"
+    },
+    {
+      "name": "lambda1_source_mean_Drel_after_read_cast__DiD_base_gap_minus_refined_gap",
+      "estimator": "paired_source_mean",
+      "terms": [
+        {
+          "series": "lambda/1/raw/base/Drel_after_read_cast",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda/1/centered/base/Drel_after_read_cast",
+          "coefficient": -1.0
+        },
+        {
+          "series": "lambda/1/raw/refined/Drel_after_read_cast",
+          "coefficient": -1.0
+        },
+        {
+          "series": "lambda/1/centered/refined/Drel_after_read_cast",
+          "coefficient": 1.0
+        }
+      ],
+      "required": true,
+      "frame": "same native source/query; fixed selected residual coverage"
+    },
+    {
+      "name": "lambda1_pooled_Drel__base_gap",
+      "estimator": "linear_of_pooled_ratios",
+      "terms": [
+        {
+          "series": "lambda_pooled/1/raw/base/Drel",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda_pooled/1/centered/base/Drel",
+          "coefficient": -1.0
+        }
+      ],
+      "required": true,
+      "frame": "same declared physical-error numerators/denominators; pooled ratio is not source mean"
+    },
+    {
+      "name": "lambda1_pooled_Drel__refined_gap",
+      "estimator": "linear_of_pooled_ratios",
+      "terms": [
+        {
+          "series": "lambda_pooled/1/raw/refined/Drel",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda_pooled/1/centered/refined/Drel",
+          "coefficient": -1.0
+        }
+      ],
+      "required": true,
+      "frame": "same declared physical-error numerators/denominators; pooled ratio is not source mean"
+    },
+    {
+      "name": "lambda1_pooled_Drel__DiD_base_gap_minus_refined_gap",
+      "estimator": "linear_of_pooled_ratios",
+      "terms": [
+        {
+          "series": "lambda_pooled/1/raw/base/Drel",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda_pooled/1/centered/base/Drel",
+          "coefficient": -1.0
+        },
+        {
+          "series": "lambda_pooled/1/raw/refined/Drel",
+          "coefficient": -1.0
+        },
+        {
+          "series": "lambda_pooled/1/centered/refined/Drel",
+          "coefficient": 1.0
+        }
+      ],
+      "required": true,
+      "frame": "same declared physical-error numerators/denominators; pooled ratio is not source mean"
+    },
+    {
+      "name": "lambda1_ideal_FP64_KL_Bern__base_gap",
+      "estimator": "paired_source_mean",
+      "terms": [
+        {
+          "series": "lambda/1/raw/base/ideal_FP64/KL_Bern",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda/1/centered/base/ideal_FP64/KL_Bern",
+          "coefficient": -1.0
+        }
+      ],
+      "required": true,
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation"
+    },
+    {
+      "name": "lambda1_ideal_FP64_KL_Bern__refined_gap",
+      "estimator": "paired_source_mean",
+      "terms": [
+        {
+          "series": "lambda/1/raw/refined/ideal_FP64/KL_Bern",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda/1/centered/refined/ideal_FP64/KL_Bern",
+          "coefficient": -1.0
+        }
+      ],
+      "required": true,
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation"
+    },
+    {
+      "name": "lambda1_ideal_FP64_KL_Bern__DiD_base_gap_minus_refined_gap",
+      "estimator": "paired_source_mean",
+      "terms": [
+        {
+          "series": "lambda/1/raw/base/ideal_FP64/KL_Bern",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda/1/centered/base/ideal_FP64/KL_Bern",
+          "coefficient": -1.0
+        },
+        {
+          "series": "lambda/1/raw/refined/ideal_FP64/KL_Bern",
+          "coefficient": -1.0
+        },
+        {
+          "series": "lambda/1/centered/refined/ideal_FP64/KL_Bern",
+          "coefficient": 1.0
+        }
+      ],
+      "required": true,
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation"
+    },
+    {
+      "name": "lambda1_ideal_FP64_mass_weighted_conditional_KL__base_gap",
+      "estimator": "paired_source_mean",
+      "terms": [
+        {
+          "series": "lambda/1/raw/base/ideal_FP64/mass_weighted_conditional_KL",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda/1/centered/base/ideal_FP64/mass_weighted_conditional_KL",
+          "coefficient": -1.0
+        }
+      ],
+      "required": true,
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation"
+    },
+    {
+      "name": "lambda1_ideal_FP64_mass_weighted_conditional_KL__refined_gap",
+      "estimator": "paired_source_mean",
+      "terms": [
+        {
+          "series": "lambda/1/raw/refined/ideal_FP64/mass_weighted_conditional_KL",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda/1/centered/refined/ideal_FP64/mass_weighted_conditional_KL",
+          "coefficient": -1.0
+        }
+      ],
+      "required": true,
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation"
+    },
+    {
+      "name": "lambda1_ideal_FP64_mass_weighted_conditional_KL__DiD_base_gap_minus_refined_gap",
+      "estimator": "paired_source_mean",
+      "terms": [
+        {
+          "series": "lambda/1/raw/base/ideal_FP64/mass_weighted_conditional_KL",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda/1/centered/base/ideal_FP64/mass_weighted_conditional_KL",
+          "coefficient": -1.0
+        },
+        {
+          "series": "lambda/1/raw/refined/ideal_FP64/mass_weighted_conditional_KL",
+          "coefficient": -1.0
+        },
+        {
+          "series": "lambda/1/centered/refined/ideal_FP64/mass_weighted_conditional_KL",
+          "coefficient": 1.0
+        }
+      ],
+      "required": true,
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation"
+    },
+    {
+      "name": "lambda1_typed_FP32_operation_reference_KL_Bern__base_gap",
+      "estimator": "paired_source_mean",
+      "terms": [
+        {
+          "series": "lambda/1/raw/base/typed_FP32_operation_reference/KL_Bern",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda/1/centered/base/typed_FP32_operation_reference/KL_Bern",
+          "coefficient": -1.0
+        }
+      ],
+      "required": true,
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation"
+    },
+    {
+      "name": "lambda1_typed_FP32_operation_reference_KL_Bern__refined_gap",
+      "estimator": "paired_source_mean",
+      "terms": [
+        {
+          "series": "lambda/1/raw/refined/typed_FP32_operation_reference/KL_Bern",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda/1/centered/refined/typed_FP32_operation_reference/KL_Bern",
+          "coefficient": -1.0
+        }
+      ],
+      "required": true,
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation"
+    },
+    {
+      "name": "lambda1_typed_FP32_operation_reference_KL_Bern__DiD_base_gap_minus_refined_gap",
+      "estimator": "paired_source_mean",
+      "terms": [
+        {
+          "series": "lambda/1/raw/base/typed_FP32_operation_reference/KL_Bern",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda/1/centered/base/typed_FP32_operation_reference/KL_Bern",
+          "coefficient": -1.0
+        },
+        {
+          "series": "lambda/1/raw/refined/typed_FP32_operation_reference/KL_Bern",
+          "coefficient": -1.0
+        },
+        {
+          "series": "lambda/1/centered/refined/typed_FP32_operation_reference/KL_Bern",
+          "coefficient": 1.0
+        }
+      ],
+      "required": true,
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation"
+    },
+    {
+      "name": "lambda1_typed_FP32_operation_reference_mass_weighted_conditional_KL__base_gap",
+      "estimator": "paired_source_mean",
+      "terms": [
+        {
+          "series": "lambda/1/raw/base/typed_FP32_operation_reference/mass_weighted_conditional_KL",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda/1/centered/base/typed_FP32_operation_reference/mass_weighted_conditional_KL",
+          "coefficient": -1.0
+        }
+      ],
+      "required": true,
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation"
+    },
+    {
+      "name": "lambda1_typed_FP32_operation_reference_mass_weighted_conditional_KL__refined_gap",
+      "estimator": "paired_source_mean",
+      "terms": [
+        {
+          "series": "lambda/1/raw/refined/typed_FP32_operation_reference/mass_weighted_conditional_KL",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda/1/centered/refined/typed_FP32_operation_reference/mass_weighted_conditional_KL",
+          "coefficient": -1.0
+        }
+      ],
+      "required": true,
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation"
+    },
+    {
+      "name": "lambda1_typed_FP32_operation_reference_mass_weighted_conditional_KL__DiD_base_gap_minus_refined_gap",
+      "estimator": "paired_source_mean",
+      "terms": [
+        {
+          "series": "lambda/1/raw/base/typed_FP32_operation_reference/mass_weighted_conditional_KL",
+          "coefficient": 1.0
+        },
+        {
+          "series": "lambda/1/centered/base/typed_FP32_operation_reference/mass_weighted_conditional_KL",
+          "coefficient": -1.0
+        },
+        {
+          "series": "lambda/1/raw/refined/typed_FP32_operation_reference/mass_weighted_conditional_KL",
+          "coefficient": -1.0
+        },
+        {
+          "series": "lambda/1/centered/refined/typed_FP32_operation_reference/mass_weighted_conditional_KL",
+          "coefficient": 1.0
+        }
+      ],
+      "required": true,
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation"
+    }
+  ],
+  "scalar_statistics": [
+    {
+      "target": "lambda1_source_mean_Drel__base_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "same native source/query; fixed selected residual coverage",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 2.127779206357194,
+          "CI95": [
+            2.0907861445227938,
+            2.1743833225748297
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 2.1771692165918246,
+          "CI95": [
+            2.159760539465484,
+            2.195354500706419
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 2.078105643223413,
+          "CI95": [
+            2.0471109618950347,
+            2.1116859433344617
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 2.2442088745855617,
+          "CI95": [
+            2.2161523884036622,
+            2.271266376563661
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 2.1568157351894985,
+        "CI95": [
+          2.141868449371925,
+          2.172852885880355
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_source_mean_Drel__base_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "same native source/query; fixed selected residual coverage",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 4.179180842380515,
+          "CI95": [
+            4.068223493353343,
+            4.2927651686675565
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 4.303831670456261,
+          "CI95": [
+            4.169001291280347,
+            4.436436398096087
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 4.421416402982807,
+          "CI95": [
+            4.325269204075411,
+            4.519670076700754
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 4.018857571405226,
+          "CI95": [
+            3.935635113835497,
+            4.122060035507751
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 4.230821621806202,
+        "CI95": [
+          4.176038994430057,
+          4.286816880855944
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_source_mean_Drel__base_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "same native source/query; fixed selected residual coverage",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.4081303676203627,
+          "CI95": [
+            0.39465624958383305,
+            0.42283813547726234
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.4570798006354859,
+          "CI95": [
+            0.44871042820107154,
+            0.46517713721321946
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.41226663402105923,
+          "CI95": [
+            0.4016485084794864,
+            0.4253468942307719
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.480927180922352,
+          "CI95": [
+            0.4694518399687581,
+            0.4916559657712629
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.43960099579981493,
+        "CI95": [
+          0.4338987718444678,
+          0.4455476864078026
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_source_mean_Drel__refined_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "same native source/query; fixed selected residual coverage",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 2.0350519022173845,
+          "CI95": [
+            2.0007612641600407,
+            2.0774324462382885
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 2.076966872030507,
+          "CI95": [
+            2.0608003810798636,
+            2.093587273890625
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 1.9904344908715281,
+          "CI95": [
+            1.9598879741935686,
+            2.023318185357093
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 2.136822638349151,
+          "CI95": [
+            2.1104313684557385,
+            2.1620465303207297
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 2.0598189758671426,
+        "CI95": [
+          2.0457656084602944,
+          2.0747866073846035
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_source_mean_Drel__refined_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "same native source/query; fixed selected residual coverage",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 4.120533236609274,
+          "CI95": [
+            4.008367070815575,
+            4.235291302711604
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 4.239608731715595,
+          "CI95": [
+            4.105124948348437,
+            4.371931974425478
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 4.3598265613380205,
+          "CI95": [
+            4.262892122116423,
+            4.458847727853767
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 3.9394837963098883,
+          "CI95": [
+            3.8550259324273948,
+            4.043996674146745
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 4.164863081493195,
+        "CI95": [
+          4.1097196664869,
+          4.2213917546628075
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_source_mean_Drel__refined_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "same native source/query; fixed selected residual coverage",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.3614610230352986,
+          "CI95": [
+            0.3495622510649243,
+            0.37475978082318623
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.4093174267218658,
+          "CI95": [
+            0.4008422608023838,
+            0.4172053936748893
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.3663041125705253,
+          "CI95": [
+            0.3566953773006552,
+            0.3780785767068285
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.4321872771635141,
+          "CI95": [
+            0.4210605188175384,
+            0.4426112661853627
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.392317459872801,
+        "CI95": [
+          0.38701195539993083,
+          0.39782183391552345
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_source_mean_Drel__DiD_base_gap_minus_refined_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "same native source/query; fixed selected residual coverage",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.09272730413980908,
+          "CI95": [
+            0.08894951978846068,
+            0.09755313847120839
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.10020234456131696,
+          "CI95": [
+            0.09699035910732912,
+            0.1034384103968818
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.08767115235188488,
+          "CI95": [
+            0.08520628970943814,
+            0.09042586486843128
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.10738623623641078,
+          "CI95": [
+            0.10485642066897673,
+            0.10988902038077748
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.09699675932235544,
+        "CI95": [
+          0.09542751871231087,
+          0.09871972478497552
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_source_mean_Drel__DiD_base_gap_minus_refined_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "same native source/query; fixed selected residual coverage",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.05864760577123988,
+          "CI95": [
+            0.05696833659101219,
+            0.06051971159163024
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.06422293874066565,
+          "CI95": [
+            0.0626477831159226,
+            0.06579248153552973
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.06158984164478565,
+          "CI95": [
+            0.05959724099642507,
+            0.06381454388130546
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.07937377509533845,
+          "CI95": [
+            0.07724920426498201,
+            0.08140524395290617
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.06595854031300741,
+        "CI95": [
+          0.06501461906854976,
+          0.06691601152235684
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_source_mean_Drel__DiD_base_gap_minus_refined_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "same native source/query; fixed selected residual coverage",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.046669344585064096,
+          "CI95": [
+            0.044613090399842195,
+            0.048664653254836196
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.047762373913620135,
+          "CI95": [
+            0.046377096387135504,
+            0.04931764548344696
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.045962521450533936,
+          "CI95": [
+            0.04466735768372236,
+            0.047489705243003597
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.04873990375883792,
+          "CI95": [
+            0.04797544836985485,
+            0.04959129165859377
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.04728353592701402,
+        "CI95": [
+          0.04653852206275161,
+          0.04804233930174063
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_source_mean_Drel_after_read_cast__base_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "same native source/query; fixed selected residual coverage",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 2.127779206357194,
+          "CI95": [
+            2.0907861445227938,
+            2.1743833225748297
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 2.1771692165918246,
+          "CI95": [
+            2.159760539465484,
+            2.195354500706419
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 2.078105643223413,
+          "CI95": [
+            2.0471109618950347,
+            2.1116859433344617
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 2.2442088745855617,
+          "CI95": [
+            2.2161523884036622,
+            2.271266376563661
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 2.1568157351894985,
+        "CI95": [
+          2.141868449371925,
+          2.172852885880355
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_source_mean_Drel_after_read_cast__base_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "same native source/query; fixed selected residual coverage",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 4.179180842380515,
+          "CI95": [
+            4.068223493353343,
+            4.2927651686675565
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 4.303831670456261,
+          "CI95": [
+            4.169001291280347,
+            4.436436398096087
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 4.421416402982807,
+          "CI95": [
+            4.325269204075411,
+            4.519670076700754
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 4.018857571405226,
+          "CI95": [
+            3.935635113835497,
+            4.122060035507751
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 4.230821621806202,
+        "CI95": [
+          4.176038994430057,
+          4.286816880855944
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_source_mean_Drel_after_read_cast__base_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "same native source/query; fixed selected residual coverage",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.4081369201161721,
+          "CI95": [
+            0.3946624426664553,
+            0.42284525177595306
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.45708556498105585,
+          "CI95": [
+            0.4487163058107306,
+            0.46518258929867207
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.4122730486764986,
+          "CI95": [
+            0.40165482535797004,
+            0.42535327668187595
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.4809338785909414,
+          "CI95": [
+            0.4694586784187515,
+            0.491662085127077
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.439607353091167,
+        "CI95": [
+          0.4339051525359406,
+          0.4455543290600491
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_source_mean_Drel_after_read_cast__refined_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "same native source/query; fixed selected residual coverage",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 2.0350519022173845,
+          "CI95": [
+            2.0007612641600407,
+            2.0774324462382885
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 2.076966872030507,
+          "CI95": [
+            2.0608003810798636,
+            2.093587273890625
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 1.9904344908715281,
+          "CI95": [
+            1.9598879741935686,
+            2.023318185357093
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 2.136822638349151,
+          "CI95": [
+            2.1104313684557385,
+            2.1620465303207297
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 2.0598189758671426,
+        "CI95": [
+          2.0457656084602944,
+          2.0747866073846035
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_source_mean_Drel_after_read_cast__refined_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "same native source/query; fixed selected residual coverage",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 4.120533236609274,
+          "CI95": [
+            4.008367070815575,
+            4.235291302711604
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 4.239608731715595,
+          "CI95": [
+            4.105124948348437,
+            4.371931974425478
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 4.3598265613380205,
+          "CI95": [
+            4.262892122116423,
+            4.458847727853767
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 3.9394837963098883,
+          "CI95": [
+            3.8550259324273948,
+            4.043996674146745
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 4.164863081493195,
+        "CI95": [
+          4.1097196664869,
+          4.2213917546628075
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_source_mean_Drel_after_read_cast__refined_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "same native source/query; fixed selected residual coverage",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.36146765814230597,
+          "CI95": [
+            0.3495687957994568,
+            0.37476687583137275
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.4093234287831492,
+          "CI95": [
+            0.4008486709553317,
+            0.4172111729054094
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.36631058537710265,
+          "CI95": [
+            0.3567013935774775,
+            0.37808513574547103
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.4321941701452576,
+          "CI95": [
+            0.4210675922315498,
+            0.4426181472551394
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.39232396061195385,
+        "CI95": [
+          0.3870183340754089,
+          0.39782830615895404
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_source_mean_Drel_after_read_cast__DiD_base_gap_minus_refined_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "same native source/query; fixed selected residual coverage",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.09272730413980908,
+          "CI95": [
+            0.08894951978846068,
+            0.09755313847120839
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.10020234456131696,
+          "CI95": [
+            0.09699035910732912,
+            0.1034384103968818
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.08767115235188488,
+          "CI95": [
+            0.08520628970943814,
+            0.09042586486843128
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.10738623623641078,
+          "CI95": [
+            0.10485642066897673,
+            0.10988902038077748
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.09699675932235544,
+        "CI95": [
+          0.09542751871231087,
+          0.09871972478497552
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_source_mean_Drel_after_read_cast__DiD_base_gap_minus_refined_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "same native source/query; fixed selected residual coverage",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.05864760577123988,
+          "CI95": [
+            0.05696833659101219,
+            0.06051971159163024
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.06422293874066565,
+          "CI95": [
+            0.0626477831159226,
+            0.06579248153552973
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.06158984164478565,
+          "CI95": [
+            0.05959724099642507,
+            0.06381454388130546
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.07937377509533845,
+          "CI95": [
+            0.07724920426498201,
+            0.08140524395290617
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.06595854031300741,
+        "CI95": [
+          0.06501461906854976,
+          0.06691601152235684
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_source_mean_Drel_after_read_cast__DiD_base_gap_minus_refined_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "same native source/query; fixed selected residual coverage",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.04666926197386609,
+          "CI95": [
+            0.04461314373440408,
+            0.04866445190860581
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.04776213619790662,
+          "CI95": [
+            0.0463767421298321,
+            0.04931728017014239
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.04596246329939595,
+          "CI95": [
+            0.04466733663895334,
+            0.04748967200367653
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.04873970844568379,
+          "CI95": [
+            0.04797540821249672,
+            0.049591072613002156
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.047283392479213114,
+        "CI95": [
+          0.046538470456992685,
+          0.04804221461506385
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_pooled_Drel__base_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "same declared physical-error numerators/denominators; pooled ratio is not source mean",
+      "estimator": "linear_of_pooled_ratios",
+      "domains": {
+        "infovqa": {
+          "point": 1.8718326278846864,
+          "CI95": [
+            1.8409831401190773,
+            1.908031647111125
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 2.0719741413795267,
+          "CI95": [
+            2.030039033057751,
+            2.1126119845246523
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 1.890923556017847,
+          "CI95": [
+            1.8434993221709748,
+            1.9501419365729578
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 2.1757440041663374,
+          "CI95": [
+            2.1256058773946145,
+            2.2259511527158615
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 2.0026185823620994,
+        "CI95": [
+          1.9809786678208936,
+          2.0259745076277818
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": {
+        "point": 1.994280535079378,
+        "CI95": [
+          1.9568485460029499,
+          2.033208195485988
+        ],
+        "replicates": 20000
+      },
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_pooled_Drel__base_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "same declared physical-error numerators/denominators; pooled ratio is not source mean",
+      "estimator": "linear_of_pooled_ratios",
+      "domains": {
+        "infovqa": {
+          "point": 1.2747723869964576,
+          "CI95": [
+            1.242098797757411,
+            1.3056364912376754
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 1.426549110521654,
+          "CI95": [
+            1.3513083717456023,
+            1.4967529718784525
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 1.2941347691343923,
+          "CI95": [
+            1.2538985989069893,
+            1.338619659570283
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 1.4862983629830608,
+          "CI95": [
+            1.4565264859350968,
+            1.519739327671092
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 1.3704386574088911,
+        "CI95": [
+          1.3467412098518028,
+          1.394641687896288
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": {
+        "point": 1.3476395136136428,
+        "CI95": [
+          1.3183645918698228,
+          1.378846608825834
+        ],
+        "replicates": 20000
+      },
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_pooled_Drel__base_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "same declared physical-error numerators/denominators; pooled ratio is not source mean",
+      "estimator": "linear_of_pooled_ratios",
+      "domains": {
+        "infovqa": {
+          "point": 0.3379712178333993,
+          "CI95": [
+            0.3259668484694189,
+            0.3500380239896409
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.3928774351918138,
+          "CI95": [
+            0.3840275091984731,
+            0.4019412325295937
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.35258483526254775,
+          "CI95": [
+            0.34524081198128065,
+            0.36063121326158104
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.42159484368666555,
+          "CI95": [
+            0.4092126067473675,
+            0.43477060854992783
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.3762570829936066,
+        "CI95": [
+          0.37121733664433115,
+          0.38198733604430396
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": {
+        "point": 0.3527198060238174,
+        "CI95": [
+          0.3445011065426783,
+          0.36264588790318464
+        ],
+        "replicates": 20000
+      },
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_pooled_Drel__refined_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "same declared physical-error numerators/denominators; pooled ratio is not source mean",
+      "estimator": "linear_of_pooled_ratios",
+      "domains": {
+        "infovqa": {
+          "point": 1.7848604218334598,
+          "CI95": [
+            1.7552169620797036,
+            1.8192352193057242
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 1.9764428321404914,
+          "CI95": [
+            1.9363702989745113,
+            2.015257303993229
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 1.8035235342408389,
+          "CI95": [
+            1.7572201871257604,
+            1.8609444117988576
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 2.071274712236379,
+          "CI95": [
+            2.0232360159215665,
+            2.1194418913017063
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 1.9090253751127921,
+        "CI95": [
+          1.8881638588624476,
+          1.9314255768026545
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": {
+        "point": 1.9011607146354756,
+        "CI95": [
+          1.8654243210378403,
+          1.9379823931094982
+        ],
+        "replicates": 20000
+      },
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_pooled_Drel__refined_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "same declared physical-error numerators/denominators; pooled ratio is not source mean",
+      "estimator": "linear_of_pooled_ratios",
+      "domains": {
+        "infovqa": {
+          "point": 1.2118058019478697,
+          "CI95": [
+            1.1795827210205723,
+            1.2422360869806168
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 1.3540014912749232,
+          "CI95": [
+            1.2800112381388802,
+            1.4233803238928378
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 1.2277574555077773,
+          "CI95": [
+            1.1875367009691882,
+            1.27147464127971
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 1.3991842240673005,
+          "CI95": [
+            1.3714451983730962,
+            1.4304398821581636
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 1.2981872431994677,
+        "CI95": [
+          1.275041405384438,
+          1.3218144704163852
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": {
+        "point": 1.2777496722812007,
+        "CI95": [
+          1.24976205352817,
+          1.307333117752509
+        ],
+        "replicates": 20000
+      },
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_pooled_Drel__refined_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "same declared physical-error numerators/denominators; pooled ratio is not source mean",
+      "estimator": "linear_of_pooled_ratios",
+      "domains": {
+        "infovqa": {
+          "point": 0.3014732822352457,
+          "CI95": [
+            0.290763389912713,
+            0.31151478448130837
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.35106368373844526,
+          "CI95": [
+            0.34294474008936726,
+            0.35935907349172386
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.31385995591797916,
+          "CI95": [
+            0.30733706832685814,
+            0.32103052255503034
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.3772803016134775,
+          "CI95": [
+            0.3655374603332993,
+            0.38970889471881
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.33591930587628693,
+        "CI95": [
+          0.3312468947611755,
+          0.34106756127801485
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": {
+        "point": 0.31447730373047683,
+        "CI95": [
+          0.3073129684840042,
+          0.3231042429041336
+        ],
+        "replicates": 20000
+      },
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_pooled_Drel__DiD_base_gap_minus_refined_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "same declared physical-error numerators/denominators; pooled ratio is not source mean",
+      "estimator": "linear_of_pooled_ratios",
+      "domains": {
+        "infovqa": {
+          "point": 0.08697220605122657,
+          "CI95": [
+            0.08500581687440086,
+            0.0896865505957625
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.09553130923903536,
+          "CI95": [
+            0.09285903253691064,
+            0.09822206140142295
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.08740002177700806,
+          "CI95": [
+            0.08488018038166893,
+            0.09024473096399202
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.10446929192995852,
+          "CI95": [
+            0.10185893757264744,
+            0.10708252937153867
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.09359320724930713,
+        "CI95": [
+          0.09234218316885948,
+          0.09493444761116773
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": {
+        "point": 0.09311982044390243,
+        "CI95": [
+          0.09101858528099839,
+          0.09535603670708336
+        ],
+        "replicates": 20000
+      },
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_pooled_Drel__DiD_base_gap_minus_refined_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "same declared physical-error numerators/denominators; pooled ratio is not source mean",
+      "estimator": "linear_of_pooled_ratios",
+      "domains": {
+        "infovqa": {
+          "point": 0.06296658504858782,
+          "CI95": [
+            0.061192273601546346,
+            0.0650745533810901
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.07254761924673059,
+          "CI95": [
+            0.07081217878037074,
+            0.0741094117243251
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.06637731362661503,
+          "CI95": [
+            0.06415305578272197,
+            0.06895903841246072
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.08711413891576042,
+          "CI95": [
+            0.08432998614115192,
+            0.09041472374124858
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.07225141420942346,
+        "CI95": [
+          0.07113993926467556,
+          0.07349580206064983
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": {
+        "point": 0.06988984133244203,
+        "CI95": [
+          0.06791588003709109,
+          0.07209630439453193
+        ],
+        "replicates": 20000
+      },
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_pooled_Drel__DiD_base_gap_minus_refined_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "same declared physical-error numerators/denominators; pooled ratio is not source mean",
+      "estimator": "linear_of_pooled_ratios",
+      "domains": {
+        "infovqa": {
+          "point": 0.036497935598153564,
+          "CI95": [
+            0.0350270826389864,
+            0.03914306452279449
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.04181375145336852,
+          "CI95": [
+            0.04065267438150652,
+            0.04302692183548521
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.038724879344568586,
+          "CI95": [
+            0.03774449201778738,
+            0.03977102476417124
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.04431454207318808,
+          "CI95": [
+            0.04359766635688614,
+            0.045172098703857674
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.04033777711731969,
+        "CI95": [
+          0.03977885144692992,
+          0.04111913774908275
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": {
+        "point": 0.038242502293340586,
+        "CI95": [
+          0.03709401015266438,
+          0.039676229697834166
+        ],
+        "replicates": 20000
+      },
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_ideal_FP64_KL_Bern__base_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 4.335396298815889,
+          "CI95": [
+            3.510580514191801,
+            5.1927226412396035
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 4.114451451671504,
+          "CI95": [
+            3.08775662237285,
+            5.225180818495044
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 5.780019349293502,
+          "CI95": [
+            4.448748220089815,
+            7.134982341832501
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 5.507657157537383,
+          "CI95": [
+            4.7179432925868445,
+            6.26005561061947
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 4.934381064329569,
+        "CI95": [
+          4.422668404407293,
+          5.457771756007207
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_ideal_FP64_KL_Bern__base_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 4.307244048803589,
+          "CI95": [
+            3.7403957956338116,
+            4.856729187799236
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 4.594932807372475,
+          "CI95": [
+            4.11013892429247,
+            5.074175508108994
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 5.651858279976482,
+          "CI95": [
+            5.294449265185162,
+            6.044932998327629
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 4.407886763414547,
+          "CI95": [
+            3.8504883775131873,
+            4.982874732251352
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 4.740480474891773,
+        "CI95": [
+          4.4946015230262,
+          4.987828810282519
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_ideal_FP64_KL_Bern__base_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.2978135172394047,
+          "CI95": [
+            0.2717947945313824,
+            0.3250038207359368
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.24606301035894848,
+          "CI95": [
+            0.23546785748811996,
+            0.25701723299865037
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.3260144563003743,
+          "CI95": [
+            0.3113821742106313,
+            0.34125728928702587
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.2475957795537687,
+          "CI95": [
+            0.23367009634610855,
+            0.2622287511530985
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.279371690863124,
+        "CI95": [
+          0.2706760244387884,
+          0.2884191928600128
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_ideal_FP64_KL_Bern__refined_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 4.142083695263716,
+          "CI95": [
+            3.312765629283072,
+            5.005199848467692
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 3.9510522490442965,
+          "CI95": [
+            2.932846858824141,
+            5.051967996660575
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 5.610809618892519,
+          "CI95": [
+            4.284555078215166,
+            6.959822055895913
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 5.339337855932403,
+          "CI95": [
+            4.546101969344024,
+            6.094556780706303
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 4.760820854783233,
+        "CI95": [
+          4.249880852047666,
+          5.282335988816024
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_ideal_FP64_KL_Bern__refined_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 4.1948106801037,
+          "CI95": [
+            3.6302432120687107,
+            4.742352065183408
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 4.516029766329838,
+          "CI95": [
+            4.032642111989731,
+            4.994312418033163
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 5.549935002657823,
+          "CI95": [
+            5.192696851521705,
+            5.943254168572268
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 4.316351519233525,
+          "CI95": [
+            3.7591261387582975,
+            4.891869819911077
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 4.644281742081222,
+        "CI95": [
+          4.398712919013452,
+          4.89173535028991
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_ideal_FP64_KL_Bern__refined_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.2818055653779931,
+          "CI95": [
+            0.2565502540632194,
+            0.3078810984384886
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.23420304320987728,
+          "CI95": [
+            0.22381306421544014,
+            0.24530296905852897
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.3118235470964472,
+          "CI95": [
+            0.29754253083962684,
+            0.3269389407720937
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.23353254107270766,
+          "CI95": [
+            0.22128547709138105,
+            0.24660494033366118
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.2653411741892563,
+        "CI95": [
+          0.25705944720939755,
+          0.2739905283191534
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_ideal_FP64_KL_Bern__DiD_base_gap_minus_refined_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.1933126035521731,
+          "CI95": [
+            0.18057437012111602,
+            0.20737193015251404
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.16339920262720678,
+          "CI95": [
+            0.15169200050831325,
+            0.17613348861040098
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.16920973040098192,
+          "CI95": [
+            0.15874663851395238,
+            0.18019826556800447
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.16831930160498051,
+          "CI95": [
+            0.15429015386393233,
+            0.18453579774206358
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.17356020954633558,
+        "CI95": [
+          0.167299516562216,
+          0.1802270024490163
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_ideal_FP64_KL_Bern__DiD_base_gap_minus_refined_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.11243336869988871,
+          "CI95": [
+            0.10436725848675812,
+            0.12066271960670823
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.07890304104263574,
+          "CI95": [
+            0.0747601912766264,
+            0.08342380412035963
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.10192327731865891,
+          "CI95": [
+            0.09778703881360973,
+            0.10633228016920394
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.09153524418102231,
+          "CI95": [
+            0.08888149463416661,
+            0.09448709952253698
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.09619873281055141,
+        "CI95": [
+          0.09355015537807873,
+          0.09887534617492628
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_ideal_FP64_KL_Bern__DiD_base_gap_minus_refined_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.01600795186141154,
+          "CI95": [
+            0.012850470628361086,
+            0.01925895202478705
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.011859967149071171,
+          "CI95": [
+            0.009238144610138777,
+            0.014606692622199234
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.014190909203927099,
+          "CI95": [
+            0.01255734477011165,
+            0.0158578011426185
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.01406323848106106,
+          "CI95": [
+            0.011056469042633972,
+            0.017214886969409014
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.014030516673867717,
+        "CI95": [
+          0.012683403873900895,
+          0.015393246298581055
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_ideal_FP64_mass_weighted_conditional_KL__base_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.2648568417536039,
+          "CI95": [
+            0.23609844478775283,
+            0.29178024282633347
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.2085319034841841,
+          "CI95": [
+            0.19714976858076963,
+            0.21990533776411134
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.2602691058344473,
+          "CI95": [
+            0.24766967967314607,
+            0.2716053079062266
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.24430618458411177,
+          "CI95": [
+            0.23479701511155113,
+            0.2549224367206844
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.2444910089140868,
+        "CI95": [
+          0.23598383729761147,
+          0.25290934269178716
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_ideal_FP64_mass_weighted_conditional_KL__base_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.16020517869499423,
+          "CI95": [
+            0.14038784806754276,
+            0.17808146869951727
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.10152517913372758,
+          "CI95": [
+            0.0935145504299478,
+            0.10866569184814799
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.154704703260585,
+          "CI95": [
+            0.14603367780454296,
+            0.16367710495471444
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.12117508006352304,
+          "CI95": [
+            0.11284070827545285,
+            0.13013427842063374
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.13440253528820745,
+        "CI95": [
+          0.12835628473609623,
+          0.14023097730409637
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_ideal_FP64_mass_weighted_conditional_KL__base_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.07525124320149867,
+          "CI95": [
+            0.06823798895381669,
+            0.08322306034960435
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.05157230579623667,
+          "CI95": [
+            0.049412043631174234,
+            0.053401320624530735
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.07203550444215107,
+          "CI95": [
+            0.06747753464778343,
+            0.07687306024265603
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.07852371920881346,
+          "CI95": [
+            0.07546984327101065,
+            0.08193481421308262
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.06934569316217497,
+        "CI95": [
+          0.06705071270077179,
+          0.07180681654227428
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_ideal_FP64_mass_weighted_conditional_KL__refined_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.2218455539368594,
+          "CI95": [
+            0.2012314536570896,
+            0.2406849241294635
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.18091490869549715,
+          "CI95": [
+            0.1733359420606029,
+            0.1884960767587679
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.21575939821151394,
+          "CI95": [
+            0.20712736819740538,
+            0.22343776744309582
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.20635373108722999,
+          "CI95": [
+            0.200342505043414,
+            0.21297052667697156
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.2062183979827751,
+        "CI95": [
+          0.2002006996885414,
+          0.21198851286737477
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_ideal_FP64_mass_weighted_conditional_KL__refined_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.13146797860111575,
+          "CI95": [
+            0.11608121417636245,
+            0.14574166745433495
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.08663558010057291,
+          "CI95": [
+            0.08048465639765937,
+            0.09205759648207593
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.1300750928282545,
+          "CI95": [
+            0.12431008108405142,
+            0.13606139447947696
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.09608311805727708,
+          "CI95": [
+            0.09008722928150313,
+            0.102649180808001
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.11106544239680508,
+        "CI95": [
+          0.1064748833463816,
+          0.11556683776581447
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_ideal_FP64_mass_weighted_conditional_KL__refined_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.06359897845221933,
+          "CI95": [
+            0.05771385302562427,
+            0.07047706772495202
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.045256205078421444,
+          "CI95": [
+            0.04359654135867484,
+            0.04657065064662353
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.06156397286460744,
+          "CI95": [
+            0.05761952128506255,
+            0.0655781148969461
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.07072961470207348,
+          "CI95": [
+            0.06788672445387012,
+            0.07379614389447663
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.06028719277433042,
+        "CI95": [
+          0.058324199237707805,
+          0.062407992044348444
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_ideal_FP64_mass_weighted_conditional_KL__DiD_base_gap_minus_refined_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.043011287816744515,
+          "CI95": [
+            0.034038174882153514,
+            0.0521595388413568
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.027616994788686965,
+          "CI95": [
+            0.022492475192231024,
+            0.03274621656650452
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.04450970762293337,
+          "CI95": [
+            0.038631535995718114,
+            0.05056826051794482
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.0379524534968818,
+          "CI95": [
+            0.03393424990212409,
+            0.04221476825900138
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.038272610931311665,
+        "CI95": [
+          0.03513202282578671,
+          0.04149227507404556
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_ideal_FP64_mass_weighted_conditional_KL__DiD_base_gap_minus_refined_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.028737200093878486,
+          "CI95": [
+            0.02256649094754744,
+            0.03484176660304606
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.014889599033154666,
+          "CI95": [
+            0.01227559693091446,
+            0.017407074998320175
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.02462961043233048,
+          "CI95": [
+            0.02104433622380721,
+            0.028243920472798414
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.02509196200624595,
+          "CI95": [
+            0.02124997105439907,
+            0.029164962550941097
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.023337092891402393,
+        "CI95": [
+          0.021206098795753952,
+          0.025498651088715064
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_ideal_FP64_mass_weighted_conditional_KL__DiD_base_gap_minus_refined_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "ideal_FP64: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.011652264749279339,
+          "CI95": [
+            0.009782849651524126,
+            0.01363503928121151
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.006316100717815227,
+          "CI95": [
+            0.005550112925565639,
+            0.0070887919408914165
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.010471531577543627,
+          "CI95": [
+            0.00927521141303132,
+            0.011689215234962844
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.007794104506739983,
+          "CI95": [
+            0.006871744413834842,
+            0.00860655728639765
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.009058500387844544,
+        "CI95": [
+          0.008427431531483532,
+          0.009702054709585238
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_typed_FP32_operation_reference_KL_Bern__base_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 4.335520661756159,
+          "CI95": [
+            3.510676990889711,
+            5.192876555926668
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 4.114416101339733,
+          "CI95": [
+            3.0877201036803608,
+            5.225194132683177
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 5.78005628679822,
+          "CI95": [
+            4.448688091184246,
+            7.1349149419567945
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 5.507733334672183,
+          "CI95": [
+            4.717951026478039,
+            6.260206322042458
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 4.9344315961415735,
+        "CI95": [
+          4.422742556118287,
+          5.457807054352111
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_typed_FP32_operation_reference_KL_Bern__base_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 4.307378860264313,
+          "CI95": [
+            3.74058558601766,
+            4.856809354516104
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 4.595014134238307,
+          "CI95": [
+            4.110158993279324,
+            5.074361640771269
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 5.652019740344478,
+          "CI95": [
+            5.29474519039778,
+            6.0450991135587895
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 4.407995530235247,
+          "CI95": [
+            3.850486939347053,
+            4.982814551971574
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 4.740602066270586,
+        "CI95": [
+          4.494729700043291,
+          4.987976908789794
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_typed_FP32_operation_reference_KL_Bern__base_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.2978726578241672,
+          "CI95": [
+            0.2718367670597646,
+            0.3250700206349655
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.24611255943423238,
+          "CI95": [
+            0.23552444322443147,
+            0.2570602053545053
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.32600325355320425,
+          "CI95": [
+            0.3113281701395007,
+            0.3412696933721718
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.24763106922436884,
+          "CI95": [
+            0.23368257963218364,
+            0.26230134881817446
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.2794048850089932,
+        "CI95": [
+          0.2707102556327017,
+          0.2884608236119019
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_typed_FP32_operation_reference_KL_Bern__refined_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 4.142210234970152,
+          "CI95": [
+            3.3129740744472542,
+            5.005448278109585
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 3.9510201438505477,
+          "CI95": [
+            2.932955383196079,
+            5.052037952260497
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 5.610849447369871,
+          "CI95": [
+            4.284562251337881,
+            6.959816756084798
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 5.339410826713433,
+          "CI95": [
+            4.546042817268501,
+            6.094740856311221
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 4.760872663226001,
+        "CI95": [
+          4.2499489597686075,
+          5.282416837373688
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_typed_FP32_operation_reference_KL_Bern__refined_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 4.194945198611941,
+          "CI95": [
+            3.630327420480498,
+            4.74248861153697
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 4.516111413579399,
+          "CI95": [
+            4.032654744346937,
+            4.994439556117016
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 5.55009597756518,
+          "CI95": [
+            5.192954742585701,
+            5.943323049027083
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 4.31645929430284,
+          "CI95": [
+            3.7592055149258403,
+            4.892022299045537
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 4.64440297101484,
+        "CI95": [
+          4.398834978328938,
+          4.8918590601904235
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_typed_FP32_operation_reference_KL_Bern__refined_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.28186711029740913,
+          "CI95": [
+            0.25661701177451285,
+            0.3079324737427447
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.23425030711553832,
+          "CI95": [
+            0.22384828696850376,
+            0.2453242203983717
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.3118152245175351,
+          "CI95": [
+            0.2975408598613923,
+            0.3269557286770671
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.23357270689424225,
+          "CI95": [
+            0.22128412774216305,
+            0.24667112161067348
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.2653763372061812,
+        "CI95": [
+          0.25709181098147876,
+          0.2740369098303247
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_typed_FP32_operation_reference_KL_Bern__DiD_base_gap_minus_refined_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.19331042678600674,
+          "CI95": [
+            0.1805716919354099,
+            0.2073664278479129
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.16339595748918584,
+          "CI95": [
+            0.15168763485560083,
+            0.17612608307881647
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.16920683942834877,
+          "CI95": [
+            0.1587469646072892,
+            0.18020181682288947
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.1683225079587512,
+          "CI95": [
+            0.15429095387936442,
+            0.18453895551676464
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.17355893291557312,
+        "CI95": [
+          0.1672969041390144,
+          0.1802257745184666
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_typed_FP32_operation_reference_KL_Bern__DiD_base_gap_minus_refined_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.11243366165237123,
+          "CI95": [
+            0.10436720035632001,
+            0.12066323801020436
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.07890272065890733,
+          "CI95": [
+            0.07476032371569075,
+            0.08342446205081179
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.10192376277929915,
+          "CI95": [
+            0.09778679065285506,
+            0.10633384493445269
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.09153623593240758,
+          "CI95": [
+            0.08888230356975549,
+            0.09448884226247921
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.09619909525574633,
+        "CI95": [
+          0.09355029251056098,
+          0.09887615834505117
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_typed_FP32_operation_reference_KL_Bern__DiD_base_gap_minus_refined_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.016005547526758084,
+          "CI95": [
+            0.012847726800345988,
+            0.019260642886688804
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.01186225231869405,
+          "CI95": [
+            0.009244087144364413,
+            0.014603833570818646
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.014188029035669198,
+          "CI95": [
+            0.012562995827791908,
+            0.015850220732118576
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.014058362330126549,
+          "CI95": [
+            0.011051888286347364,
+            0.01721499326382378
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.01402854780281197,
+        "CI95": [
+          0.012681848361173214,
+          0.01539055595870122
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_typed_FP32_operation_reference_mass_weighted_conditional_KL__base_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.26485810738451043,
+          "CI95": [
+            0.23609939971649835,
+            0.29178402679188675
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.20853447555024135,
+          "CI95": [
+            0.19715403772438253,
+            0.21990749978787485
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.26027238039117545,
+          "CI95": [
+            0.24767009017654387,
+            0.27160723623640437
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.24430620601846847,
+          "CI95": [
+            0.234797326553183,
+            0.2549223875284392
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.24449279233609894,
+        "CI95": [
+          0.23598542171032158,
+          0.25291098767241915
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_typed_FP32_operation_reference_mass_weighted_conditional_KL__base_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.16020336794116657,
+          "CI95": [
+            0.14038606260662656,
+            0.1780764444053518
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.1015248206525614,
+          "CI95": [
+            0.09351274035317561,
+            0.10866505239518955
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.15470590526137373,
+          "CI95": [
+            0.14603396663641668,
+            0.16367855813079243
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.1211749616202617,
+          "CI95": [
+            0.1128391722545216,
+            0.1301332733774114
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.13440226386884085,
+        "CI95": [
+          0.12835545356735623,
+          0.14023001671795737
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_typed_FP32_operation_reference_mass_weighted_conditional_KL__base_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.07526163483495388,
+          "CI95": [
+            0.06824050068161605,
+            0.08323807968715231
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.05157382182398402,
+          "CI95": [
+            0.04941583204544972,
+            0.05340094540463835
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.07202605575007048,
+          "CI95": [
+            0.06747057702578517,
+            0.07685703048184395
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.07853991647025524,
+          "CI95": [
+            0.07547835951312326,
+            0.08195771685064014
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.0693503572198159,
+        "CI95": [
+          0.06705377790672726,
+          0.07181545626796429
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_typed_FP32_operation_reference_mass_weighted_conditional_KL__refined_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.22184688620258425,
+          "CI95": [
+            0.20123315016456989,
+            0.24068640402907698
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.18091737404390007,
+          "CI95": [
+            0.17333919851714052,
+            0.1884979194452013
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.21576180727370903,
+          "CI95": [
+            0.20712859264599826,
+            0.22344162787132343
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.2063539695061694,
+          "CI95": [
+            0.20034301245098918,
+            0.21297109064476333
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.20622000925659068,
+        "CI95": [
+          0.20020328637403703,
+          0.21198991958584928
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_typed_FP32_operation_reference_mass_weighted_conditional_KL__refined_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.13146790250414236,
+          "CI95": [
+            0.11608131105741058,
+            0.1457411082749258
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.08663528893547423,
+          "CI95": [
+            0.08048531812646671,
+            0.09205685257347068
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.13007589996639768,
+          "CI95": [
+            0.12431044890402534,
+            0.13606269514103483
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.09608317654248431,
+          "CI95": [
+            0.09008620099707086,
+            0.10264950540766557
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.11106556698712465,
+        "CI95": [
+          0.10647451538568183,
+          0.11556683761024247
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_typed_FP32_operation_reference_mass_weighted_conditional_KL__refined_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.06360931738321553,
+          "CI95": [
+            0.05772096971214164,
+            0.07049829135533375
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.04525947304752687,
+          "CI95": [
+            0.043600231061038476,
+            0.04657499187375734
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.061557797484617455,
+          "CI95": [
+            0.05761469171318899,
+            0.06557114230969598
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.07074705839224153,
+          "CI95": [
+            0.06789798755303537,
+            0.07382122928464897
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.06029341157690035,
+        "CI95": [
+          0.05832819367694347,
+          0.06241423436594326
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_typed_FP32_operation_reference_mass_weighted_conditional_KL__DiD_base_gap_minus_refined_gap",
+      "model_id": "M1",
+      "native_dtype": "float16",
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.043011221181926164,
+          "CI95": [
+            0.0340378485721295,
+            0.05215927875664708
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.027617101506341286,
+          "CI95": [
+            0.022492580475685833,
+            0.03274633579217839
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.04451057311746638,
+          "CI95": [
+            0.038633103953340166,
+            0.05056945068595205
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.03795223651229908,
+          "CI95": [
+            0.03393397888617913,
+            0.04221414146039837
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.038272783079508224,
+        "CI95": [
+          0.03513223304260904,
+          0.04149231028136917
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_typed_FP32_operation_reference_mass_weighted_conditional_KL__DiD_base_gap_minus_refined_gap",
+      "model_id": "M2",
+      "native_dtype": "float16",
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.028735465437024175,
+          "CI95": [
+            0.02256545691068623,
+            0.03483881303008759
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.014889531717087167,
+          "CI95": [
+            0.012275729918084404,
+            0.017406016129513393
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.02463000529497604,
+          "CI95": [
+            0.021043967408613123,
+            0.028245110230988107
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.025091785077777394,
+          "CI95": [
+            0.021250291684386666,
+            0.029163968746319352
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.023336696881716197,
+        "CI95": [
+          0.02120569539769867,
+          0.025498519399296107
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    },
+    {
+      "target": "lambda1_typed_FP32_operation_reference_mass_weighted_conditional_KL__DiD_base_gap_minus_refined_gap",
+      "model_id": "M3",
+      "native_dtype": "bfloat16",
+      "frame": "typed_FP32_operation_reference: fixed native q/V/text; base is operation reference, not production-base observation",
+      "estimator": "paired_source_mean",
+      "domains": {
+        "infovqa": {
+          "point": 0.011652317451738347,
+          "CI95": [
+            0.00978277296950401,
+            0.013638445863479162
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "textvqa": {
+          "point": 0.006314348776457148,
+          "CI95": [
+            0.0055506094923259575,
+            0.007086323012629998
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "docvqa": {
+          "point": 0.010468258265453024,
+          "CI95": [
+            0.00927357759653782,
+            0.011684696562765544
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        },
+        "chartqa": {
+          "point": 0.007792858078013717,
+          "CI95": [
+            0.006867770344075775,
+            0.008607559042969913
+          ],
+          "replicates": 20000,
+          "status": "identified",
+          "valid_sources": 16,
+          "total_sources": 16
+        }
+      },
+      "macro_equal_four_domains": {
+        "point": 0.009056945642915558,
+        "CI95": [
+          0.008425073970739706,
+          0.009701187416158878
+        ],
+        "replicates": 20000
+      },
+      "pooled_across_all_four_domains": null,
+      "units_are_not_independent_sources": true
+    }
+  ],
+  "bootstrap": {
+    "replicates": 20000,
+    "seed": 20261205,
+    "attempted_joint_draws": 20000,
+    "rejected_empty_domain_joint_draws": 0,
+    "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+    "distribution": "multinomial source clusters, conditioned jointly on all identified requested domain/metric/fixed-head denominator patterns nonempty",
+    "confidence_level": 0.95,
+    "quantile_method": "linear",
+    "independent_unit": "global domain-qualified parent/image connected component; shared source same draw across all models",
+    "joint_cluster_count": 64,
+    "linked_models_not_independent_n": true,
+    "denominator_patterns": 4,
+    "numpy_version": "1.26.4",
+    "weight_matrix_sha256": "b001662e6bea2705269acb614fbefba639a3194f73b47319b30eb25bbea4fb1d",
+    "reuse": "original macro-v2 bootstrap code object; only observes accepted cluster weights",
+    "metric_scale": "original unbounded units; no score scaling"
+  },
+  "original_gap_reproduction": [
+    {
+      "model": "M1",
+      "stage": "base_gap",
+      "new_point": 2.1568157351894985,
+      "original_point": 2.1568157351894985,
+      "absolute_error": 0.0
+    },
+    {
+      "model": "M2",
+      "stage": "base_gap",
+      "new_point": 4.230821621806202,
+      "original_point": 4.230821621806202,
+      "absolute_error": 0.0
+    },
+    {
+      "model": "M3",
+      "stage": "base_gap",
+      "new_point": 0.43960099579981493,
+      "original_point": 0.43960099579981493,
+      "absolute_error": 0.0
+    },
+    {
+      "model": "M1",
+      "stage": "refined_gap",
+      "new_point": 2.0598189758671426,
+      "original_point": 2.0598189758671426,
+      "absolute_error": 0.0
+    },
+    {
+      "model": "M2",
+      "stage": "refined_gap",
+      "new_point": 4.164863081493195,
+      "original_point": 4.164863081493195,
+      "absolute_error": 0.0
+    },
+    {
+      "model": "M3",
+      "stage": "refined_gap",
+      "new_point": 0.392317459872801,
+      "original_point": 0.392317459872801,
+      "absolute_error": 0.0
+    }
+  ],
+  "missing_or_undefined_new_estimands": [],
+  "old_target_denominator_ledger_entries": 0,
+  "confidence_interval_scope": "new descriptive marginal95% appendix contrasts; original statistical families untouched",
+  "interpretation": {
+    "DiD": "(raw_base-centered_base)-(raw_refined-centered_refined); positive means the observed refinement reduced the coding gap",
+    "positive_interaction_established_by_definition": false,
+    "reranked_or_optimal_coverage": false,
+    "selected_coverage": "same frozen selected coverage; selected/unselected sign data remain separate existing estimands",
+    "actual_reader": "only refined production-output-verified reader gap already exists; no actual-reader base DiD fabricated",
+    "oracle": "common-shift oracle and ideal FP64 rows are separate; do not infer free-generation task recovery"
+  },
+  "old_estimates_or_CI_overwritten": false,
+  "source_values_or_metric_units_changed": false,
+  "new_answers": 0,
+  "GPU_calls": 0,
+  "PT_QA_GT_or_model_files_opened": false,
+  "source_sha256": {
+    "code/round21_e1_core_data_v1.py": "e3eec7584073a72e0a87a2bfa737381b9dbe9a25172e182cf9079be061b05a82",
+    "code/round21_e1_core_statistics_v1.py": "3dc92dae1d0d537ec75a32d6a918bf670c1c09950d896179d37ef20d51cedf0e",
+    "code/round21_macro_statistics_v2.py": "e5cdcbd2a3dce4f24c0430135315385673332ad4d93489f32f6e8c1dc61d2681",
+    "code/r21plus_appendix_did_v1.py": "c7bf9c635691372df91015e767f2a4c8d5fad3a6984a77a942541baf87d2383a"
+  },
+  "source_provenance": {
+    "actual_original_public_aggregate_sha256": "e31addd528c0edb1e57c0adb07e7bd40f0f1c2f8d34b86311849c37b66184e07",
+    "original_input_file_sha256": {
+      "original_complete": "97fac5b1aced924bac5e1722ce5e0cf93ad38ce34fa268981ff8d334c0f8dabd",
+      "original_statistics": "99d312d1cf8f868565e175f1a1d9b63770787860d2d9299c1cad8845942dec4e",
+      "registry": "b34d59c1051949d3ace6a6305a1e7d168dfe7e7f2d8dc3abc32aeb11b6fdccbf",
+      "series": "55567b17082d3ba6c1c67bfaa7c9e82a081a2578e1cbc885fcb71652d0e981ff",
+      "fls": "3d1c1943dac2752f2a6dea84e7904d68e0fb9c50c6c00334485ce764fa6153f5"
+    },
+    "original_big_scalar_streams_remain_server": true,
+    "individual_source_or_QA_rows_exported": false
+  }
+}

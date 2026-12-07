@@ -1,0 +1,70 @@
+{
+  "schema": "corekv.r21plus.C.public_aggregate_projection.v1",
+  "status": "PASS_EXISTING_C2048_AGGREGATE_DOCUMENT_PROJECTION",
+  "fixture_only": false,
+  "sources": [
+    {
+      "role": "paired statistics",
+      "file": "PUBLIC_PAIRED_C.json",
+      "sha256": "89f3f983a65a867c0a11b0f31f484fbe493532c5aa063870ffd9468ea3c848b8",
+      "bytes": 65521
+    },
+    {
+      "role": "actual budget",
+      "file": "PUBLIC_BUDGET_SUMMARY.json",
+      "sha256": "54971d102fe4f31e4c24f7e00160a587f4bb7e7cf6f8da7bad73b6f1b0ce8570",
+      "bytes": 21485
+    },
+    {
+      "role": "actual CPU closure",
+      "file": "complete.json",
+      "sha256": "d68315462ebf7aea3a02a83e5991397b1875696c8da1fd0d98ed297a0341e6a4",
+      "bytes": 2233
+    },
+    {
+      "role": "M1 actual official quality",
+      "file": "PUBLIC_QUALITY.json",
+      "sha256": "feadde197fe518ff0a4699a8425b2b3e153039d241bff318d05cf1304458d662",
+      "bytes": 13217
+    },
+    {
+      "role": "M2 actual official quality",
+      "file": "PUBLIC_QUALITY.json",
+      "sha256": "74e1e79a1b9f5f3c6a32f1a1e99500be1a99f7658877047eed7d9125950072ef",
+      "bytes": 13209
+    }
+  ],
+  "original_models_values_exact": true,
+  "original_budget_bytes_exact": true,
+  "original_official_quality_bytes_exact": {
+    "M1": true,
+    "M2": true
+  },
+  "original_score_mean_rounding_differences": [
+    {
+      "model": "M2",
+      "domain": "Doc",
+      "method": "CoreKV_K256_2p10",
+      "official_mean_pp": 93.75151595242414,
+      "paired_mean_pp": 93.75151595242413,
+      "difference_pp": 1.4210854715202004e-14,
+      "original_both_means_preserved": true,
+      "source": "original scorer fsum mean vs original joint-statistics ratio"
+    }
+  ],
+  "private_operator_source_lock_paths_removed": true,
+  "standard_mid_identity": "C_final_VID_C_mid_v1",
+  "standard_mid_freeze_sha256": "d29b1d5e058e51431c0f906a28a42630fb89cdef9b450f48c66f1fc3067e86ee",
+  "production_K256_file_sha256": "9d3ad3683cf6888c30f3c8ba9c6dd0d4dbcf40106a34567d578479245e7309ae",
+  "production_K256_Half_numeric_sha256": "b50a125fd8015a7e735f18f06671aa0ce0e57f995969a66fd026bdd197b1b29e",
+  "G4_16_book_is_subset_of_G4_256": false,
+  "book_cardinality_is_only_intervention": false,
+  "actual_formal_new_method_answers": 2048,
+  "exact_mid_historical_scored_answers": 1024,
+  "projection_new_answers": 0,
+  "projection_new_statistics": 0,
+  "projection_GPU_calls": 0,
+  "projection_model_loads": 0,
+  "conditional500_started": false,
+  "private_raw_records_or_QA_or_PT_read": false
+}
