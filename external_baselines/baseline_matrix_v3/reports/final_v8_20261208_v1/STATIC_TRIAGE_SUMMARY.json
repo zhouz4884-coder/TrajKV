@@ -1,0 +1,65 @@
+{
+  "schema": "corekv.final_v8.NSN.M1_static_triage.v1",
+  "status": "BOUNDED_STATIC_TRIAGE_COMPLETE_NO_OBSERVED_ADAPTER_BUG",
+  "scope": "closed public four-domain paired results and frozen implementation/source/native-fusion proof only",
+  "new_model_loads": 0,
+  "new_model_forwards": 0,
+  "new_captures": 0,
+  "new_GPU_calls": 0,
+  "new_quality_answers": 0,
+  "source32_modified": false,
+  "new_window_or_rate": false,
+  "source_result_sha256": {
+    "X_M1_ACTUAL_PUBLIC_NSN_FOUR500_PAIRED_v1.json": "1ee0ce851f65cd3a547af428ce6df7933e319354d5cb6db1b7939755db2b51c2",
+    "X_M2_ACTUAL_PUBLIC_NSN_FOUR500_PAIRED_v1.json": "3e956560e28f54ef06c6726d9e18e40d46d629ec21fd7b3ae42efcc6b0096d3d"
+  },
+  "models": {
+    "M1": {
+      "native_macro_pp": 84.86246857396033,
+      "Core_mid_macro_pp": 83.74485728547506,
+      "NSN_b1_macro_pp": 0.6806610064811541,
+      "NSN_b2_macro_pp": 60.05711088739489,
+      "Core_minus_NSN_b2_pp": 23.687746398080172,
+      "Core_minus_NSN_b2_ci95_pp": [
+        21.672899810325692,
+        25.71752735808982
+      ],
+      "Core_pooled_owner_BPE": 1.5503367454438979,
+      "NSN_b1_pooled_owner_BPE": 1.390694190906497,
+      "NSN_b2_pooled_owner_BPE": 2.390694190906497,
+      "inherited_formal_answers": 4000,
+      "new_answers_in_this_triage": 0
+    },
+    "M2": {
+      "native_macro_pp": 86.55184470156158,
+      "Core_mid_macro_pp": 85.1695656479493,
+      "NSN_b1_macro_pp": 2.187115768171281,
+      "NSN_b2_macro_pp": 82.83597172442902,
+      "Core_minus_NSN_b2_pp": 2.333593923520283,
+      "Core_minus_NSN_b2_ci95_pp": [
+        1.1911784506326792,
+        3.4903288159244825
+      ],
+      "Core_pooled_owner_BPE": 1.5776350391611575,
+      "NSN_b1_pooled_owner_BPE": 1.811335048997042,
+      "NSN_b2_pooled_owner_BPE": 2.783063495409987,
+      "inherited_formal_answers": 4000,
+      "new_answers_in_this_triage": 0
+    }
+  },
+  "tail_accounting": {
+    "formula": "N=sum(elements)/(2*28*4*128); Nq=8*(owner_bytes_b2-owner_bytes_b1)/(2*28*4*128); tail=N-Nq",
+    "preconditions": "identical profiles except1/2bit packed codewords; equal book/metadata/descriptor/tail costs; exact same source rows and elements; D128 Hkv4 L28",
+    "quantity": "arithmetic sum of actual source-position counts, not process residency or an independently tested mechanism",
+    "causal_tail_effect_estimated": false
+  },
+  "static_verdict": {
+    "native_pre_to_post_Half_key_checked_every_prefix": true,
+    "original_28_layer_native_projection_hooks": true,
+    "source_forward_quant_mean_and_H_frame_matched": true,
+    "source_V_O_fusion_includes_V_bias_and_GQA": true,
+    "technical_native_EOS_and_same_history_argmax_gates_prequality_passed": true,
+    "limits": "no M1 new real-NN capture/probe; no causal attribution of24pp gap; no universal NSNQuant performance claim"
+  },
+  "decision": "preserve all prelocked rates/results and frozen runtime; proceed independent E; no quality-driven protection-window tuning"
+}

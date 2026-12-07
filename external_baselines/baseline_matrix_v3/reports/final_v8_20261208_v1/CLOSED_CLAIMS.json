@@ -1,0 +1,229 @@
+{
+  "schema": "corekv.final_v8.closed_family_claim_projection.v1",
+  "status": "COMPLETE_REUSED_DESIGN_AND_ADOPTION_EVIDENCE_COMPONENTS",
+  "new_model_calls": 0,
+  "new_GPU_calls": 0,
+  "new_task_answers_for_projection": 0,
+  "claims": [
+    {
+      "family": "A_PLUS",
+      "claim": "三模型的高预算边际任务收益不同；M3升档可恢复部分质量，但高预算不保证逐域或逐模型全面升级。",
+      "scope": "原四域各500已观察面板，直接joint20k配对／linked-source DiD。",
+      "boundary": "不是新独立确认；不把CI跨零解释为等价，不用不同预算点声称同预算优势。",
+      "evidence_sha256": "551c9324a8096b0e2d2f1eb1e5d60b714436eb1567d86ea4df39879f214e88d2"
+    },
+    {
+      "family": "M",
+      "claim": "固定原生query重放中，追加残差单元的局部pre-WO收益非均一，单元误差下降不自动成为任务答案收益。",
+      "scope": "3模型共用4个原parent/query，12个model-source组合；额外单元及有界替代单元。",
+      "boundary": "W_O、student-state和新增任务质量未测；singleton收益不能相加为联合交换收益，也不能据此证明原rank存在代码错误。",
+      "evidence_sha256": "748edec3bdef3fba7caafcd084eb327a45a6981f1e33390c9f89409ec45665f0"
+    },
+    {
+      "family": "U",
+      "claim": "同真实owner字节下，3个direct-cap开发候选均未提供替换冻结reference的优势证据。",
+      "scope": "每臂四域各128；候选共1536条已评分回答，Native／Core同题参照合法复用。",
+      "boundary": "描述性开发比较，不是独立确认、非劣证明或全局最优rank证明。",
+      "evidence_sha256": [
+        "a06d065407d08c4fe3a54ef30701fc4648da8679a5a5a44e9888fecd858e9f90",
+        "7ef4cb4ab4eaab10cfe269b3f80bcce15bf59a7b76d2378c36aaf1aad31202fa",
+        "550f67bb6f6e18614d9f89e8b566f1875a5ac816c7470e520ac995cf23c376a5"
+      ]
+    },
+    {
+      "family": "R",
+      "claim": "M2可依据明确配方在复用原native输入条件下重新学得factor/rank并完成最终packing/read验证，而非仅冷读旧learned资产。",
+      "scope": "原32 teacher case精确复用，zero-init336／400更新、fresh224顺序、56个原物理gate。",
+      "boundary": "0新teacher capture／0新质量；612.7411秒不是从原图开始全流程或active GPUh，不扩展为三模型fresh重建。",
+      "evidence_sha256": "ddd20f4aa4429f37b03d7bcdaa0a0105c15a05c0cd14301a66993bf7dbd967b5"
+    },
+    {
+      "family": "D_S",
+      "claim": "在原缓存压力真实EOS轨迹，CoreKV通过驻留与命中避免重算而提高请求和质量加权产出，逐token速度并非全面更快。",
+      "scope": "原M1 64图×4问×4方法×3重复，3072事件精确复用。",
+      "boundary": "不是新服务实验、SLO-goodput或所有压力／模型的通用速度结论；P池费用是账本，历史缺测保留null。",
+      "evidence_sha256": "9b4fbf2d756ed821510803b2ee9f7aed9cce697b5f02e37a3470400b7db14366"
+    }
+  ],
+  "U_candidate_questions_scored_total": 1536,
+  "M_original_native_query_summary": {
+    "independent_parent_sources": 4,
+    "linked_model_source_combinations": 12,
+    "rows": [
+      {
+        "model": "M1",
+        "original_parent_sources": 4,
+        "added_unit_evaluations": 198,
+        "alternative_unit_evaluations": 198,
+        "added_improves_at_mid": 195,
+        "added_worsens_at_mid": 3,
+        "alternative_improves_at_mid": 194,
+        "W_O_marginals": null,
+        "student_state_marginals": null,
+        "new_task_quality": null,
+        "interpretation": "Source-wise quantities require review; counts are not sample n, proxy mismatch is not a proved code bug."
+      },
+      {
+        "model": "M2",
+        "original_parent_sources": 4,
+        "added_unit_evaluations": 179,
+        "alternative_unit_evaluations": 179,
+        "added_improves_at_mid": 173,
+        "added_worsens_at_mid": 6,
+        "alternative_improves_at_mid": 174,
+        "W_O_marginals": null,
+        "student_state_marginals": null,
+        "new_task_quality": null,
+        "interpretation": "Source-wise quantities require review; counts are not sample n, proxy mismatch is not a proved code bug."
+      },
+      {
+        "model": "M3",
+        "original_parent_sources": 4,
+        "added_unit_evaluations": 512,
+        "alternative_unit_evaluations": 512,
+        "added_improves_at_mid": 480,
+        "added_worsens_at_mid": 32,
+        "alternative_improves_at_mid": 464,
+        "W_O_marginals": null,
+        "student_state_marginals": null,
+        "new_task_quality": null,
+        "interpretation": "Source-wise quantities require review; counts are not sample n, proxy mismatch is not a proved code bug."
+      }
+    ],
+    "new_task_quality": null,
+    "W_O_marginals": null,
+    "student_state_marginals": null
+  },
+  "R_actual_clean_rebuild": {
+    "native_teacher_cases_reused": 32,
+    "new_teacher_prefix_or_decode_forwards": 0,
+    "fresh_zero_initialized_joint_scalars": 336,
+    "optimizer_updates": 400,
+    "new_functional_rank_units": 224,
+    "whole_rebuild_wall_s": 612.7411226730328,
+    "from_raw_images_full_pipeline_wall_s": null,
+    "active_GPU_hours": null,
+    "final_original_physical_gate_count": 56,
+    "free_quality_answers": 0
+  },
+  "D_S_existing_real_trace_comparisons": [
+    {
+      "view": "all",
+      "method": "C_final",
+      "reference": "FP16",
+      "throughput_ratio_pooled_actual": 1.4308144043172055,
+      "quality_weighted_output_ratio_pooled_actual": 1.4015594708509702,
+      "ANLS_difference_pp": -1.8676346801346568,
+      "TTFT_mean_ratio": 0.5424861523146606,
+      "TPOT_mean_ratio": 1.3077244452869397,
+      "new_answers": 0,
+      "scope": "existing accepted-run real EOS trace only; pooled measured walls, not a kernel benchmark"
+    },
+    {
+      "view": "all",
+      "method": "C_final",
+      "reference": "KIVI",
+      "throughput_ratio_pooled_actual": 1.5155950707468362,
+      "quality_weighted_output_ratio_pooled_actual": 1.5772488171039196,
+      "ANLS_difference_pp": 3.4975473804024233,
+      "TTFT_mean_ratio": 0.5232095688537739,
+      "TPOT_mean_ratio": 1.158810595155061,
+      "new_answers": 0,
+      "scope": "existing accepted-run real EOS trace only; pooled measured walls, not a kernel benchmark"
+    },
+    {
+      "view": "all",
+      "method": "C_final",
+      "reference": "KVzip",
+      "throughput_ratio_pooled_actual": 2.11428563157685,
+      "quality_weighted_output_ratio_pooled_actual": 2.2122840387840115,
+      "ANLS_difference_pp": 3.963532982319066,
+      "TTFT_mean_ratio": 0.4406344074664066,
+      "TPOT_mean_ratio": 0.5179128595199196,
+      "new_answers": 0,
+      "scope": "existing accepted-run real EOS trace only; pooled measured walls, not a kernel benchmark"
+    },
+    {
+      "view": "postfill",
+      "method": "C_final",
+      "reference": "FP16",
+      "throughput_ratio_pooled_actual": 2.7742044437868874,
+      "quality_weighted_output_ratio_pooled_actual": 2.761764134653232,
+      "ANLS_difference_pp": -0.4068462401795614,
+      "TTFT_mean_ratio": 0.1092233872940748,
+      "TPOT_mean_ratio": 1.3082461733667894,
+      "new_answers": 0,
+      "scope": "existing accepted-run real EOS trace only; pooled measured walls, not a kernel benchmark"
+    },
+    {
+      "view": "postfill",
+      "method": "C_final",
+      "reference": "KIVI",
+      "throughput_ratio_pooled_actual": 2.7803012495439976,
+      "quality_weighted_output_ratio_pooled_actual": 2.9168883336051348,
+      "ANLS_difference_pp": 4.22936872942546,
+      "TTFT_mean_ratio": 0.11349869365305025,
+      "TPOT_mean_ratio": 1.1553648267513459,
+      "new_answers": 0,
+      "scope": "existing accepted-run real EOS trace only; pooled measured walls, not a kernel benchmark"
+    },
+    {
+      "view": "postfill",
+      "method": "C_final",
+      "reference": "KVzip",
+      "throughput_ratio_pooled_actual": 1.7808754412572614,
+      "quality_weighted_output_ratio_pooled_actual": 1.8992203267684102,
+      "ANLS_difference_pp": 5.628074840622929,
+      "TTFT_mean_ratio": 0.5653583046372745,
+      "TPOT_mean_ratio": 0.5349925972600609,
+      "new_answers": 0,
+      "scope": "existing accepted-run real EOS trace only; pooled measured walls, not a kernel benchmark"
+    }
+  ],
+  "source_aggregate_identity": [
+    {
+      "role": "A_PLUS",
+      "sha256": "551c9324a8096b0e2d2f1eb1e5d60b714436eb1567d86ea4df39879f214e88d2",
+      "bytes": 97447
+    },
+    {
+      "role": "M",
+      "sha256": "748edec3bdef3fba7caafcd084eb327a45a6981f1e33390c9f89409ec45665f0",
+      "bytes": 19163
+    },
+    {
+      "role": "R",
+      "sha256": "ddd20f4aa4429f37b03d7bcdaa0a0105c15a05c0cd14301a66993bf7dbd967b5",
+      "bytes": 13186
+    },
+    {
+      "role": "D_S",
+      "sha256": "9b4fbf2d756ed821510803b2ee9f7aed9cce697b5f02e37a3470400b7db14366",
+      "bytes": 26846
+    },
+    {
+      "role": "M1_U1",
+      "sha256": "a06d065407d08c4fe3a54ef30701fc4648da8679a5a5a44e9888fecd858e9f90",
+      "bytes": 50183
+    },
+    {
+      "role": "M1_U2",
+      "sha256": "7ef4cb4ab4eaab10cfe269b3f80bcce15bf59a7b76d2378c36aaf1aad31202fa",
+      "bytes": 50555
+    },
+    {
+      "role": "M2_U1",
+      "sha256": "550f67bb6f6e18614d9f89e8b566f1875a5ac816c7470e520ac995cf23c376a5",
+      "bytes": 49910
+    }
+  ],
+  "source_code_sha256": "880956ba782fc4c0e3395fa0bc7bc1498770bff210c97cac3a69ee2798764908",
+  "scientific_scope": [
+    "A_PLUS",
+    "M",
+    "U",
+    "R",
+    "D_S"
+  ],
+  "source_projection_sha256": "37bee28f3da6e9e5fd661914765a0feaff33286319893b7d65c78f1efb5ae0bb"
+}

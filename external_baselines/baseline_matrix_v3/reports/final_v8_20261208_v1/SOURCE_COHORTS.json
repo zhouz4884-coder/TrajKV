@@ -1,0 +1,185 @@
+{
+  "schema": "corekv.final_v8.E.public_source_cohort_accounting.v1",
+  "status": "SOURCE_INPUT_QUALIFICATION_ACCOUNTING_NOT_TASK_QUALITY_RESULTS",
+  "date": "2026-12-08",
+  "primary_scope": "Project-development-history T1 only; not a backbone-pretraining-unseen or exhaustive internet-duplicate claim",
+  "domains": {
+    "infovqa": {
+      "T1_before_near": 3793,
+      "conservative_near_excluded": 3,
+      "T1_remaining": 3790,
+      "official_split": "train",
+      "E1_parent_components": 128,
+      "E1_questions": 128,
+      "E2_parent_components": 32,
+      "E2_additional_questions": 64,
+      "total_questions": 192,
+      "selected_T1": 128,
+      "selected_T2": 0
+    },
+    "textvqa": {
+      "T1_before_near": 866,
+      "conservative_near_excluded": 5,
+      "T1_remaining": 861,
+      "official_split": "train",
+      "E1_parent_components": 128,
+      "E1_questions": 128,
+      "E2_parent_components": 0,
+      "E2_additional_questions": 0,
+      "total_questions": 128,
+      "selected_T1": 128,
+      "selected_T2": 0
+    },
+    "docvqa": {
+      "T1_before_near": 224,
+      "conservative_near_excluded": 8,
+      "T1_remaining": 216,
+      "official_split": "train",
+      "E1_parent_components": 128,
+      "E1_questions": 128,
+      "E2_parent_components": 32,
+      "E2_additional_questions": 64,
+      "total_questions": 192,
+      "selected_T1": 128,
+      "selected_T2": 0
+    },
+    "chartqa": {
+      "T1_before_near": 5164,
+      "conservative_near_excluded": 796,
+      "T1_remaining": 4368,
+      "official_split": "train",
+      "E1_parent_components": 128,
+      "E1_questions": 128,
+      "E2_parent_components": 0,
+      "E2_additional_questions": 0,
+      "total_questions": 128,
+      "selected_T1": 128,
+      "selected_T2": 0
+    }
+  },
+  "E1": {
+    "parents": 512,
+    "questions": 512,
+    "models": [
+      "M1",
+      "M2"
+    ],
+    "methods": [
+      "Native",
+      "CoreKV_mid",
+      "KVzip_nearcap_mid"
+    ],
+    "expected_answers": 3072
+  },
+  "E1_X": {
+    "same_Q1_parents": 512,
+    "models": [
+      "M1",
+      "M2"
+    ],
+    "profile": "one prelocked NSN b1 W64/R64 Stable32",
+    "expected_answers": 1024
+  },
+  "E2": {
+    "parents": 64,
+    "Info_parents": 32,
+    "Doc_parents": 32,
+    "questions_per_parent": 3,
+    "Q1_reused_from_E1": 64,
+    "additional_Q2_Q3": 128,
+    "models": [
+      "M1",
+      "M2"
+    ],
+    "methods": 4,
+    "expected_additional_answers": 1024,
+    "invariant": "Same source_id/raw image SHA/RGB; visual encoding once per image/method; independent text reset each question; selected only after E1 fixed; no source/Q1 changes to fill quota"
+  },
+  "E3": {
+    "same_Q1_parents": 512,
+    "model": "M3",
+    "native_precision": "BF16",
+    "methods": [
+      "Native",
+      "CoreKV_mid",
+      "CoreKV_high"
+    ],
+    "expected_answers": 1536
+  },
+  "all5_raw_producer_gate": {
+    "producers": 5,
+    "expected_answers": 6656,
+    "references_open_only_after_actual_complete_raw_generation_seal": true
+  },
+  "image_materialization": {
+    "physical_images": 512,
+    "question_identities_verified": 640,
+    "old_images_exactly_reused": 493,
+    "new_images_added": 19,
+    "copied_or_reused_images_remain_on_project_data_volume": true
+  },
+  "source_pixel_scope": {
+    "required_original_image_fingerprints": 21761,
+    "available": 21761,
+    "missing": 0,
+    "FP_first_stage": 21569,
+    "only_new_FP_supplement": 192,
+    "original_producer_profile_reused": true,
+    "RGB_profile": "PIL_EXIF_TRANSPOSE_RGB_dimensions_bigendian_v1",
+    "Text_legacy_inputs_using_verified_exact_official_source_representatives": 288,
+    "legacy_to_official_byte_pixel_equality_claim": false
+  },
+  "conservative_near_scope": {
+    "fixed_dhash_hamming_radius": 3,
+    "fixed_max_log_aspect_delta": 0.02,
+    "global_unresolved_pair_candidates": 2299,
+    "semantically_adjudicated_pairs": 0,
+    "conservatively_excluded_candidate_identity_guards": 812,
+    "final_selected_relevant_unresolved_pairs": 0,
+    "semantic_same_source_claim": false,
+    "all_global_unrelated_pairs_left_unreviewed": true,
+    "quality_based_filter": false,
+    "Chart_T1_pool_exclusion_fraction": 0.1541440743609605,
+    "distribution_boundary": "Near-clean original train pool; especially Chart input eligibility differs after15.4% conservative pool exclusion; not a score-selected subset"
+  },
+  "historical_isolation": {
+    "roles": [
+      "Named original calibration/ranking cohorts",
+      "Prior compressed-development/evaluation and registered protective guards",
+      "Original R19 NI cohorts",
+      "Original/selected AltCal roles",
+      "Native-only observations excluded from primary",
+      "Named external calibration/teacher roles",
+      "New X/U/M/R development/calibration source reservations"
+    ],
+    "registration_or_catalog_is_not_model_consumption": true,
+    "M2_M3_shared_original_calibration32_not_counted_as_new_independent_sources": true,
+    "active_X_new_image_calibration_sources": 0,
+    "active_X_technical_sources": "old original500/128 panels only",
+    "active_U_development": "old four128 and original M1 factor32",
+    "active_M": "12 packets from4 shared old source images",
+    "active_R": "original M2 e11e32 teacher/GT sources"
+  },
+  "legacy_Doc192_correction": {
+    "cohorts": {
+      "R7": 128,
+      "R8": 64
+    },
+    "old_source_suffix": "official docId, NOT ucsf_document_page_no",
+    "parent_identity": "official ucsf_document_id",
+    "official_repo_revision": "lmms-lab-encoder/DocVQA@539088ef8a8ada01ac8e2e6d4e372586748a265e",
+    "official_docId_parent_doublecheck": 192,
+    "embedded_image_SHA_equals_legacy_PNG": 192,
+    "exact_original_images_restored_server_side": 192,
+    "original_bytes": 16886452,
+    "image_network_download_or_upload_bytes": 0,
+    "old_failed_page_number_matches_preserved_and_not_used_as_missing_image_conclusion": true
+  },
+  "private_material_excluded": [
+    "Questions/reference answers/model replies",
+    "Per-question model differences/logits/tokens",
+    "Original images/weights/tensors",
+    "Machine connection/credential information"
+  ],
+  "no_model_quality_conclusion_from_this_accounting": true
+}

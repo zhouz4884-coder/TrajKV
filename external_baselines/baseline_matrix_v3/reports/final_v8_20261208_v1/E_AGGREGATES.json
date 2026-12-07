@@ -1,0 +1,4092 @@
+{
+  "schema": "corekv.final_v8.E.official_score_and_locked_statistics.v1",
+  "status": "PASS_OFFICIAL_E_LOCKED_PRIMARY_AND_MULTIQUERY_COMPONENT_PAIRED_STATISTICS",
+  "fixture_only": false,
+  "all_E_raws_sealed_before_references": true,
+  "metric_contract": "matrix_v3_metrics_v1",
+  "core_method": "C_final_VID_C_mid_v1",
+  "core_freeze_sha256": "d29b1d5e058e51431c0f906a28a42630fb89cdef9b450f48c66f1fc3067e86ee",
+  "NSN_reader_profile": "NSNQuant_VLMStable32Logits_v1",
+  "actual_new_answer_count": 0,
+  "GPU_calls": 0,
+  "scored_raw_cells": 6656,
+  "source_counts": {
+    "source_count": 512,
+    "question_count": 640,
+    "source_counts_per_domain": {
+      "infovqa": 128,
+      "textvqa": 128,
+      "docvqa": 128,
+      "chartqa": 128
+    },
+    "question_counts_per_domain": {
+      "infovqa": 192,
+      "textvqa": 128,
+      "docvqa": 192,
+      "chartqa": 128
+    },
+    "E2_source_counts": {
+      "infovqa": 32,
+      "docvqa": 32
+    },
+    "question_slot_counts": {
+      "0": 512,
+      "1": 64,
+      "2": 64
+    }
+  },
+  "source_qualification_sha256": "7577922093c77985ccb1efb69cdf44e3937e8706581def0cd9ae67d8083207e4",
+  "source_contract_sha256": "f9140c5077f6705bf1c1faf75ad340f9d00961921a30959801d89c7ef8522cdb",
+  "method_statistical_freeze_sha256": "3485a35ba000a77d612006a1a01cb43fd17c11a379eb59e2b7e09444d045f407",
+  "raw_generation_seal_sha256": "50d463cee96874a16d2aaff93626fb857a30a505dbdaaccf204e0fb879f34e55",
+  "source_claim_scope": "Named known method-used/reserved/guard roles plus original/RGB and declared perceptual near-duplicate scope; not pretraining-unseen or exhaustive semantic equivalence",
+  "train_split_shift_disclosed": true,
+  "allowed_splits": {
+    "infovqa": [
+      "train"
+    ],
+    "textvqa": [
+      "train"
+    ],
+    "docvqa": [
+      "train"
+    ],
+    "chartqa": [
+      "train"
+    ]
+  },
+  "pretraining_unseen_claimed": false,
+  "primary_families": {
+    "E1": [
+      "Core_mid - Native",
+      "Core_mid - KVzip_near_mid"
+    ],
+    "E1_X": [
+      "Core_mid - X_near_mid"
+    ],
+    "E3": [
+      "Core_mid - Native",
+      "Core_high - Native",
+      "Core_high - Core_mid"
+    ]
+  },
+  "E2_query_slot_intervals_descriptive": true,
+  "independent_n_not_multiplied_by_models_or_methods": true,
+  "analyses": {
+    "E1_M1": {
+      "model": "M1",
+      "source_denominator": {
+        "qualified_parent_components": 512,
+        "questions": 512,
+        "questions_per_domain": {
+          "Info": 128,
+          "Text": 128,
+          "Doc": 128,
+          "Chart": 128
+        },
+        "ordered_component_commitment": "fac70d1b81f926dcb7349f73afcd1acea45f04ebd86b001f901626dd9c3cad06",
+        "component_identities_public": false,
+        "model_count_not_an_independent_sample_multiplier": true
+      },
+      "statistical_contract": {
+        "replicates": 20000,
+        "seed": 20261207,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "prequalified_parent_component",
+        "joint_cluster_count": 512,
+        "same_sources_share_joint_draws_across_models": true,
+        "original_bootstrap_code_object_unchanged": true,
+        "old_observed_panel_seed_not_used": true
+      },
+      "aggregates": [
+        {
+          "method": "Native",
+          "macro_score_pp": 94.33262472830091,
+          "macro_interval_pp": [
+            92.40773094989248,
+            96.15045666430376
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 94.37934027777777,
+              "interval_pp": [
+                90.3291721781305,
+                97.82096104725414
+              ]
+            },
+            {
+              "dataset": "Text",
+              "score_pp": 97.96875,
+              "interval_pp": [
+                95.72723607038124,
+                99.61538461538461
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 99.04490863542588,
+              "interval_pp": [
+                97.20976487249908,
+                99.97387669801464
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "score_pp": 85.9375,
+              "interval_pp": [
+                79.64601769911505,
+                91.66666666666667
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 48591011840,
+          "elements_sum": 24295505920,
+          "pooled_complete_owner_BPE": 16.0,
+          "question_mean_complete_owner_BPE": 16.0
+        },
+        {
+          "method": "CoreKV_mid",
+          "macro_score_pp": 92.9333505169105,
+          "macro_interval_pp": [
+            90.80598446192629,
+            94.94539409385716
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 92.06550014655484,
+              "interval_pp": [
+                87.40965520208638,
+                96.03954085235546
+              ]
+            },
+            {
+              "dataset": "Text",
+              "score_pp": 97.03125,
+              "interval_pp": [
+                94.11764705882354,
+                99.2647396114409
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 96.69915192108714,
+              "interval_pp": [
+                93.6173977282666,
+                99.11765410187064
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "score_pp": 85.9375,
+              "interval_pp": [
+                79.66101694915254,
+                91.66666666666667
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 4709924864,
+          "elements_sum": 24295505920,
+          "pooled_complete_owner_BPE": 1.5508793698748382,
+          "question_mean_complete_owner_BPE": 1.5557063241318172
+        },
+        {
+          "method": "KVzip_nearcap_mid",
+          "macro_score_pp": 88.93426932325403,
+          "macro_interval_pp": [
+            86.40958866261823,
+            91.39956494270922
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 84.32533473973692,
+              "interval_pp": [
+                78.31441356209069,
+                89.81714064519102
+              ]
+            },
+            {
+              "dataset": "Text",
+              "score_pp": 95.390625,
+              "interval_pp": [
+                91.7948717948718,
+                98.36220091484869
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 95.55236755327917,
+              "interval_pp": [
+                92.07577832313048,
+                98.35633856168887
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "score_pp": 80.46875,
+              "interval_pp": [
+                73.33333333333333,
+                87.2
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 4709739160,
+          "elements_sum": 24295505920,
+          "pooled_complete_owner_BPE": 1.5508182214466106,
+          "question_mean_complete_owner_BPE": 1.5556359492799863
+        },
+        {
+          "method": "NSN_b1_W64_R64_Stable32",
+          "macro_score_pp": 0.5180274461269656,
+          "macro_interval_pp": [
+            0.09803921568627452,
+            1.114071124936784
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 0.8772568433313921,
+              "interval_pp": [
+                0.0,
+                2.291741779219939
+              ]
+            },
+            {
+              "dataset": "Text",
+              "score_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 0.4136029411764706,
+              "interval_pp": [
+                0.0,
+                1.3459621136590232
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "score_pp": 0.78125,
+              "interval_pp": [
+                0.0,
+                2.542372881355932
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 4223641632,
+          "elements_sum": 24295505920,
+          "pooled_complete_owner_BPE": 1.3907565114001132,
+          "question_mean_complete_owner_BPE": 1.391298163134833
+        }
+      ],
+      "paired": [
+        {
+          "a": "CoreKV_mid",
+          "b": "Native",
+          "delta_pp": -1.39927421139042,
+          "interval_pp": [
+            -2.8819664446394406,
+            0.00010569424848440132
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": -2.313840131222932,
+              "interval_pp": [
+                -6.228897023025844,
+                1.2893157878395707
+              ]
+            },
+            {
+              "dataset": "Text",
+              "delta_pp": -0.9375,
+              "interval_pp": [
+                -2.4193548387096797,
+                0.0
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": -2.345756714338748,
+              "interval_pp": [
+                -5.4743096775551106,
+                0.26093902037981725
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "delta_pp": 0.0,
+              "interval_pp": [
+                -3.125,
+                3.149606299212593
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 512,
+            "signed_bytes_sum": -43881086976,
+            "signed_bytes_mean": -85705248.0,
+            "signed_bytes_min": -119350647,
+            "signed_bytes_max": -13128567,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -119350647.0,
+              -92814711.0,
+              -92814711.0,
+              -92814711.0,
+              -13128567.0
+            ],
+            "signed_question_mean_bpe_gap": -14.444293675868183,
+            "signed_pooled_bpe_gap": -14.449120630125162
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "KVzip_nearcap_mid",
+          "delta_pp": 3.9990811936564725,
+          "interval_pp": [
+            1.839198769540611,
+            6.172074894556059
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 7.740165406817923,
+              "interval_pp": [
+                2.3484079230219383,
+                13.46850154955528
+              ]
+            },
+            {
+              "dataset": "Text",
+              "delta_pp": 1.640625,
+              "interval_pp": [
+                -0.5405405405405332,
+                4.336331988547633
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 1.1467843678079674,
+              "interval_pp": [
+                -2.5350798722095735,
+                4.90776972725818
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "delta_pp": 5.46875,
+              "interval_pp": [
+                0.7518796992481214,
+                10.606060606060609
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 512,
+            "signed_bytes_sum": 185704,
+            "signed_bytes_mean": 362.703125,
+            "signed_bytes_min": 17,
+            "signed_bytes_max": 425,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              17.0,
+              401.0,
+              401.0,
+              401.0,
+              425.0
+            ],
+            "signed_question_mean_bpe_gap": 7.037485183096257e-05,
+            "signed_pooled_bpe_gap": 6.114842822750324e-05
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "NSN_b1_W64_R64_Stable32",
+          "delta_pp": 92.41532307078353,
+          "interval_pp": [
+            90.19669045143574,
+            94.52161966157564
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 91.18824330322344,
+              "interval_pp": [
+                86.45508993498265,
+                95.2936515757376
+              ]
+            },
+            {
+              "dataset": "Text",
+              "delta_pp": 97.03125,
+              "interval_pp": [
+                94.11764705882354,
+                99.2647396114409
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 96.28554897991067,
+              "interval_pp": [
+                92.6619714646253,
+                99.11200053742232
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "delta_pp": 85.15625,
+              "interval_pp": [
+                78.68852459016394,
+                91.0569105691057
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 512,
+            "signed_bytes_sum": 486283232,
+            "signed_bytes_mean": 949771.9375,
+            "signed_bytes_min": 260875,
+            "signed_bytes_max": 1292499,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              260875.0,
+              1014995.0,
+              1014995.0,
+              1014995.0,
+              1292499.0
+            ],
+            "signed_question_mean_bpe_gap": 0.16440816099698446,
+            "signed_pooled_bpe_gap": 0.16012285847472485
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        }
+      ]
+    },
+    "E2_M1_all3": {
+      "model": "M1",
+      "source_denominator": {
+        "qualified_parent_components": 64,
+        "questions": 192,
+        "questions_per_domain": {
+          "Info": 96,
+          "Doc": 96
+        },
+        "ordered_component_commitment": "78a768b0cd7ad00e458d56f7a823eee4a43fb0c899a79bb0b738fba730a92b7a",
+        "component_identities_public": false,
+        "model_count_not_an_independent_sample_multiplier": true
+      },
+      "statistical_contract": {
+        "replicates": 20000,
+        "seed": 20261207,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "prequalified_parent_component",
+        "joint_cluster_count": 64,
+        "same_sources_share_joint_draws_across_models": true,
+        "original_bootstrap_code_object_unchanged": true,
+        "old_observed_panel_seed_not_used": true
+      },
+      "aggregates": [
+        {
+          "method": "Native",
+          "macro_score_pp": 97.3744322152341,
+          "macro_interval_pp": [
+            95.41630428760388,
+            98.98541276525309
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 96.01273148148148,
+              "interval_pp": [
+                92.68817204301075,
+                98.66962647632153
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 98.73613294898672,
+              "interval_pp": [
+                96.30619613324015,
+                99.97971190910935
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 19113443328,
+          "elements_sum": 9556721664,
+          "pooled_complete_owner_BPE": 16.0,
+          "question_mean_complete_owner_BPE": 16.0
+        },
+        {
+          "method": "CoreKV_mid",
+          "macro_score_pp": 92.82076719576719,
+          "macro_interval_pp": [
+            89.59223885171821,
+            95.76699994375649
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 89.36838624338624,
+              "interval_pp": [
+                84.03437412976886,
+                94.23137125220458
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 96.27314814814815,
+              "interval_pp": [
+                92.4554183813443,
+                99.32461873638344
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 1851711168,
+          "elements_sum": 9556721664,
+          "pooled_complete_owner_BPE": 1.5500806515902732,
+          "question_mean_complete_owner_BPE": 1.551325023478391
+        },
+        {
+          "method": "KVzip_nearcap_mid",
+          "macro_score_pp": 89.68522108221944,
+          "macro_interval_pp": [
+            85.2305729174942,
+            93.61085797669374
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 85.6035052910053,
+              "interval_pp": [
+                77.77777777777779,
+                92.28740112292742
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 93.76693687343358,
+              "interval_pp": [
+                89.2265277260343,
+                97.56087497133356
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 1851648576,
+          "elements_sum": 9556721664,
+          "pooled_complete_owner_BPE": 1.5500282553797728,
+          "question_mean_complete_owner_BPE": 1.5512705873740231
+        },
+        {
+          "method": "NSN_b1_W64_R64_Stable32",
+          "macro_score_pp": 1.52880663221666,
+          "macro_interval_pp": [
+            0.28665028665028663,
+            3.1593086594484356
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 1.6905091244418562,
+              "interval_pp": [
+                0.0,
+                4.40691127936323
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 1.3671041399914639,
+              "interval_pp": [
+                0.0,
+                3.4797801963294916
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 1661221848,
+          "elements_sum": 9556721664,
+          "pooled_complete_owner_BPE": 1.390620680527125,
+          "question_mean_complete_owner_BPE": 1.3907584693561608
+        }
+      ],
+      "paired": [
+        {
+          "a": "CoreKV_mid",
+          "b": "Native",
+          "delta_pp": -4.553665019466905,
+          "interval_pp": [
+            -7.316387466905691,
+            -2.12093485033195
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": -6.644345238095241,
+              "interval_pp": [
+                -11.306306306306297,
+                -2.6530612244898037
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": -2.4629848008385693,
+              "interval_pp": [
+                -5.777833271673457,
+                0.09578544061302807
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 192,
+            "signed_bytes_sum": -17261732160,
+            "signed_bytes_mean": -89904855.0,
+            "signed_bytes_min": -119350647,
+            "signed_bytes_max": -39687543,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -119350647.0,
+              -92814711.0,
+              -92814711.0,
+              -92814711.0,
+              -39687543.0
+            ],
+            "signed_question_mean_bpe_gap": -14.448674976521609,
+            "signed_pooled_bpe_gap": -14.449919348409727
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "KVzip_nearcap_mid",
+          "delta_pp": 3.135546113547754,
+          "interval_pp": [
+            -0.6650024246439841,
+            6.9222956703697465
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 3.764880952380935,
+              "interval_pp": [
+                -2.1838428770552456,
+                9.85491307634165
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 2.5062112747145733,
+              "interval_pp": [
+                -2.2315646808519554,
+                7.313669010489177
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 192,
+            "signed_bytes_sum": 62592,
+            "signed_bytes_mean": 326.0,
+            "signed_bytes_min": 17,
+            "signed_bytes_max": 425,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              17.0,
+              377.0,
+              401.0,
+              401.0,
+              425.0
+            ],
+            "signed_question_mean_bpe_gap": 5.4436104367920067e-05,
+            "signed_pooled_bpe_gap": 5.239621050032916e-05
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "NSN_b1_W64_R64_Stable32",
+          "delta_pp": 91.29196056355053,
+          "interval_pp": [
+            87.70514238702619,
+            94.58501956405428
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 87.67787711894438,
+              "interval_pp": [
+                82.20785293642855,
+                92.72148044402947
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 94.90604400815668,
+              "interval_pp": [
+                89.99621848813294,
+                98.76543209876543
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 192,
+            "signed_bytes_sum": 190489320,
+            "signed_bytes_mean": 992131.875,
+            "signed_bytes_min": 515339,
+            "signed_bytes_max": 1292499,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              515339.0,
+              1014995.0,
+              1014995.0,
+              1014995.0,
+              1292499.0
+            ],
+            "signed_question_mean_bpe_gap": 0.16056655412223061,
+            "signed_pooled_bpe_gap": 0.15945997106314805
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        }
+      ]
+    },
+    "E2_M1_Q1": {
+      "model": "M1",
+      "source_denominator": {
+        "qualified_parent_components": 64,
+        "questions": 64,
+        "questions_per_domain": {
+          "Info": 32,
+          "Doc": 32
+        },
+        "ordered_component_commitment": "78a768b0cd7ad00e458d56f7a823eee4a43fb0c899a79bb0b738fba730a92b7a",
+        "component_identities_public": false,
+        "model_count_not_an_independent_sample_multiplier": true
+      },
+      "statistical_contract": {
+        "replicates": 20000,
+        "seed": 20261207,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "prequalified_parent_component",
+        "joint_cluster_count": 64,
+        "same_sources_share_joint_draws_across_models": true,
+        "original_bootstrap_code_object_unchanged": true,
+        "old_observed_panel_seed_not_used": true
+      },
+      "aggregates": [
+        {
+          "method": "Native",
+          "macro_score_pp": 96.00694444444444,
+          "macro_interval_pp": [
+            91.15961199294533,
+            99.64726631393297
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 92.36111111111111,
+              "interval_pp": [
+                82.66666666666669,
+                99.62962962962962
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 99.65277777777777,
+              "interval_pp": [
+                98.83040935672516,
+                100.0
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 6371147776,
+          "elements_sum": 3185573888,
+          "pooled_complete_owner_BPE": 16.0,
+          "question_mean_complete_owner_BPE": 16.0
+        },
+        {
+          "method": "CoreKV_mid",
+          "macro_score_pp": 91.48313492063491,
+          "macro_interval_pp": [
+            84.78799334548633,
+            96.97811613697033
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 87.89682539682539,
+              "interval_pp": [
+                76.48786976911977,
+                97.05900036782388
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 95.06944444444444,
+              "interval_pp": [
+                87.50952676814745,
+                100.0
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 617237056,
+          "elements_sum": 3185573888,
+          "pooled_complete_owner_BPE": 1.5500806515902732,
+          "question_mean_complete_owner_BPE": 1.5513250234783913
+        },
+        {
+          "method": "KVzip_nearcap_mid",
+          "macro_score_pp": 89.52100302840435,
+          "macro_interval_pp": [
+            82.61620819551946,
+            95.4142724582649
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 81.57986111111111,
+              "interval_pp": [
+                68.0657848324515,
+                93.0
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 97.46214494569757,
+              "interval_pp": [
+                93.81313613895851,
+                99.91789819376027
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 617216192,
+          "elements_sum": 3185573888,
+          "pooled_complete_owner_BPE": 1.5500282553797728,
+          "question_mean_complete_owner_BPE": 1.5512705873740233
+        },
+        {
+          "method": "NSN_b1_W64_R64_Stable32",
+          "macro_score_pp": 1.7545136866627842,
+          "macro_interval_pp": [
+            0.0,
+            4.428145020384392
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 3.5090273733255684,
+              "interval_pp": [
+                0.0,
+                8.856290040768783
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 553740616,
+          "elements_sum": 3185573888,
+          "pooled_complete_owner_BPE": 1.390620680527125,
+          "question_mean_complete_owner_BPE": 1.3907584693561605
+        }
+      ],
+      "paired": [
+        {
+          "a": "CoreKV_mid",
+          "b": "Native",
+          "delta_pp": -4.5238095238095255,
+          "interval_pp": [
+            -9.806265980960077,
+            -0.6306306306306197
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": -4.464285714285722,
+              "interval_pp": [
+                -12.244897959183675,
+                0.0
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": -4.583333333333329,
+              "interval_pp": [
+                -12.121212121212125,
+                0.0
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 64,
+            "signed_bytes_sum": -5753910720,
+            "signed_bytes_mean": -89904855.0,
+            "signed_bytes_min": -119350647,
+            "signed_bytes_max": -39687543,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -119350647.0,
+              -92814711.0,
+              -92814711.0,
+              -92814711.0,
+              -39687543.0
+            ],
+            "signed_question_mean_bpe_gap": -14.448674976521609,
+            "signed_pooled_bpe_gap": -14.449919348409727
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "KVzip_nearcap_mid",
+          "delta_pp": 1.9621318922305733,
+          "interval_pp": [
+            -4.860735357739568,
+            8.617517897590053
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 6.316964285714278,
+              "interval_pp": [
+                -5.396896258503396,
+                18.537521258503382
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": -2.392700501253131,
+              "interval_pp": [
+                -9.841412742382278,
+                1.8746867167919845
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 64,
+            "signed_bytes_sum": 20864,
+            "signed_bytes_mean": 326.0,
+            "signed_bytes_min": 17,
+            "signed_bytes_max": 425,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              17.0,
+              377.0,
+              401.0,
+              401.0,
+              425.0
+            ],
+            "signed_question_mean_bpe_gap": 5.4436104367920067e-05,
+            "signed_pooled_bpe_gap": 5.239621050032916e-05
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "NSN_b1_W64_R64_Stable32",
+          "delta_pp": 89.72862123397213,
+          "interval_pp": [
+            82.72119971571416,
+            95.58900481098323
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 84.38779802349983,
+              "interval_pp": [
+                72.34708033467122,
+                94.49120273109243
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 95.06944444444444,
+              "interval_pp": [
+                87.50952676814745,
+                100.0
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 64,
+            "signed_bytes_sum": 63496440,
+            "signed_bytes_mean": 992131.875,
+            "signed_bytes_min": 515339,
+            "signed_bytes_max": 1292499,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              515339.0,
+              1014995.0,
+              1014995.0,
+              1014995.0,
+              1292499.0
+            ],
+            "signed_question_mean_bpe_gap": 0.16056655412223061,
+            "signed_pooled_bpe_gap": 0.15945997106314805
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        }
+      ]
+    },
+    "E2_M1_Q2": {
+      "model": "M1",
+      "source_denominator": {
+        "qualified_parent_components": 64,
+        "questions": 64,
+        "questions_per_domain": {
+          "Info": 32,
+          "Doc": 32
+        },
+        "ordered_component_commitment": "78a768b0cd7ad00e458d56f7a823eee4a43fb0c899a79bb0b738fba730a92b7a",
+        "component_identities_public": false,
+        "model_count_not_an_independent_sample_multiplier": true
+      },
+      "statistical_contract": {
+        "replicates": 20000,
+        "seed": 20261207,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "prequalified_parent_component",
+        "joint_cluster_count": 64,
+        "same_sources_share_joint_draws_across_models": true,
+        "original_bootstrap_code_object_unchanged": true,
+        "old_observed_panel_seed_not_used": true
+      },
+      "aggregates": [
+        {
+          "method": "Native",
+          "macro_score_pp": 97.52604166666666,
+          "macro_interval_pp": [
+            93.66835585585586,
+            100.0
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 98.17708333333333,
+              "interval_pp": [
+                95.34313725490198,
+                100.0
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 96.875,
+              "interval_pp": [
+                89.65517241379311,
+                100.0
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 6371147776,
+          "elements_sum": 3185573888,
+          "pooled_complete_owner_BPE": 16.0,
+          "question_mean_complete_owner_BPE": 16.0
+        },
+        {
+          "method": "CoreKV_mid",
+          "macro_score_pp": 95.72916666666666,
+          "macro_interval_pp": [
+            90.62086951104979,
+            99.50980392156863
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 97.70833333333333,
+              "interval_pp": [
+                94.19354838709677,
+                100.0
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 93.75,
+              "interval_pp": [
+                84.21052631578948,
+                100.0
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 617237056,
+          "elements_sum": 3185573888,
+          "pooled_complete_owner_BPE": 1.5500806515902732,
+          "question_mean_complete_owner_BPE": 1.5513250234783913
+        },
+        {
+          "method": "KVzip_nearcap_mid",
+          "macro_score_pp": 92.95014880952381,
+          "macro_interval_pp": [
+            86.6870910698497,
+            97.91871921182266
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 93.48958333333333,
+              "interval_pp": [
+                85.25641025641026,
+                99.16666666666667
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 92.41071428571429,
+              "interval_pp": [
+                82.4884792626728,
+                100.0
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 617216192,
+          "elements_sum": 3185573888,
+          "pooled_complete_owner_BPE": 1.5500282553797728,
+          "question_mean_complete_owner_BPE": 1.5512705873740233
+        },
+        {
+          "method": "NSN_b1_W64_R64_Stable32",
+          "macro_score_pp": 1.837588028169014,
+          "macro_interval_pp": [
+            0.0,
+            4.725248039963921
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 1.5625,
+              "interval_pp": [
+                0.0,
+                5.172413793103448
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 2.112676056338028,
+              "interval_pp": [
+                0.0,
+                6.993686255463817
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 553740616,
+          "elements_sum": 3185573888,
+          "pooled_complete_owner_BPE": 1.390620680527125,
+          "question_mean_complete_owner_BPE": 1.3907584693561605
+        }
+      ],
+      "paired": [
+        {
+          "a": "CoreKV_mid",
+          "b": "Native",
+          "delta_pp": -1.796875,
+          "interval_pp": [
+            -5.551619433198383,
+            0.0
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": -0.46875,
+              "interval_pp": [
+                -1.551724137931032,
+                0.0
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": -3.125,
+              "interval_pp": [
+                -10.34482758620689,
+                0.0
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 64,
+            "signed_bytes_sum": -5753910720,
+            "signed_bytes_mean": -89904855.0,
+            "signed_bytes_min": -119350647,
+            "signed_bytes_max": -39687543,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -119350647.0,
+              -92814711.0,
+              -92814711.0,
+              -92814711.0,
+              -39687543.0
+            ],
+            "signed_question_mean_bpe_gap": -14.448674976521609,
+            "signed_pooled_bpe_gap": -14.449919348409727
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "KVzip_nearcap_mid",
+          "delta_pp": 2.779017857142854,
+          "interval_pp": [
+            -2.8125,
+            8.806885822510836
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 4.21875,
+              "interval_pp": [
+                -0.9677419354838719,
+                12.407407407407405
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 1.3392857142857082,
+              "interval_pp": [
+                -8.0,
+                10.582010582010582
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 64,
+            "signed_bytes_sum": 20864,
+            "signed_bytes_mean": 326.0,
+            "signed_bytes_min": 17,
+            "signed_bytes_max": 425,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              17.0,
+              377.0,
+              401.0,
+              401.0,
+              425.0
+            ],
+            "signed_question_mean_bpe_gap": 5.4436104367920067e-05,
+            "signed_pooled_bpe_gap": 5.239621050032916e-05
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "NSN_b1_W64_R64_Stable32",
+          "delta_pp": 93.89157863849765,
+          "interval_pp": [
+            88.28074630579174,
+            98.38391984359725
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 96.14583333333333,
+              "interval_pp": [
+                91.41025641025642,
+                100.0
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 91.63732394366197,
+              "interval_pp": [
+                81.31731565865783,
+                100.0
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 64,
+            "signed_bytes_sum": 63496440,
+            "signed_bytes_mean": 992131.875,
+            "signed_bytes_min": 515339,
+            "signed_bytes_max": 1292499,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              515339.0,
+              1014995.0,
+              1014995.0,
+              1014995.0,
+              1292499.0
+            ],
+            "signed_question_mean_bpe_gap": 0.16056655412223061,
+            "signed_pooled_bpe_gap": 0.15945997106314805
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        }
+      ]
+    },
+    "E2_M1_Q3": {
+      "model": "M1",
+      "source_denominator": {
+        "qualified_parent_components": 64,
+        "questions": 64,
+        "questions_per_domain": {
+          "Info": 32,
+          "Doc": 32
+        },
+        "ordered_component_commitment": "78a768b0cd7ad00e458d56f7a823eee4a43fb0c899a79bb0b738fba730a92b7a",
+        "component_identities_public": false,
+        "model_count_not_an_independent_sample_multiplier": true
+      },
+      "statistical_contract": {
+        "replicates": 20000,
+        "seed": 20261207,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "prequalified_parent_component",
+        "joint_cluster_count": 64,
+        "same_sources_share_joint_draws_across_models": true,
+        "original_bootstrap_code_object_unchanged": true,
+        "old_observed_panel_seed_not_used": true
+      },
+      "aggregates": [
+        {
+          "method": "Native",
+          "macro_score_pp": 98.5903105345912,
+          "macro_interval_pp": [
+            96.53845191622518,
+            99.97051886792453
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 97.5,
+              "interval_pp": [
+                93.4375,
+                100.0
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 99.6806210691824,
+              "interval_pp": [
+                99.0718198417529,
+                100.0
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 6371147776,
+          "elements_sum": 3185573888,
+          "pooled_complete_owner_BPE": 16.0,
+          "question_mean_complete_owner_BPE": 16.0
+        },
+        {
+          "method": "CoreKV_mid",
+          "macro_score_pp": 91.25,
+          "macro_interval_pp": [
+            84.41176470588235,
+            97.0
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 82.5,
+              "interval_pp": [
+                68.82352941176471,
+                94.0
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 100.0,
+              "interval_pp": [
+                100.0,
+                100.0
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 617237056,
+          "elements_sum": 3185573888,
+          "pooled_complete_owner_BPE": 1.5500806515902732,
+          "question_mean_complete_owner_BPE": 1.5513250234783913
+        },
+        {
+          "method": "KVzip_nearcap_mid",
+          "macro_score_pp": 86.58451140873015,
+          "macro_interval_pp": [
+            78.76836046918768,
+            93.37694255896692
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 81.74107142857143,
+              "interval_pp": [
+                69.1995918367347,
+                92.611234705228
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 91.42795138888889,
+              "interval_pp": [
+                81.51021938131314,
+                98.94918355855854
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 617216192,
+          "elements_sum": 3185573888,
+          "pooled_complete_owner_BPE": 1.5500282553797728,
+          "question_mean_complete_owner_BPE": 1.5512705873740233
+        },
+        {
+          "method": "NSN_b1_W64_R64_Stable32",
+          "macro_score_pp": 0.9943181818181818,
+          "macro_interval_pp": [
+            0.0,
+            3.29153605015674
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 1.9886363636363635,
+              "interval_pp": [
+                0.0,
+                6.58307210031348
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 553740616,
+          "elements_sum": 3185573888,
+          "pooled_complete_owner_BPE": 1.390620680527125,
+          "question_mean_complete_owner_BPE": 1.3907584693561605
+        }
+      ],
+      "paired": [
+        {
+          "a": "CoreKV_mid",
+          "b": "Native",
+          "delta_pp": -7.340310534591197,
+          "interval_pp": [
+            -13.84882063286658,
+            -1.8117470476341597
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": -15.0,
+              "interval_pp": [
+                -28.064516129032256,
+                -3.9285714285714164
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 0.3193789308176065,
+              "interval_pp": [
+                0.0,
+                0.9281801582471019
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 64,
+            "signed_bytes_sum": -5753910720,
+            "signed_bytes_mean": -89904855.0,
+            "signed_bytes_min": -119350647,
+            "signed_bytes_max": -39687543,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -119350647.0,
+              -92814711.0,
+              -92814711.0,
+              -92814711.0,
+              -39687543.0
+            ],
+            "signed_question_mean_bpe_gap": -14.448674976521609,
+            "signed_pooled_bpe_gap": -14.449919348409727
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "KVzip_nearcap_mid",
+          "delta_pp": 4.665488591269842,
+          "interval_pp": [
+            -2.4181563983731293,
+            11.932830902849679
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 0.7589285714285694,
+              "interval_pp": [
+                -10.9375,
+                11.562608006912432
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 8.572048611111114,
+              "interval_pp": [
+                1.050816441441438,
+                18.489780618686847
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 64,
+            "signed_bytes_sum": 20864,
+            "signed_bytes_mean": 326.0,
+            "signed_bytes_min": 17,
+            "signed_bytes_max": 425,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              17.0,
+              377.0,
+              401.0,
+              401.0,
+              425.0
+            ],
+            "signed_question_mean_bpe_gap": 5.4436104367920067e-05,
+            "signed_pooled_bpe_gap": 5.239621050032916e-05
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "NSN_b1_W64_R64_Stable32",
+          "delta_pp": 90.25568181818181,
+          "interval_pp": [
+            83.04473304473305,
+            96.3235294117647
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 82.5,
+              "interval_pp": [
+                68.82352941176471,
+                94.0
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 98.01136363636364,
+              "interval_pp": [
+                93.41692789968653,
+                100.0
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 64,
+            "signed_bytes_sum": 63496440,
+            "signed_bytes_mean": 992131.875,
+            "signed_bytes_min": 515339,
+            "signed_bytes_max": 1292499,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              515339.0,
+              1014995.0,
+              1014995.0,
+              1014995.0,
+              1292499.0
+            ],
+            "signed_question_mean_bpe_gap": 0.16056655412223061,
+            "signed_pooled_bpe_gap": 0.15945997106314805
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        }
+      ]
+    },
+    "E1_M2": {
+      "model": "M2",
+      "source_denominator": {
+        "qualified_parent_components": 512,
+        "questions": 512,
+        "questions_per_domain": {
+          "Info": 128,
+          "Text": 128,
+          "Doc": 128,
+          "Chart": 128
+        },
+        "ordered_component_commitment": "fac70d1b81f926dcb7349f73afcd1acea45f04ebd86b001f901626dd9c3cad06",
+        "component_identities_public": false,
+        "model_count_not_an_independent_sample_multiplier": true
+      },
+      "statistical_contract": {
+        "replicates": 20000,
+        "seed": 20261207,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "prequalified_parent_component",
+        "joint_cluster_count": 512,
+        "same_sources_share_joint_draws_across_models": true,
+        "original_bootstrap_code_object_unchanged": true,
+        "old_observed_panel_seed_not_used": true
+      },
+      "aggregates": [
+        {
+          "method": "Native",
+          "macro_score_pp": 93.57016938687002,
+          "macro_interval_pp": [
+            91.5017006781013,
+            95.4840179675032
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 95.20602651903054,
+              "interval_pp": [
+                91.53908279626434,
+                98.31065346374258
+              ]
+            },
+            {
+              "dataset": "Text",
+              "score_pp": 93.75,
+              "interval_pp": [
+                89.75206611570248,
+                97.20353764288528
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 98.60590102844952,
+              "interval_pp": [
+                96.57900890414912,
+                99.86065015108052
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "score_pp": 86.71875,
+              "interval_pp": [
+                80.50795783381562,
+                92.36641221374046
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 28085489664,
+          "elements_sum": 14042742784,
+          "pooled_complete_owner_BPE": 16.000002333447284,
+          "question_mean_complete_owner_BPE": 16.000002786749878
+        },
+        {
+          "method": "CoreKV_mid",
+          "macro_score_pp": 90.73991557143003,
+          "macro_interval_pp": [
+            88.35736483261032,
+            93.02095314092793
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 90.4655856308137,
+              "interval_pp": [
+                85.40043978330849,
+                94.89522154902194
+              ]
+            },
+            {
+              "dataset": "Text",
+              "score_pp": 91.5625,
+              "interval_pp": [
+                86.75432973459289,
+                95.73529411764706
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 98.1190766549064,
+              "interval_pp": [
+                95.93884383414662,
+                99.6575332931578
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "score_pp": 82.8125,
+              "interval_pp": [
+                76.03291633646553,
+                89.16666666666667
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 2771166906,
+          "elements_sum": 14042742784,
+          "pooled_complete_owner_BPE": 1.5787040743393281,
+          "question_mean_complete_owner_BPE": 1.5900097920863598
+        },
+        {
+          "method": "KVzip_nearcap_mid",
+          "macro_score_pp": 81.73806147497571,
+          "macro_interval_pp": [
+            78.5142483768707,
+            84.87023632538451
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 75.51324047584895,
+              "interval_pp": [
+                68.27735266663497,
+                82.32921319169961
+              ]
+            },
+            {
+              "dataset": "Text",
+              "score_pp": 84.453125,
+              "interval_pp": [
+                78.2638134057971,
+                90.16263494602158
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 93.54838042405392,
+              "interval_pp": [
+                89.20814488717814,
+                97.1384201128569
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "score_pp": 73.4375,
+              "interval_pp": [
+                65.625,
+                80.95238095238095
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 2771018752,
+          "elements_sum": 14042742784,
+          "pooled_complete_owner_BPE": 1.5786196725940116,
+          "question_mean_complete_owner_BPE": 1.589908518349491
+        },
+        {
+          "method": "NSN_b1_W64_R64_Stable32",
+          "macro_score_pp": 1.9118923611111112,
+          "macro_interval_pp": [
+            0.9789062339440541,
+            2.99842950811205
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 4.972718253968254,
+              "interval_pp": [
+                2.178393745557925,
+                8.234808720320082
+              ]
+            },
+            {
+              "dataset": "Text",
+              "score_pp": 2.265625,
+              "interval_pp": [
+                0.0,
+                5.116279069767442
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 0.4092261904761905,
+              "interval_pp": [
+                0.0,
+                1.3546798029556653
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "score_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 3197693464,
+          "elements_sum": 14042742784,
+          "pooled_complete_owner_BPE": 1.821691681282311,
+          "question_mean_complete_owner_BPE": 1.8582426199974398
+        }
+      ],
+      "paired": [
+        {
+          "a": "CoreKV_mid",
+          "b": "Native",
+          "delta_pp": -2.830253815439992,
+          "interval_pp": [
+            -4.369955346386044,
+            -1.4458445047888673
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": -4.740440888216838,
+              "interval_pp": [
+                -8.633437540002568,
+                -1.568629526147944
+              ]
+            },
+            {
+              "dataset": "Text",
+              "delta_pp": -2.1875,
+              "interval_pp": [
+                -5.530438311688312,
+                0.887141577060931
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": -0.48682437354312924,
+              "interval_pp": [
+                -1.4088667742513798,
+                0.006459948320411968
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "delta_pp": -3.90625,
+              "interval_pp": [
+                -7.563025210084035,
+                -0.8130081300813004
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 512,
+            "signed_bytes_sum": -25314322758,
+            "signed_bytes_mean": -49442036.63671875,
+            "signed_bytes_min": -66152115,
+            "signed_bytes_max": -13128567,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -66152115.0,
+              -64161015.0,
+              -51625197.0,
+              -32511195.0,
+              -13128567.0
+            ],
+            "signed_question_mean_bpe_gap": -14.40999299466352,
+            "signed_pooled_bpe_gap": -14.421298259107955
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "KVzip_nearcap_mid",
+          "delta_pp": 9.00185409645431,
+          "interval_pp": [
+            6.3318664621586755,
+            11.760003733623304
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 14.95234515496476,
+              "interval_pp": [
+                8.744850163071598,
+                21.523455487699167
+              ]
+            },
+            {
+              "dataset": "Text",
+              "delta_pp": 7.109375,
+              "interval_pp": [
+                1.8897637795275557,
+                12.562154067783748
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 4.570696230852477,
+              "interval_pp": [
+                1.2606737777288537,
+                8.413920134983115
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "delta_pp": 9.375,
+              "interval_pp": [
+                3.5714285714285694,
+                15.384615384615373
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 512,
+            "signed_bytes_sum": 148154,
+            "signed_bytes_mean": 289.36328125,
+            "signed_bytes_min": 1,
+            "signed_bytes_max": 513,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              1.0,
+              145.0,
+              345.0,
+              425.0,
+              513.0
+            ],
+            "signed_question_mean_bpe_gap": 0.00010127373686881461,
+            "signed_pooled_bpe_gap": 8.440174531647962e-05
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "NSN_b1_W64_R64_Stable32",
+          "delta_pp": 88.82802321031892,
+          "interval_pp": [
+            86.19313906295318,
+            91.31349378549706
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 85.49286737684545,
+              "interval_pp": [
+                79.61434602656496,
+                90.85442443020845
+              ]
+            },
+            {
+              "dataset": "Text",
+              "delta_pp": 89.296875,
+              "interval_pp": [
+                83.86545928716315,
+                94.03225806451613
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 97.7098504644302,
+              "interval_pp": [
+                95.40725179365498,
+                99.41061857265417
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "delta_pp": 82.8125,
+              "interval_pp": [
+                76.03291633646553,
+                89.16666666666667
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 512,
+            "signed_bytes_sum": -426526558,
+            "signed_bytes_mean": -833059.68359375,
+            "signed_bytes_min": -2803081,
+            "signed_bytes_max": 702303,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -2803081.0,
+              -1533737.0,
+              -519777.0,
+              20683.0,
+              702303.0
+            ],
+            "signed_question_mean_bpe_gap": -0.2682328279110799,
+            "signed_pooled_bpe_gap": -0.2429876069429828
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        }
+      ]
+    },
+    "E2_M2_all3": {
+      "model": "M2",
+      "source_denominator": {
+        "qualified_parent_components": 64,
+        "questions": 192,
+        "questions_per_domain": {
+          "Info": 96,
+          "Doc": 96
+        },
+        "ordered_component_commitment": "78a768b0cd7ad00e458d56f7a823eee4a43fb0c899a79bb0b738fba730a92b7a",
+        "component_identities_public": false,
+        "model_count_not_an_independent_sample_multiplier": true
+      },
+      "statistical_contract": {
+        "replicates": 20000,
+        "seed": 20261207,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "prequalified_parent_component",
+        "joint_cluster_count": 64,
+        "same_sources_share_joint_draws_across_models": true,
+        "original_bootstrap_code_object_unchanged": true,
+        "old_observed_panel_seed_not_used": true
+      },
+      "aggregates": [
+        {
+          "method": "Native",
+          "macro_score_pp": 95.52567761997587,
+          "macro_interval_pp": [
+            92.3695214052901,
+            98.15605522922125
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 91.89208553791887,
+              "interval_pp": [
+                85.71428571428572,
+                96.99950134374737
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 99.15926970203286,
+              "interval_pp": [
+                97.61342052449132,
+                100.0
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 13084239360,
+          "elements_sum": 6542118912,
+          "pooled_complete_owner_BPE": 16.00000187829053,
+          "question_mean_complete_owner_BPE": 16.00000197072629
+        },
+        {
+          "method": "CoreKV_mid",
+          "macro_score_pp": 93.81983716413541,
+          "macro_interval_pp": [
+            90.47848714746513,
+            96.75463556505223
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 88.72078924162258,
+              "interval_pp": [
+                82.18252190362405,
+                94.44444444444444
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 98.91888508664825,
+              "interval_pp": [
+                97.37697390855286,
+                99.85119047619048
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 1281223956,
+          "elements_sum": 6542118912,
+          "pooled_complete_owner_BPE": 1.5667388174799353,
+          "question_mean_complete_owner_BPE": 1.5688603400348409
+        },
+        {
+          "method": "KVzip_nearcap_mid",
+          "macro_score_pp": 83.33249261620526,
+          "macro_interval_pp": [
+            78.1727554651344,
+            88.1198407100949
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 72.94308574879227,
+              "interval_pp": [
+                64.1778444255215,
+                81.3565301120448
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 93.72189948361823,
+              "interval_pp": [
+                88.04972124987006,
+                98.12478766732238
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 1281170304,
+          "elements_sum": 6542118912,
+          "pooled_complete_owner_BPE": 1.5666732093786804,
+          "question_mean_complete_owner_BPE": 1.5687895005005592
+        },
+        {
+          "method": "NSN_b1_W64_R64_Stable32",
+          "macro_score_pp": 2.1252893518518516,
+          "macro_interval_pp": [
+            0.3017241379310345,
+            4.658369826368991
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 3.7297453703703702,
+              "interval_pp": [
+                0.5,
+                8.692480359147027
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 0.5208333333333334,
+              "interval_pp": [
+                0.0,
+                1.7241379310344827
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 1407945288,
+          "elements_sum": 6542118912,
+          "pooled_complete_owner_BPE": 1.7216994150533715,
+          "question_mean_complete_owner_BPE": 1.7356065097320441
+        }
+      ],
+      "paired": [
+        {
+          "a": "CoreKV_mid",
+          "b": "Native",
+          "delta_pp": -1.7058404558404519,
+          "interval_pp": [
+            -3.6070800114917674,
+            -0.15007915559385215
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": -3.1712962962962905,
+              "interval_pp": [
+                -6.960784313725483,
+                -0.04778972520908553
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": -0.2403846153846132,
+              "interval_pp": [
+                -0.6410256410256352,
+                0.0
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 192,
+            "signed_bytes_sum": -11803015404,
+            "signed_bytes_mean": -61474038.5625,
+            "signed_bytes_min": -66025527,
+            "signed_bytes_max": -17244279,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -66025527.0,
+              -64161015.0,
+              -64161015.0,
+              -63349141.5,
+              -17244279.0
+            ],
+            "signed_question_mean_bpe_gap": -14.43114163069145,
+            "signed_pooled_bpe_gap": -14.433263060810596
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "KVzip_nearcap_mid",
+          "delta_pp": 10.487344547930164,
+          "interval_pp": [
+            6.63699637227325,
+            14.540029730149424
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 15.777703492830312,
+              "interval_pp": [
+                9.1183225420469,
+                22.594379041956017
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 5.196985603030015,
+              "interval_pp": [
+                1.4245014245014147,
+                9.869946311823456
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 192,
+            "signed_bytes_sum": 53652,
+            "signed_bytes_mean": 279.4375,
+            "signed_bytes_min": 1,
+            "signed_bytes_max": 505,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              1.0,
+              231.0,
+              345.0,
+              345.0,
+              505.0
+            ],
+            "signed_question_mean_bpe_gap": 7.083953428150763e-05,
+            "signed_pooled_bpe_gap": 6.56081012548859e-05
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "NSN_b1_W64_R64_Stable32",
+          "delta_pp": 91.69454781228356,
+          "interval_pp": [
+            87.1921711475176,
+            95.52768854649207
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 84.99104387125222,
+              "interval_pp": [
+                76.14200322230583,
+                92.46656509826153
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 98.39805175331492,
+              "interval_pp": [
+                96.58321016215753,
+                99.74106353416698
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 192,
+            "signed_bytes_sum": -126721332,
+            "signed_bytes_mean": -660006.9375,
+            "signed_bytes_min": -2599063,
+            "signed_bytes_max": 664375,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -2599063.0,
+              -1010917.0,
+              -519777.0,
+              -371695.0,
+              664375.0
+            ],
+            "signed_question_mean_bpe_gap": -0.16674616969720354,
+            "signed_pooled_bpe_gap": -0.15496059757343647
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        }
+      ]
+    },
+    "E2_M2_Q1": {
+      "model": "M2",
+      "source_denominator": {
+        "qualified_parent_components": 64,
+        "questions": 64,
+        "questions_per_domain": {
+          "Info": 32,
+          "Doc": 32
+        },
+        "ordered_component_commitment": "78a768b0cd7ad00e458d56f7a823eee4a43fb0c899a79bb0b738fba730a92b7a",
+        "component_identities_public": false,
+        "model_count_not_an_independent_sample_multiplier": true
+      },
+      "statistical_contract": {
+        "replicates": 20000,
+        "seed": 20261207,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "prequalified_parent_component",
+        "joint_cluster_count": 64,
+        "same_sources_share_joint_draws_across_models": true,
+        "original_bootstrap_code_object_unchanged": true,
+        "old_observed_panel_seed_not_used": true
+      },
+      "aggregates": [
+        {
+          "method": "Native",
+          "macro_score_pp": 95.2612433862434,
+          "macro_interval_pp": [
+            90.25303809263168,
+            99.08425715965399
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 92.5512566137566,
+              "interval_pp": [
+                82.87037037037037,
+                99.52380952380953
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 97.97123015873017,
+              "interval_pp": [
+                94.4867724867725,
+                100.0
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 4361413120,
+          "elements_sum": 2180706304,
+          "pooled_complete_owner_BPE": 16.00000187829053,
+          "question_mean_complete_owner_BPE": 16.00000197072629
+        },
+        {
+          "method": "CoreKV_mid",
+          "macro_score_pp": 92.10285663410663,
+          "macro_interval_pp": [
+            85.6666695260105,
+            97.49540452333281
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 86.47486772486772,
+              "interval_pp": [
+                74.07407407407408,
+                96.55172413793103
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 97.73084554334554,
+              "interval_pp": [
+                94.26531730377886,
+                99.76958525345623
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 427074652,
+          "elements_sum": 2180706304,
+          "pooled_complete_owner_BPE": 1.5667388174799353,
+          "question_mean_complete_owner_BPE": 1.5688603400348407
+        },
+        {
+          "method": "KVzip_nearcap_mid",
+          "macro_score_pp": 81.72270249376228,
+          "macro_interval_pp": [
+            72.94729542178528,
+            89.85791896189914
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 71.43342391304348,
+              "interval_pp": [
+                56.15877329192546,
+                85.71428571428571
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 92.01198107448107,
+              "interval_pp": [
+                82.45188638818445,
+                98.85899541071954
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 427056768,
+          "elements_sum": 2180706304,
+          "pooled_complete_owner_BPE": 1.5666732093786804,
+          "question_mean_complete_owner_BPE": 1.5687895005005592
+        },
+        {
+          "method": "NSN_b1_W64_R64_Stable32",
+          "macro_score_pp": 1.0416666666666667,
+          "macro_interval_pp": [
+            0.0,
+            3.4482758620689653
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 2.0833333333333335,
+              "interval_pp": [
+                0.0,
+                6.896551724137931
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 469315096,
+          "elements_sum": 2180706304,
+          "pooled_complete_owner_BPE": 1.7216994150533715,
+          "question_mean_complete_owner_BPE": 1.7356065097320443
+        }
+      ],
+      "paired": [
+        {
+          "a": "CoreKV_mid",
+          "b": "Native",
+          "delta_pp": -3.1583867521367566,
+          "interval_pp": [
+            -7.969566420983426,
+            0.09259259259258101
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": -6.076388888888886,
+              "interval_pp": [
+                -15.643274853801174,
+                0.34722222222222854
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": -0.2403846153846274,
+              "interval_pp": [
+                -0.7957559681697575,
+                0.0
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 64,
+            "signed_bytes_sum": -3934338468,
+            "signed_bytes_mean": -61474038.5625,
+            "signed_bytes_min": -66025527,
+            "signed_bytes_max": -17244279,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -66025527.0,
+              -64161015.0,
+              -64161015.0,
+              -63349141.5,
+              -17244279.0
+            ],
+            "signed_question_mean_bpe_gap": -14.43114163069145,
+            "signed_pooled_bpe_gap": -14.433263060810596
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "KVzip_nearcap_mid",
+          "delta_pp": 10.380154140344352,
+          "interval_pp": [
+            2.896570439476633,
+            18.408562120635906
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 15.041443811824237,
+              "interval_pp": [
+                1.2622720897615802,
+                29.43328508290228
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 5.718864468864467,
+              "interval_pp": [
+                0.4462568681318528,
+                13.527133949590533
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 64,
+            "signed_bytes_sum": 17884,
+            "signed_bytes_mean": 279.4375,
+            "signed_bytes_min": 1,
+            "signed_bytes_max": 505,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              1.0,
+              231.0,
+              345.0,
+              345.0,
+              505.0
+            ],
+            "signed_question_mean_bpe_gap": 7.083953428150763e-05,
+            "signed_pooled_bpe_gap": 6.56081012548859e-05
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "NSN_b1_W64_R64_Stable32",
+          "delta_pp": 91.06118996743996,
+          "interval_pp": [
+            84.46729223118112,
+            96.72634121304968
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 84.39153439153439,
+              "interval_pp": [
+                71.45627378631765,
+                95.45473045473044
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 97.73084554334554,
+              "interval_pp": [
+                94.26531730377886,
+                99.76958525345623
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 64,
+            "signed_bytes_sum": -42240444,
+            "signed_bytes_mean": -660006.9375,
+            "signed_bytes_min": -2599063,
+            "signed_bytes_max": 664375,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -2599063.0,
+              -1010917.0,
+              -519777.0,
+              -371695.0,
+              664375.0
+            ],
+            "signed_question_mean_bpe_gap": -0.16674616969720354,
+            "signed_pooled_bpe_gap": -0.15496059757343647
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        }
+      ]
+    },
+    "E2_M2_Q2": {
+      "model": "M2",
+      "source_denominator": {
+        "qualified_parent_components": 64,
+        "questions": 64,
+        "questions_per_domain": {
+          "Info": 32,
+          "Doc": 32
+        },
+        "ordered_component_commitment": "78a768b0cd7ad00e458d56f7a823eee4a43fb0c899a79bb0b738fba730a92b7a",
+        "component_identities_public": false,
+        "model_count_not_an_independent_sample_multiplier": true
+      },
+      "statistical_contract": {
+        "replicates": 20000,
+        "seed": 20261207,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "prequalified_parent_component",
+        "joint_cluster_count": 64,
+        "same_sources_share_joint_draws_across_models": true,
+        "original_bootstrap_code_object_unchanged": true,
+        "old_observed_panel_seed_not_used": true
+      },
+      "aggregates": [
+        {
+          "method": "Native",
+          "macro_score_pp": 98.4375,
+          "macro_interval_pp": [
+            94.82758620689656,
+            100.0
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 96.875,
+              "interval_pp": [
+                89.65517241379311,
+                100.0
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 100.0,
+              "interval_pp": [
+                100.0,
+                100.0
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 4361413120,
+          "elements_sum": 2180706304,
+          "pooled_complete_owner_BPE": 16.00000187829053,
+          "question_mean_complete_owner_BPE": 16.00000197072629
+        },
+        {
+          "method": "CoreKV_mid",
+          "macro_score_pp": 96.875,
+          "macro_interval_pp": [
+            91.93548387096774,
+            100.0
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 93.75,
+              "interval_pp": [
+                83.87096774193549,
+                100.0
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 100.0,
+              "interval_pp": [
+                100.0,
+                100.0
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 427074652,
+          "elements_sum": 2180706304,
+          "pooled_complete_owner_BPE": 1.5667388174799353,
+          "question_mean_complete_owner_BPE": 1.5688603400348407
+        },
+        {
+          "method": "KVzip_nearcap_mid",
+          "macro_score_pp": 91.61783854166666,
+          "macro_interval_pp": [
+            85.888671875,
+            96.51692708333334
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 83.33333333333333,
+              "interval_pp": [
+                71.875,
+                93.13725490196079
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 99.90234375,
+              "interval_pp": [
+                99.67948717948718,
+                100.0
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 427056768,
+          "elements_sum": 2180706304,
+          "pooled_complete_owner_BPE": 1.5666732093786804,
+          "question_mean_complete_owner_BPE": 1.5687895005005592
+        },
+        {
+          "method": "NSN_b1_W64_R64_Stable32",
+          "macro_score_pp": 3.5112847222222223,
+          "macro_interval_pp": [
+            0.75,
+            7.029627970264166
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 7.022569444444445,
+              "interval_pp": [
+                1.5,
+                14.059255940528333
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 469315096,
+          "elements_sum": 2180706304,
+          "pooled_complete_owner_BPE": 1.7216994150533715,
+          "question_mean_complete_owner_BPE": 1.7356065097320443
+        }
+      ],
+      "paired": [
+        {
+          "a": "CoreKV_mid",
+          "b": "Native",
+          "delta_pp": -1.5625,
+          "interval_pp": [
+            -5.172413793103459,
+            0.0
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": -3.125,
+              "interval_pp": [
+                -10.34482758620689,
+                0.0
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 64,
+            "signed_bytes_sum": -3934338468,
+            "signed_bytes_mean": -61474038.5625,
+            "signed_bytes_min": -66025527,
+            "signed_bytes_max": -17244279,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -66025527.0,
+              -64161015.0,
+              -64161015.0,
+              -63349141.5,
+              -17244279.0
+            ],
+            "signed_question_mean_bpe_gap": -14.43114163069145,
+            "signed_pooled_bpe_gap": -14.433263060810596
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "KVzip_nearcap_mid",
+          "delta_pp": 5.257161458333336,
+          "interval_pp": [
+            -0.5051350559163204,
+            11.114073469981076
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 10.416666666666671,
+              "interval_pp": [
+                -1.0752688172043037,
+                22.222222222222214
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 0.09765625,
+              "interval_pp": [
+                0.0,
+                0.3205128205128176
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 64,
+            "signed_bytes_sum": 17884,
+            "signed_bytes_mean": 279.4375,
+            "signed_bytes_min": 1,
+            "signed_bytes_max": 505,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              1.0,
+              231.0,
+              345.0,
+              345.0,
+              505.0
+            ],
+            "signed_question_mean_bpe_gap": 7.083953428150763e-05,
+            "signed_pooled_bpe_gap": 6.56081012548859e-05
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "NSN_b1_W64_R64_Stable32",
+          "delta_pp": 93.36371527777777,
+          "interval_pp": [
+            87.94049662090251,
+            98.02867383512545
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 86.72743055555556,
+              "interval_pp": [
+                75.88099324180502,
+                96.05734767025089
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 100.0,
+              "interval_pp": [
+                100.0,
+                100.0
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 64,
+            "signed_bytes_sum": -42240444,
+            "signed_bytes_mean": -660006.9375,
+            "signed_bytes_min": -2599063,
+            "signed_bytes_max": 664375,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -2599063.0,
+              -1010917.0,
+              -519777.0,
+              -371695.0,
+              664375.0
+            ],
+            "signed_question_mean_bpe_gap": -0.16674616969720354,
+            "signed_pooled_bpe_gap": -0.15496059757343647
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        }
+      ]
+    },
+    "E2_M2_Q3": {
+      "model": "M2",
+      "source_denominator": {
+        "qualified_parent_components": 64,
+        "questions": 64,
+        "questions_per_domain": {
+          "Info": 32,
+          "Doc": 32
+        },
+        "ordered_component_commitment": "78a768b0cd7ad00e458d56f7a823eee4a43fb0c899a79bb0b738fba730a92b7a",
+        "component_identities_public": false,
+        "model_count_not_an_independent_sample_multiplier": true
+      },
+      "statistical_contract": {
+        "replicates": 20000,
+        "seed": 20261207,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "prequalified_parent_component",
+        "joint_cluster_count": 64,
+        "same_sources_share_joint_draws_across_models": true,
+        "original_bootstrap_code_object_unchanged": true,
+        "old_observed_panel_seed_not_used": true
+      },
+      "aggregates": [
+        {
+          "method": "Native",
+          "macro_score_pp": 92.87828947368422,
+          "macro_interval_pp": [
+            86.61029450503135,
+            98.10113519091847
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 86.25,
+              "interval_pp": [
+                73.75,
+                96.66666666666667
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 99.50657894736842,
+              "interval_pp": [
+                98.36588976979654,
+                100.0
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 4361413120,
+          "elements_sum": 2180706304,
+          "pooled_complete_owner_BPE": 16.00000187829053,
+          "question_mean_complete_owner_BPE": 16.00000197072629
+        },
+        {
+          "method": "CoreKV_mid",
+          "macro_score_pp": 92.48165485829959,
+          "macro_interval_pp": [
+            86.16384529497785,
+            97.75965863508307
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 85.9375,
+              "interval_pp": [
+                73.4375,
+                96.36363636363636
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 99.02580971659918,
+              "interval_pp": [
+                97.52226720647774,
+                100.0
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 427074652,
+          "elements_sum": 2180706304,
+          "pooled_complete_owner_BPE": 1.5667388174799353,
+          "question_mean_complete_owner_BPE": 1.5688603400348407
+        },
+        {
+          "method": "KVzip_nearcap_mid",
+          "macro_score_pp": 76.6569368131868,
+          "macro_interval_pp": [
+            66.55719440296014,
+            85.91671748671747
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 64.0625,
+              "interval_pp": [
+                46.96969696969697,
+                80.0
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 89.25137362637362,
+              "interval_pp": [
+                77.92207792207793,
+                98.45574695574693
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 427056768,
+          "elements_sum": 2180706304,
+          "pooled_complete_owner_BPE": 1.5666732093786804,
+          "question_mean_complete_owner_BPE": 1.5687895005005592
+        },
+        {
+          "method": "NSN_b1_W64_R64_Stable32",
+          "macro_score_pp": 1.8229166666666667,
+          "macro_interval_pp": [
+            0.0,
+            4.6875
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 2.0833333333333335,
+              "interval_pp": [
+                0.0,
+                6.896551724137931
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 1.5625,
+              "interval_pp": [
+                0.0,
+                5.172413793103448
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 469315096,
+          "elements_sum": 2180706304,
+          "pooled_complete_owner_BPE": 1.7216994150533715,
+          "question_mean_complete_owner_BPE": 1.7356065097320443
+        }
+      ],
+      "paired": [
+        {
+          "a": "CoreKV_mid",
+          "b": "Native",
+          "delta_pp": -0.3966346153846203,
+          "interval_pp": [
+            -1.0256410256410224,
+            0.0
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": -0.3125,
+              "interval_pp": [
+                -1.0344827586206975,
+                0.0
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": -0.4807692307692406,
+              "interval_pp": [
+                -1.5915119363395291,
+                0.0
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 64,
+            "signed_bytes_sum": -3934338468,
+            "signed_bytes_mean": -61474038.5625,
+            "signed_bytes_min": -66025527,
+            "signed_bytes_max": -17244279,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -66025527.0,
+              -64161015.0,
+              -64161015.0,
+              -63349141.5,
+              -17244279.0
+            ],
+            "signed_question_mean_bpe_gap": -14.43114163069145,
+            "signed_pooled_bpe_gap": -14.433263060810596
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "KVzip_nearcap_mid",
+          "delta_pp": 15.824718045112782,
+          "interval_pp": [
+            7.708978328173373,
+            25.097325541971628
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 21.875,
+              "interval_pp": [
+                8.333333333333329,
+                37.142857142857146
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 9.774436090225564,
+              "interval_pp": [
+                0.9852216748768399,
+                20.642515379357476
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 64,
+            "signed_bytes_sum": 17884,
+            "signed_bytes_mean": 279.4375,
+            "signed_bytes_min": 1,
+            "signed_bytes_max": 505,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              1.0,
+              231.0,
+              345.0,
+              345.0,
+              505.0
+            ],
+            "signed_question_mean_bpe_gap": 7.083953428150763e-05,
+            "signed_pooled_bpe_gap": 6.56081012548859e-05
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_mid",
+          "b": "NSN_b1_W64_R64_Stable32",
+          "delta_pp": 90.65873819163292,
+          "interval_pp": [
+            82.78424227692804,
+            97.12634952766531
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 83.85416666666667,
+              "interval_pp": [
+                68.4373468137255,
+                96.20689655172414
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 97.46330971659918,
+              "interval_pp": [
+                93.73865698729584,
+                100.0
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 64,
+            "signed_bytes_sum": -42240444,
+            "signed_bytes_mean": -660006.9375,
+            "signed_bytes_min": -2599063,
+            "signed_bytes_max": 664375,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -2599063.0,
+              -1010917.0,
+              -519777.0,
+              -371695.0,
+              664375.0
+            ],
+            "signed_question_mean_bpe_gap": -0.16674616969720354,
+            "signed_pooled_bpe_gap": -0.15496059757343647
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        }
+      ]
+    },
+    "E3_M3": {
+      "model": "M3",
+      "source_denominator": {
+        "qualified_parent_components": 512,
+        "questions": 512,
+        "questions_per_domain": {
+          "Info": 128,
+          "Text": 128,
+          "Doc": 128,
+          "Chart": 128
+        },
+        "ordered_component_commitment": "fac70d1b81f926dcb7349f73afcd1acea45f04ebd86b001f901626dd9c3cad06",
+        "component_identities_public": false,
+        "model_count_not_an_independent_sample_multiplier": true
+      },
+      "statistical_contract": {
+        "replicates": 20000,
+        "seed": 20261207,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "prequalified_parent_component",
+        "joint_cluster_count": 512,
+        "same_sources_share_joint_draws_across_models": true,
+        "original_bootstrap_code_object_unchanged": true,
+        "old_observed_panel_seed_not_used": true
+      },
+      "aggregates": [
+        {
+          "method": "Native",
+          "macro_score_pp": 87.57271104031318,
+          "macro_interval_pp": [
+            84.77869838358153,
+            90.22746071530719
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 83.92733134920636,
+              "interval_pp": [
+                77.54022978593937,
+                89.818953464376
+              ]
+            },
+            {
+              "dataset": "Text",
+              "score_pp": 85.546875,
+              "interval_pp": [
+                79.46894210632979,
+                91.12678703801758
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 98.78538781204635,
+              "interval_pp": [
+                97.65053225404358,
+                99.65025699331296
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "score_pp": 82.03125,
+              "interval_pp": [
+                75.0,
+                88.49557522123894
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 128446566400,
+          "elements_sum": 64223281152,
+          "pooled_complete_owner_BPE": 16.000000510219962,
+          "question_mean_complete_owner_BPE": 16.00000140461176
+        },
+        {
+          "method": "CoreKV_mid",
+          "macro_score_pp": 83.50743646170639,
+          "macro_interval_pp": [
+            80.4288087890509,
+            86.55346000612569
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 78.59441773504274,
+              "interval_pp": [
+                71.45037715223101,
+                85.35604335403413
+              ]
+            },
+            {
+              "dataset": "Text",
+              "score_pp": 83.125,
+              "interval_pp": [
+                76.86946787800129,
+                89.07583873243952
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 97.31032811178285,
+              "interval_pp": [
+                94.26711115173906,
+                99.6661969433519
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "score_pp": 75.0,
+              "interval_pp": [
+                67.31949789261499,
+                82.48175182481752
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 12433103134,
+          "elements_sum": 64223281152,
+          "pooled_complete_owner_BPE": 1.5487347156336084,
+          "question_mean_complete_owner_BPE": 1.5489054285873194
+        },
+        {
+          "method": "CoreKV_high",
+          "macro_score_pp": 85.74043937389277,
+          "macro_interval_pp": [
+            82.83246372855393,
+            88.55442850376068
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "score_pp": 82.73476271712158,
+              "interval_pp": [
+                76.44634315389266,
+                88.64224380997273
+              ]
+            },
+            {
+              "dataset": "Text",
+              "score_pp": 82.109375,
+              "interval_pp": [
+                75.59315361003603,
+                88.30774647887323
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "score_pp": 99.21136977844952,
+              "interval_pp": [
+                98.25428418549872,
+                99.83373027181806
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "score_pp": 78.90625,
+              "interval_pp": [
+                71.6202967673556,
+                85.92592592592592
+              ]
+            }
+          ],
+          "actual_complete_owner_bytes_sum": 14440080670,
+          "elements_sum": 64223281152,
+          "pooled_complete_owner_BPE": 1.7987347156336084,
+          "question_mean_complete_owner_BPE": 1.7989054285873194
+        }
+      ],
+      "paired": [
+        {
+          "a": "CoreKV_mid",
+          "b": "Native",
+          "delta_pp": -4.065274578606779,
+          "interval_pp": [
+            -6.3155457177054934,
+            -1.8642889693789713
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": -5.3329136141636155,
+              "interval_pp": [
+                -10.4775253456221,
+                -0.5996079470590996
+              ]
+            },
+            {
+              "dataset": "Text",
+              "delta_pp": -2.421875,
+              "interval_pp": [
+                -6.461538461538467,
+                1.545550576184372
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": -1.4750597002635004,
+              "interval_pp": [
+                -4.159928981112368,
+                0.535009157720821
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "delta_pp": -7.03125,
+              "interval_pp": [
+                -13.008130081300806,
+                -1.5148667122351587
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 512,
+            "signed_bytes_sum": -116013463266,
+            "signed_bytes_mean": -226588795.44140625,
+            "signed_bytes_min": -2166077879,
+            "signed_bytes_max": -8522999,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -2166077879.0,
+              -469838268.0,
+              -102286711.0,
+              -68318431.0,
+              -8522999.0
+            ],
+            "signed_question_mean_bpe_gap": -14.451095976024437,
+            "signed_pooled_bpe_gap": -14.451265794586353
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_high",
+          "b": "Native",
+          "delta_pp": -1.8322716664204002,
+          "interval_pp": [
+            -3.754106218977597,
+            0.018383765067294434
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": -1.1925686320847717,
+              "interval_pp": [
+                -4.480113706741213,
+                2.0878176320724284
+              ]
+            },
+            {
+              "dataset": "Text",
+              "delta_pp": -3.4375,
+              "interval_pp": [
+                -7.874015748031496,
+                0.7071104748269985
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 0.425981966403171,
+              "interval_pp": [
+                -0.013879250520488995,
+                1.128762541806012
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "delta_pp": -3.125,
+              "interval_pp": [
+                -8.475130165060383,
+                2.142857142857139
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 512,
+            "signed_bytes_sum": -114006485730,
+            "signed_bytes_mean": -222668917.44140625,
+            "signed_bytes_min": -2128605623,
+            "signed_bytes_max": -8375543,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              -2128605623.0,
+              -461710332.0,
+              -100517239.0,
+              -67136479.0,
+              -8375543.0
+            ],
+            "signed_question_mean_bpe_gap": -14.201095976024437,
+            "signed_pooled_bpe_gap": -14.201265794586353
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        },
+        {
+          "a": "CoreKV_high",
+          "b": "CoreKV_mid",
+          "delta_pp": 2.233002912186379,
+          "interval_pp": [
+            0.6417643760712025,
+            3.921634642352444
+          ],
+          "per_domain": [
+            {
+              "dataset": "Info",
+              "delta_pp": 4.140344982078844,
+              "interval_pp": [
+                0.04946321488858418,
+                8.625706781111852
+              ]
+            },
+            {
+              "dataset": "Text",
+              "delta_pp": -1.015625,
+              "interval_pp": [
+                -3.8738738738738623,
+                1.5748031496062964
+              ]
+            },
+            {
+              "dataset": "Doc",
+              "delta_pp": 1.9010416666666714,
+              "interval_pp": [
+                -0.051282051282043994,
+                4.564102564102569
+              ]
+            },
+            {
+              "dataset": "Chart",
+              "delta_pp": 3.90625,
+              "interval_pp": [
+                0.8130081300813004,
+                7.576018808777409
+              ]
+            }
+          ],
+          "actual_paired_complete_fee_gap": {
+            "direction": "a_minus_b",
+            "questions": 512,
+            "signed_bytes_sum": 2006977536,
+            "signed_bytes_mean": 3919878.0,
+            "signed_bytes_min": 147456,
+            "signed_bytes_max": 37472256,
+            "signed_bytes_quantiles_0_25_50_75_100": [
+              147456.0,
+              1181952.0,
+              1769472.0,
+              8127936.0,
+              37472256.0
+            ],
+            "signed_question_mean_bpe_gap": 0.25,
+            "signed_pooled_bpe_gap": 0.25
+          },
+          "NI_or_equivalence_claimed": false,
+          "marginal_intervals_subtracted": false
+        }
+      ]
+    }
+  },
+  "parse": [
+    {
+      "model": "M1",
+      "kind": "core",
+      "metric_contract": "matrix_v3_metrics_v1",
+      "counts": [
+        {
+          "dataset": "infovqa",
+          "original_method": "native",
+          "metric_id": "infovqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 192,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "infovqa",
+          "original_method": "final_corekv_mid",
+          "metric_id": "infovqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 192,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "infovqa",
+          "original_method": "kvzip_nearcap_mid",
+          "metric_id": "infovqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 192,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "textvqa",
+          "original_method": "native",
+          "metric_id": "textvqa_mmf_ten_vote_leave_one_out_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "textvqa",
+          "original_method": "final_corekv_mid",
+          "metric_id": "textvqa_mmf_ten_vote_leave_one_out_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "textvqa",
+          "original_method": "kvzip_nearcap_mid",
+          "metric_id": "textvqa_mmf_ten_vote_leave_one_out_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "docvqa",
+          "original_method": "native",
+          "metric_id": "docvqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 192,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "docvqa",
+          "original_method": "final_corekv_mid",
+          "metric_id": "docvqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 192,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "docvqa",
+          "original_method": "kvzip_nearcap_mid",
+          "metric_id": "docvqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 192,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "chartqa",
+          "original_method": "native",
+          "metric_id": "chartqa_pix2struct_relaxed_5pct_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "chartqa",
+          "original_method": "final_corekv_mid",
+          "metric_id": "chartqa_pix2struct_relaxed_5pct_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "chartqa",
+          "original_method": "kvzip_nearcap_mid",
+          "metric_id": "chartqa_pix2struct_relaxed_5pct_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        }
+      ],
+      "parse_protocol": "unchanged raw prediction to frozen official score_question",
+      "parse_failure_count": null,
+      "parse_failure_status": "not_defined_by_frozen_domain_scorer"
+    },
+    {
+      "model": "M2",
+      "kind": "core",
+      "metric_contract": "matrix_v3_metrics_v1",
+      "counts": [
+        {
+          "dataset": "infovqa",
+          "original_method": "native",
+          "metric_id": "infovqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 192,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "infovqa",
+          "original_method": "final_corekv_mid",
+          "metric_id": "infovqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 192,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "infovqa",
+          "original_method": "kvzip_nearcap_mid",
+          "metric_id": "infovqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 192,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "textvqa",
+          "original_method": "native",
+          "metric_id": "textvqa_mmf_ten_vote_leave_one_out_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "textvqa",
+          "original_method": "final_corekv_mid",
+          "metric_id": "textvqa_mmf_ten_vote_leave_one_out_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "textvqa",
+          "original_method": "kvzip_nearcap_mid",
+          "metric_id": "textvqa_mmf_ten_vote_leave_one_out_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "docvqa",
+          "original_method": "native",
+          "metric_id": "docvqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 192,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "docvqa",
+          "original_method": "final_corekv_mid",
+          "metric_id": "docvqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 192,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "docvqa",
+          "original_method": "kvzip_nearcap_mid",
+          "metric_id": "docvqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 192,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "chartqa",
+          "original_method": "native",
+          "metric_id": "chartqa_pix2struct_relaxed_5pct_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "chartqa",
+          "original_method": "final_corekv_mid",
+          "metric_id": "chartqa_pix2struct_relaxed_5pct_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "chartqa",
+          "original_method": "kvzip_nearcap_mid",
+          "metric_id": "chartqa_pix2struct_relaxed_5pct_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        }
+      ],
+      "parse_protocol": "unchanged raw prediction to frozen official score_question",
+      "parse_failure_count": null,
+      "parse_failure_status": "not_defined_by_frozen_domain_scorer"
+    },
+    {
+      "model": "M3",
+      "kind": "core",
+      "metric_contract": "matrix_v3_metrics_v1",
+      "counts": [
+        {
+          "dataset": "infovqa",
+          "original_method": "native",
+          "metric_id": "infovqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "infovqa",
+          "original_method": "final_corekv_mid",
+          "metric_id": "infovqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "infovqa",
+          "original_method": "final_corekv_high",
+          "metric_id": "infovqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "textvqa",
+          "original_method": "native",
+          "metric_id": "textvqa_mmf_ten_vote_leave_one_out_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "textvqa",
+          "original_method": "final_corekv_mid",
+          "metric_id": "textvqa_mmf_ten_vote_leave_one_out_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "textvqa",
+          "original_method": "final_corekv_high",
+          "metric_id": "textvqa_mmf_ten_vote_leave_one_out_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "docvqa",
+          "original_method": "native",
+          "metric_id": "docvqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "docvqa",
+          "original_method": "final_corekv_mid",
+          "metric_id": "docvqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "docvqa",
+          "original_method": "final_corekv_high",
+          "metric_id": "docvqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "chartqa",
+          "original_method": "native",
+          "metric_id": "chartqa_pix2struct_relaxed_5pct_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "chartqa",
+          "original_method": "final_corekv_mid",
+          "metric_id": "chartqa_pix2struct_relaxed_5pct_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        },
+        {
+          "dataset": "chartqa",
+          "original_method": "final_corekv_high",
+          "metric_id": "chartqa_pix2struct_relaxed_5pct_v1",
+          "questions": 128,
+          "normalized_empty": 0
+        }
+      ],
+      "parse_protocol": "unchanged raw prediction to frozen official score_question",
+      "parse_failure_count": null,
+      "parse_failure_status": "not_defined_by_frozen_domain_scorer"
+    },
+    {
+      "model": "M1",
+      "kind": "NSN",
+      "metric_contract": "matrix_v3_metrics_v1",
+      "counts": [
+        {
+          "dataset": "infovqa",
+          "original_method": "NSNQuant_author_b1_W64_R64_VLMStable32Logits_v1",
+          "metric_id": "infovqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 192,
+          "normalized_empty": 4
+        },
+        {
+          "dataset": "textvqa",
+          "original_method": "NSNQuant_author_b1_W64_R64_VLMStable32Logits_v1",
+          "metric_id": "textvqa_mmf_ten_vote_leave_one_out_v1",
+          "questions": 128,
+          "normalized_empty": 8
+        },
+        {
+          "dataset": "docvqa",
+          "original_method": "NSNQuant_author_b1_W64_R64_VLMStable32Logits_v1",
+          "metric_id": "docvqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 192,
+          "normalized_empty": 12
+        },
+        {
+          "dataset": "chartqa",
+          "original_method": "NSNQuant_author_b1_W64_R64_VLMStable32Logits_v1",
+          "metric_id": "chartqa_pix2struct_relaxed_5pct_v1",
+          "questions": 128,
+          "normalized_empty": 1
+        }
+      ],
+      "parse_protocol": "unchanged raw prediction to frozen official score_question",
+      "parse_failure_count": null,
+      "parse_failure_status": "not_defined_by_frozen_domain_scorer"
+    },
+    {
+      "model": "M2",
+      "kind": "NSN",
+      "metric_contract": "matrix_v3_metrics_v1",
+      "counts": [
+        {
+          "dataset": "infovqa",
+          "original_method": "NSNQuant_author_b1_W64_R64_VLMStable32Logits_v1",
+          "metric_id": "infovqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 192,
+          "normalized_empty": 144
+        },
+        {
+          "dataset": "textvqa",
+          "original_method": "NSNQuant_author_b1_W64_R64_VLMStable32Logits_v1",
+          "metric_id": "textvqa_mmf_ten_vote_leave_one_out_v1",
+          "questions": 128,
+          "normalized_empty": 82
+        },
+        {
+          "dataset": "docvqa",
+          "original_method": "NSNQuant_author_b1_W64_R64_VLMStable32Logits_v1",
+          "metric_id": "docvqa_anls_qwenvl_vendor_rawlen_ge0p5_v1",
+          "questions": 192,
+          "normalized_empty": 157
+        },
+        {
+          "dataset": "chartqa",
+          "original_method": "NSNQuant_author_b1_W64_R64_VLMStable32Logits_v1",
+          "metric_id": "chartqa_pix2struct_relaxed_5pct_v1",
+          "questions": 128,
+          "normalized_empty": 25
+        }
+      ],
+      "parse_protocol": "unchanged raw prediction to frozen official score_question",
+      "parse_failure_count": null,
+      "parse_failure_status": "not_defined_by_frozen_domain_scorer"
+    }
+  ],
+  "owner_audits": [
+    {
+      "model": "M1",
+      "kind": "core",
+      "unique_image_method_owner_files": 1536,
+      "owner_metadata_ordered_commitment": "23f2be88156924ff961dac861be00ca1f9d4d80a4e3c6f5b3340ba6d2519d17b",
+      "all_actual_complete_owners_verified": true,
+      "no_fictional_cross_image_sharing": true,
+      "process_peak_or_serving_cost_inferred": false
+    },
+    {
+      "model": "M2",
+      "kind": "core",
+      "unique_image_method_owner_files": 1536,
+      "owner_metadata_ordered_commitment": "7441ce9dbfd0fc445e116fdf436951fd60fbe6dc97df9e9859025ead1eb12b89",
+      "all_actual_complete_owners_verified": true,
+      "no_fictional_cross_image_sharing": true,
+      "process_peak_or_serving_cost_inferred": false
+    },
+    {
+      "model": "M3",
+      "kind": "core",
+      "unique_image_method_owner_files": 1536,
+      "owner_metadata_ordered_commitment": "0cdc96cbfaf1e468414062eff7ca81e80baf3a32a681abf2c0038da220352e28",
+      "all_actual_complete_owners_verified": true,
+      "no_fictional_cross_image_sharing": true,
+      "process_peak_or_serving_cost_inferred": false
+    },
+    {
+      "model": "M1",
+      "kind": "NSN",
+      "unique_image_method_owner_files": 512,
+      "owner_metadata_ordered_commitment": "c2fc0ec33233d0c660fa2a895d523a18994a971ea14b518355de2acc9625c9b4",
+      "all_actual_complete_owners_verified": true,
+      "no_fictional_cross_image_sharing": true,
+      "process_peak_or_serving_cost_inferred": false
+    },
+    {
+      "model": "M2",
+      "kind": "NSN",
+      "unique_image_method_owner_files": 512,
+      "owner_metadata_ordered_commitment": "dbfb2e0397e673c0a443bd7e4206c35a3e552ad9cc10b4a9edf0428227a54d46",
+      "all_actual_complete_owners_verified": true,
+      "no_fictional_cross_image_sharing": true,
+      "process_peak_or_serving_cost_inferred": false
+    }
+  ],
+  "actual_owner_bytes_not_process_peak": true,
+  "serving_speed_claimed": false,
+  "raw_QA_or_source_ids_public": false,
+  "source_sha256": {
+    "code/final_v8_evidence_v1/e_inputs.py": "f5b107f6c25f2b52599bc09fe958d559733b5fffed5ece6bdd426423228e792c",
+    "audit/final_v8_source_preparation_v1/E_RUNTIME_INTERFACE_SPEC_v1.json": "2244a927e148e8e0812aed87fbb0259c2ddaf2140b319c4b5c25a969149a1a3f",
+    "code/dataset_registry.py": "4aaf39f4d0725080e66a926754ba50c33247f115253c36e55433805d79bf0983",
+    "code/final_v8_evidence_v1/e_nsn_transport.py": "2a0af129299ba27f0c06fbf5bac92b23b4fa1228997e20a2d3ec1b2982bd1e9e",
+    "code/final_v8_evidence_v1/__init__.py": "cc975ddf04710cc8e3879883afe8d246020cf7eaeab8a7d3caddec872fd5e7b3",
+    "code/trajkv_portable_vid_v1/__init__.py": "c7e623d5f31a352a5063b6fc8889624dc58cd61227b77dbdb4d558d0c544fc76",
+    "code/trajkv_portable_vid_v1/vendor/m1_wht.py": "9dc73998f66d5b7bafc96a5aa3db57974d1ca8e604e432e7539625f104d90ee3",
+    "code/round21_rate_policy_v1.py": "8cfb47de4839bbabc18cf7829846061a5877fd2bea0dbed26ec92924e7db35ae",
+    "code/trajkv_portable_vid_v1/codec.py": "efcef95a801455fa0563e2f30243e07ee2ae2fe17aa7956394fd30ec98850178",
+    "code/trajkv_portable_vid_v1/owner.py": "adea405afb12f5251d962462ad4aa20084354264b8541dc18c5d596f5b034b1f",
+    "code/trajkv_portable_vid_v1/math.py": "23c0dacd1cc3284073e53a579aa66765e42ee733890d7b597d7ec3f42ba4562d",
+    "code/trajkv_portable_vid_v1/assets.py": "dd163682540415938c77d7f61af14c83eb7cc0ac66236f8d1cc3e2ec13ed7d40",
+    "code/trajkv_portable_vid_v1/profiles.py": "72ad2dede2d2032f5a63c60dc93e73ce0921e8d8021695cf0c5958d15f0e7749",
+    "code/trajkv_portable_vid_v1/budget.py": "7ca0f23ea1e944e87e070f095a8ea5bb31c2652557c29a89b270b32739304ebf",
+    "code/trajkv_portable_vid_v1/attention.py": "2ada77b0fa7ae85ee00422a3b068e8a4f33714ddf14661c1565483128816b920",
+    "code/cache_bridge.py": "36b860522276895dd361120d315d745a785fd020cbddbff9e75051e26a907025",
+    "code/ownership.py": "8443adca9e991663e42da6eff0609b54eb7ef0b13fee8ac09f4e12d1894a8456",
+    "code/round20_m3_codec_v1.py": "d7c86625e4324a39fe6551fbabc476a19486c28655b1ab36031f1a225f6f4c3f",
+    "code/round20_m3_owner_v1.py": "fdbd68c91f16ed0b10869cd3b4e091272d388e5d4787400ea269fc1c759e64e2",
+    "code/round20_m3_profile_v1.py": "0f950d1eeed1f16cb330d740a79de14e08cafdbacf59883a17dcb263ae15dff9",
+    "code/round20_m3_cache_v1.py": "f6429385d9d1e1831e4be127bfd686ad94c36b5e21ccc2b19b0e4234a2a862f5",
+    "code/round20_m3_attention_v1.py": "d65716bf511beee9b9fc21edf8f914cba707247ea37388d3efb43cc872e5709a",
+    "code/trajkv_portable_vid_v1/data/M1_METHOD_ASSETS.json": "cfa4e8e84920bf38816ac24fb6181f68b8b7a80106e8adbb180b636df1731592",
+    "code/trajkv_portable_vid_v1/data/M2_METHOD_ASSETS.json": "a5afc0b241ec087d0c5135ecff5f886054afd75c9eeabd16507fcdd14104e83f",
+    "code/round21_vid_rate_bridge_v1.py": "a672debfb2f9ebc84c34448b98c3d522fa59ed24cef9d06c2e32a6021862dd73",
+    "code/round16_external_eviction_v1.py": "14f0ee5227c04cee69c1a3293773affd3393f5fa77df3f1a8515d87e136aca77",
+    "code/round16_m2_kvzip_v1.py": "092c8b225a1f90ba6d68199e023a4e54771afc450eb11d9dead8ed857fb080dc",
+    "code/round20_m3_sparse_v1.py": "0edbc728bac78a80748bf93811e0b9ebd3c149988255fd6fa7fb3240a6676f1a",
+    "code/round16_external_turbo_runner_v1.py": "52c4ef02b88c318a37564d979a7fa1646c884e293e63b33e095c75539ade2d9a",
+    "code/round20_m3_kvzip_v1.py": "5965bef4b12ca1eef1c98a54958bcdeade5f4ceb5c517def36ff88860e485c31",
+    "code/round21_kvzip_cap_bridge_v1.py": "4b9d85636fd67622b4958d97d5cb41bcad9022aac5ff9470d57d0f8af961cd95",
+    "code/final_v8_evidence_v1/e_runner.py": "e32eac44215abfeb1d944081ccf7b404396cc304b8a7644ee3059efb2dc5e36e",
+    "code/final_v8_evidence_v1/e_methods.py": "ee34e2ab83930c4aefb069a2d642879e37a4648fce43c15116bb2a6ff7fb3e42",
+    "code/round21_rate_fixed500_v1.py": "1017737c0c702356d0e6e9f06b081de918bfc04ce441a8bd1e3500cc17bc9cc9",
+    "code/round21_rate_score_bank_v1.py": "45a93251d29db13cb70f8cf2c5986f94b61421169f18181763c0575c32079e9d",
+    "code/round21_vid_rate_typed_gate_v1.py": "23e12b5a26684a0be0c26b5c1307d4c5bd4817729f8a2fbe2bcfaf1300d0fa81",
+    "code/round16_attention_check_v1.py": "e50138eb00ae0d653af09f4859b236f2ff24e0a0990ba65839b0882089d05320",
+    "code/round20_m3_final_reference_v1.py": "be01c47971a279aa004f68baa0e9c61a94e92519aa614c8a131d6f674043c257",
+    "code/round20_m3_dense_fused_reference_v1.py": "b5627f296aa8a4b01dfd7b66dbbbda6d74d436121849651e5b42a1a2576eca9f",
+    "code/round21_native_contract_v1.py": "399813f382d264703352a33b5445d381117588769fceaef987ccad6f92923287",
+    "code/round21_m3_native_contract_v1.py": "d1f10c0d1a0fe0573e141d317733c34104fb5c353a98c07173fb68bac739019c",
+    "code/round20_m3_assets_v1.py": "0a72722cdd43f67a8e3aa9e665e2a67015e1ea2e14ab6652dc3aa84b22e4ad8f",
+    "code/round17_execution_common_v1.py": "60714a82a96c5a4b74e804e8635e21e347aca47ea452d23c772a69c55b90dbd8",
+    "code/model_registry.py": "969b39c1df27b63166f4b783187084022cf8548799a6c08178b8665b54d13c58",
+    "code/m1_protocol.py": "4ba12190fe3c6513c4a45822c4294c3e40cf82ea13ac791c6cb677aed3871427",
+    "code/qwen_protocol.py": "1be51e44c8884fd4787f87de487350e78aeeff6dbffd8efb3dfcd7e7be5099b4",
+    "code/attention_bridge.py": "eef35d19dfc04fab12f0b6f9ba618a8b34ed48f4488edd566ea4578fb3311876",
+    "code/round16_m2_kvzip_reference_contract_v5.py": "2419feb18f6490182381351260e15f944d1e0b8e327cdbdeb74ad16017b1f188",
+    "code/round16_m2_kvzip_runner_v3.py": "17e7f6424b0ae049d88279e3add18fa5490f59be70082d5b39cf695e2ee97578",
+    "code/round16_m2_kvzip_workspace_instrument_v3.py": "a3f822563a0ae11d4bc7052e935b3ecd19d7f63ddd9f5a329297117f65a13ac3",
+    "code/round16_m2_kvzip_runner_v1.py": "2890b1239d1ec589b3d405d1be063d93fee80adc8082c385c111a79a26af0987",
+    "code/round16_m2_reuse_contract_v2.py": "9c1393808d54a163cacdcb7a09d376010168d432cbf6737e4e261ce007b8d4d8",
+    "code/round16_m2_common_v1.py": "3de7e99d3ee8737c2b84db602fae1f59126002c2c37877753d8e67ed145546fa",
+    "code/round16_m2_common_v2.py": "3ae8d09adf9ea1823f6c46ef1c54539954a3670241e24dd180f13cc7787b8ede",
+    "code/round15_m2_fitted_common_v3.py": "98707cc89c703a5c83e93353341fb6767a3917aaaaf2c536b0c51f8ffcb39cb8",
+    "code/round15_m2_c_common_v1.py": "03c085e121384ce85d9c4869ee2eab69740719fa369ce1ce15444ea01a92213d",
+    "code/round14_m2_common_v1.py": "b5cb5b3fdf474935714cbb05398de088a9f5166ce7a39844301050f9c9ae9a24",
+    "code/round16_external_rope_v2.py": "18ccd0e7b6e0b8043a7e90430ad90e0fb988a7a62bbb77228b6facdc63428412",
+    "code/round16_external_core_v1.py": "d5f0a80cbb906b0500f074ca91a75baaff58d81f3f176a7c0d98f97b31ecdced",
+    "code/trajkv_portable_vid_v1/vendor/prefix_vault.py": "679b5224ff09c73184db9ed2263348244ec1da2e50aa7e5e1b3f2694b6a30aa9",
+    "code/evaluate.py": "dbb556d87827c146e596b1e01de6c58a7a8b08f788c4c13d18129f4b1f13f75c",
+    "code/round12_static_codec_v1.py": "ffece79b6e4a61a9c3d473e8e63f681935c4d790f88fc5714da19b950f633417",
+    "code/round14_m2_codec_v1.py": "81f0ba91e695226218d631ce0c1978d5954a92aca783c5b84b68a26b441ec5ee",
+    "code/round15_m2_c_bank_v1.py": "d2b0aeda720c58782e7bf004bd925a74f5587898837fc9268d9ca27af2cced5c",
+    "code/round15_m2_c_codec_v1.py": "99fe856f6a79d0e99ce6e767cfa40f2fd4bd9c7e85309616ef0697567a19bc47",
+    "code/round15_m2_fitted_bank_v1.py": "09437ddb89313cef2630a2b5bff4adced8836678e67bb17debcdf72f6ae33309",
+    "code/round15_v_codec_v1.py": "9de73cca27edbe246bb53ff6c4dbb5410cddb07bf28a0f24e50acab57979995a",
+    "code/round16_m2_bank_v1.py": "4cfc3cf8e71d0e32f1875c6e239a154b4ed6678d3263dd6b5b21dd2b186ea31b",
+    "code/round16_m2_codec_v1.py": "7bec59cd5a904d1a76f2c64c9198beb40a57ac88165439f277a2f499fa8c038c",
+    "code/round16_m2_kvzip_check_v1.py": "26d2bd5318a88b1787d56a3c3e43ff84a76abafaf5c87729d8a2ae526b76921c",
+    "code/round16_m2_model_check_v1.py": "ee15417d34da1b2f4848460303b9ba4206c918b3a507a4e0b0857e513d435529",
+    "code/round16_m2_model_check_v2.py": "2d4380a31d1ca42548a76dc8502f3b91e7be2e5d5d82f31d232b23abc392bcbb",
+    "code/round16_m2_model_check_v3.py": "3189cbfe5da12b71bb750049d0cc04120e4d9b19b30b353d29faf8efd7e3845d",
+    "code/round16_v_codec_v1.py": "4f723f37132091284dd81daca5d47963d29af055e3ba5eb9e7b40e79c3f6ab74",
+    "code/round20_m3_native_probe_v1.py": "3c8de56e61e3d2f31678c600c2f131fed9e5ff95071a9cac6efddcfcbe3516b0",
+    "code/round21_m2_kivi_fixed500_v1.py": "27e00922cc53d02a83189bce9fdd2b136dd3b51e10e8694bfc19cb459c25c999",
+    "code/final_v8_evidence_v1/kvzip_checker_profile.py": "6c23b581f6507892919abab9c5d97d9be079de31cdee924449f1759d33b9525b",
+    "code/final_v8_evidence_v1/kvzip_softmax_oracle.py": "1ff418f66be1e1ac99cdfe956b7111732958bf101158abd694f79125b0b8b231",
+    "code/final_v8_evidence_v1/e_checked_execution.py": "30dd5545ff4313e00a5b2ccfa9609faf8ebf6313d9abcb98db38e25a3de3c482",
+    "code/final_v8_evidence_v1/e_resume_validate.py": "f26ecdc30355be0f5d43934441fa9979d36db108ea8bfce60fdd120918a1ea37",
+    "code/final_v8_sources_v1/__init__.py": "bf7454c8572a9fd49ea08fc29f8b0dad742d6285f7297cb7d5c76a1f656a3c6b",
+    "code/final_v8_sources_v1/resume_composite_validate.py": "4030c948522d6c332eefb2a9327682bc4d7b652cc6266dc09e946f82e30aebc4",
+    "code/final_v8_sources_v1/resume_data.py": "b49b985e85ebae65f39da9ec961373de323bc534c1abe7017621c27becbabefd",
+    "code/final_v8_sources_v1/lock.py": "1d91860ab94f029bae995f00afc6a162afefcd4d287e0f2dd67b2de580b90a43",
+    "code/round21_source_registry_v1.py": "60f3b1cc622f536dbe7ec03ad032edc5c495399d354b25cd86fdc2d64f826845",
+    "code/round21_independent_sources_v1.py": "c0dc4d49d22a133c6cc01a6e75f037a53ce12af8d77e5b71c392f36eba9eb1dc",
+    "code/final_v8_evidence_v1/e_checked_validate.py": "a84a32213d438c7dd36f43e3439196be68b29a96603c96bbf0f1b9b3f4bab26d",
+    "code/final_v8_evidence_v1/e_raw_seal.py": "d14ed9f2d74e2e2b81e165d1aaf015bf3bbb8a6a47c5163544e1ee78cae2a6d2",
+    "code/metrics.py": "98b260c766e095f2b629d603de5cfd6519a91dccaaee471f02486955bb590d47",
+    "code/vendor_textvqa_metric.py": "b1a8e90abbf35e32e1e6c146c36c4a47ad72b71e73011f97cc3729aa1402b4c5",
+    "code/round21_quality_score_v1.py": "5ee5f9486d0c06e219d655ae627ad13c1b3a6ad71344ea54c90610578b03d0bf",
+    "code/round21_quality_score_v2.py": "8e6fe01c5765062ae0a941c2663c14c0460f2ae136d3ca29c2fdb83c6e09bb5c",
+    "code/round21_quality_producer_locks_v3.json": "1c0450218ba96ee5418ed49c208a529a52e52fbed0e458f20b2b4e1d6b3513b1",
+    "code/round21_quality_profiles_v3.py": "0d7b768321ae481530442bdba03f697881b07619a57a50651a166572dade49b1",
+    "code/round21_quality_score_v3.py": "c8d71891ef61a69ff40d46264d0966825f2d8ba720e00d181ca6f29ee1cc61a1",
+    "code/round21_external_typed_gate_v2.py": "417ececc54719d841e13f6dd8d8e1c249cac0d8d8b3414aafe11cf167841e692",
+    "code/round21_external_numeric_diag_v1.py": "0a387f07fff0f8224a6e925d43acb68cabbf6091021af12ab08d8c11733b96bc",
+    "code/round21_macro_statistics_v2.py": "e5cdcbd2a3dce4f24c0430135315385673332ad4d93489f32f6e8c1dc61d2681",
+    "code/final_v8_evidence_v1/nsn_score.py": "ceae9e39f8da7f60bea9f60bdcd706fec222e61ce1e67559652147714ed72a3d",
+    "code/final_v8_evidence_v1/e_score.py": "d20a37f3383732c9141a319d600cab19a9a44c59ddc2891b5174ab41e93b5d01"
+  },
+  "reference_locks": [
+    {
+      "sha256": "2d381f4b721ec237f692dfdcb55b3b831845217abcd83a71f8125f5a6972ed1f",
+      "bytes": 95908
+    }
+  ]
+}
