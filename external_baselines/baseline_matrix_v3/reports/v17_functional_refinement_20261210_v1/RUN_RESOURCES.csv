@@ -1,0 +1,32 @@
+panel,category,answers,EOS_terminated,capped_without_EOS,mean_output_tokens,p95_output_tokens,max_output_tokens,new_formal_answers,reused_answers_not_new,technical_generate_calls,source_document,worker_wall_s,wall_scope,calibration_unique_sources,calibration_native_image_prefixes,TF_forward_calls,native_image_prefixes,actual_generation_returns,technical_firstlogit_forwards
+M1_same_rule_fixed500,formal_panel,2000,2000,0,4.577,10.0,23,2000,0,24,M1_FIXED500_EOS_LENGTH_WALL.json,,,,,,,,
+M2_same_rule_fixed500,formal_panel,2000,2000,0,4.7,10.0,26,2000,0,12,M2_UNIFIED_RUN_RESOURCES.json,,,,,,,,
+M3_same_rule_fixed500,formal_panel,2000,2000,0,4.7325,10.0,26,2000,0,0,M3_UNIFIED_RUN_RESOURCES.json,,,,,,,,
+M1_budget_static512,formal_panel,512,512,0,4.5703125,11.0,20,512,0,0,M1_STATIC512_EOS_RESOURCES.json,1205.7808592158835,worker loading/native prefill/encoding/eq checks/generation; not isolated decode speed,,,,,,
+M3_budget_static512,formal_panel,512,512,0,4.662109375,11.0,19,512,0,0,M3_UNIFIED_RUN_RESOURCES.json,,,,,,,,
+M3_manual_Kextra_E3,formal_panel,512,512,0,5.01953125,11.0,28,512,0,0,M3_FIXED500_RUN_RESOURCES.json,,,,,,,,
+M3_manual_Kextra_fixed500,formal_panel,2000,2000,0,4.7375,10.0,26,1744,256,0,M3_FIXED500_RUN_RESOURCES.json,,,,,,,,
+M2_oldHigh_factorial_K_extra_InfoText256,formal_panel,256,256,0,3.96484375,7.0,17,256,0,0,M2_FACTORIAL_RUN_RESOURCES.json,,,,,,,,
+M2_oldHigh_factorial_V_extra_InfoText256,formal_panel,256,256,0,4,7.0,17,256,0,0,M2_FACTORIAL_RUN_RESOURCES.json,,,,,,,,
+M1_CAL64,calibration,,,,,,,,,,M1_CALIBRATION_AGGREGATE.json,671.7666436098516,calibration worker wall; not decode-only or calendar sum,64,96,710,,,
+M2_CAL64,calibration,,,,,,,,,,M2_CALIBRATION_AGGREGATE.json,809.5450695238542,calibration worker wall; not decode-only or calendar sum,64,96,647,,,
+M3_CAL64,calibration,,,,,,,,,,M3_UNIFIED_CALIBRATION_AGGREGATE.json,1558.0086033749394,calibration worker wall; not decode-only or calendar sum,64,96,646,,,
+M1_Select32_greedy96,calibration_diagnostic,96,96,0,4.625,,10,0,,,M1_CAL_GREEDY96_AGGREGATE.json,158.26422006892972,fixed post-selection calibration diagnostic worker,,,,32,96,
+M1_infovqa_new372,worker,,,,,,,372,,3,M1_FIXED500_EOS_LENGTH_WALL.json,685.1672712781001,worker including loading/prefill/encoding/generation/checks,,,,373,375,
+M1_textvqa_new372,worker,,,,,,,372,,3,M1_FIXED500_EOS_LENGTH_WALL.json,645.306580364937,worker including loading/prefill/encoding/generation/checks,,,,373,375,
+M1_docvqa_new372,worker,,,,,,,372,,3,M1_FIXED500_EOS_LENGTH_WALL.json,755.2481010931078,worker including loading/prefill/encoding/generation/checks,,,,373,375,
+M1_chartqa_new372,worker,,,,,,,372,,3,M1_FIXED500_EOS_LENGTH_WALL.json,653.1003970701713,worker including loading/prefill/encoding/generation/checks,,,,373,375,
+M1_dev512,worker,,,,,,,512,,12,M1_DEV512_AGGREGATE.json,979.6370113808662,"worker wall, not decode-only",,,,,,
+M2_infovqa_500,worker,,,,,,,500,,3,M2_UNIFIED_RUN_RESOURCES.json,1256.8874907470308,full worker loading/prefill/encoding/generation/technical; not controlled decode speed,,,,500,503,
+M2_textvqa_500,worker,,,,,,,500,,3,M2_UNIFIED_RUN_RESOURCES.json,1160.8956351811066,full worker loading/prefill/encoding/generation/technical; not controlled decode speed,,,,500,503,
+M2_docvqa_500,worker,,,,,,,500,,3,M2_UNIFIED_RUN_RESOURCES.json,1404.2205915430095,full worker loading/prefill/encoding/generation/technical; not controlled decode speed,,,,500,503,
+M2_chartqa_500,worker,,,,,,,500,,3,M2_UNIFIED_RUN_RESOURCES.json,1000.4023726899177,full worker loading/prefill/encoding/generation/technical; not controlled decode speed,,,,500,503,
+M3_unified_infovqa,worker,,,,,,,628,,0,M3_UNIFIED_RUN_RESOURCES.json,3801.434350546915,"model loading, native visual prefill, encoding, typed gates, selected/static generation and cleanup; not pure decode",,,,500,628,2
+M3_unified_textvqa,worker,,,,,,,628,,0,M3_UNIFIED_RUN_RESOURCES.json,1748.459834896028,"model loading, native visual prefill, encoding, typed gates, selected/static generation and cleanup; not pure decode",,,,500,628,2
+M3_unified_docvqa,worker,,,,,,,628,,0,M3_UNIFIED_RUN_RESOURCES.json,4054.3096165340394,"model loading, native visual prefill, encoding, typed gates, selected/static generation and cleanup; not pure decode",,,,500,628,2
+M3_unified_chartqa,worker,,,,,,,628,,0,M3_UNIFIED_RUN_RESOURCES.json,1496.3382668718696,"model loading, native visual prefill, encoding, typed gates, selected/static generation and cleanup; not pure decode",,,,500,628,2
+M3_manual_E3,worker,,,,,,,512,0,0,M3_FIXED500_RUN_RESOURCES.json,2216.239641238004,"worker includes loading, native prefill, encoding, numerical checks and generation; not isolated decode",,,,512,512,
+M3_manual_IT,worker,,,,,,,744,256,0,M3_FIXED500_RUN_RESOURCES.json,3792.119890172966,"worker includes loading, native prefill, encoding, numerical checks and generation; not isolated decode",,,,746,744,
+M3_manual_DC,worker,,,,,,,1000,0,0,M3_FIXED500_RUN_RESOURCES.json,4999.662698449101,"worker includes loading, native prefill, encoding, numerical checks and generation; not isolated decode",,,,1000,1000,
+M2_oldHigh_factorial_infovqa,worker,,,,,,,256,,0,M2_FACTORIAL_RUN_RESOURCES.json,545.0883918660693,worker including loading/prefill/encoding/paired arms/firstlogit checks; not decode-only,,,,128,256,4
+M2_oldHigh_factorial_textvqa,worker,,,,,,,256,,0,M2_FACTORIAL_RUN_RESOURCES.json,504.56467948504724,worker including loading/prefill/encoding/paired arms/firstlogit checks; not decode-only,,,,128,256,4
