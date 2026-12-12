@@ -1,0 +1,304 @@
+{
+  "previous_content_ref": "corekv_abc_20261212_v1",
+  "previous_hashes": {
+    "B_QUALITY.csv": "b777496300bc04cd698ec16483064f04f855a46d27b440c4501de5b0485eca3a",
+    "B_PAIRED.csv": "1c4874b42852a8949038dfee0a2712fa2e500350868a5dd139aca2da2abd7afc",
+    "B_COSTS.csv": "5df54ff7f1418e6bf7a45bed7f88d1bbf1f68160e7af847f3e9a4b1e8221242a"
+  },
+  "scoring": "matrix_v3_metrics_v1",
+  "m3_score_source_sha256": "eb1b694ca587e724aad19d89404a30312be2f2fd3d356574ff93a98ac2e3d91a",
+  "statistics_source_sha256": "e5cdcbd2a3dce4f24c0430135315385673332ad4d93489f32f6e8c1dc61d2681",
+  "metrics_sha256": "98b260c766e095f2b629d603de5cfd6519a91dccaaee471f02486955bb590d47",
+  "bootstrap": {
+    "128": {
+      "main": {
+        "replicates": 20000,
+        "seed": 20261205,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "within_model_parent_image_connected_component",
+        "joint_cluster_count": 512
+      },
+      "sensitivity": {
+        "replicates": 20000,
+        "seed": 20261205,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "within_model_parent_image_connected_component",
+        "joint_cluster_count": 506
+      }
+    },
+    "500": {
+      "main": {
+        "replicates": 20000,
+        "seed": 20261205,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "within_model_parent_image_connected_component",
+        "joint_cluster_count": 2000
+      },
+      "sensitivity": {
+        "replicates": 20000,
+        "seed": 20261205,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "within_model_parent_image_connected_component",
+        "joint_cluster_count": 1981
+      }
+    }
+  },
+  "pilot": {
+    "status": "PASS_M3_PAIRED",
+    "score_sha256": "5574bf76d6b0130335cf590572a539ab66a39b0e6cb1201575c1cbb04ea69889",
+    "summary_sha256": "ea99401fc0f87e3114ecaf565ef0fe49f3d83d8bb69ca78b6b1e411a44f2e1e7",
+    "total": 512,
+    "asset": "47fe3012e9e0c7ada77422426894f59341afb09cca0bf36b097521195381036d"
+  },
+  "pilot_stats": {
+    "checks": 120,
+    "maximum_error_pp": 1.5987211554602254e-14,
+    "draws": 20000,
+    "seed": 20261205
+  },
+  "pilot_audit": {
+    "rescored_decoded": 512,
+    "unique_images": 512,
+    "domain_parents": 512,
+    "storage_tensors": 240640,
+    "standalone_bytes": 90115635040,
+    "visual_tokens": 1056044
+  },
+  "formal": {
+    "technical": {
+      "status": "PASS_TECH",
+      "sources": {
+        "quality.py": "7990bb1befba8f1a50e12912b96b6614a7a2026eae73eb9c2bb7dc42c8e1351c",
+        "common.py": "4f47968e0e269cf06d06b149f966c3073a78c64d8418c3ddce049f80076096f0",
+        "codec.py": "1165f8f68b09257ec94d67494d6bea81baefe00ef248bf25a322c697892512f8",
+        "PLAN.zh.md": "bcc8629bbefd7e8f2d9fda3a4a2d6e1b995aa118f2dc82b150505f8e86a84c91"
+      },
+      "asset": "47fe3012e9e0c7ada77422426894f59341afb09cca0bf36b097521195381036d",
+      "cases": [
+        {
+          "n": 600,
+          "checks": {
+            "original": 5,
+            "compressed": 5,
+            "generations": 5,
+            "end": "EOS",
+            "exact_native": true,
+            "exact_rebuilt": true,
+            "repeat_exact": true,
+            "floors": 0
+          },
+          "owner": 158584776
+        },
+        {
+          "n": 1024,
+          "checks": {
+            "original": 3,
+            "compressed": 3,
+            "generations": 5,
+            "end": "EOS",
+            "exact_native": true,
+            "exact_rebuilt": true,
+            "repeat_exact": true,
+            "floors": 0
+          },
+          "owner": 163635464
+        },
+        {
+          "n": 425,
+          "checks": {
+            "original": 2,
+            "compressed": 2,
+            "generations": 5,
+            "end": "EOS",
+            "exact_native": true,
+            "exact_rebuilt": true,
+            "repeat_exact": true,
+            "floors": 0
+          },
+          "owner": 156500176
+        }
+      ],
+      "shared": {
+        "status": "PASS_TWO_LIVE_M3_PREFIXES",
+        "single_prefix_bytes": [
+          158584776,
+          163635464
+        ],
+        "shared_table_bytes": 151437312,
+        "observed_shared_pool_bytes": 170782928,
+        "measured_alias_savings_B": 151437312,
+        "number_shared_leaves": 144,
+        "original_N": [
+          600,
+          1024
+        ],
+        "scope": "Visual fields plus mRoPE delta only. Read workspace released."
+      },
+      "elapsed": 50.94117832183838,
+      "peak": 10070623232
+    },
+    "stages": [
+      {
+        "stage": "cal0",
+        "wall_seconds": 128.9247806072235,
+        "peak_allocated_bytes": 14512110592,
+        "status": "CAPTURED",
+        "completion_sha256": "a52c29eada5a6576d3b032633a74b901923880252b0495b5d2d525fb7decabf1",
+        "retained_bytes": 1212706688,
+        "targets": 59
+      },
+      {
+        "stage": "cal1",
+        "wall_seconds": 157.33233094215393,
+        "peak_allocated_bytes": 15544040960,
+        "status": "CAPTURED",
+        "completion_sha256": "1f398929f1e7508364c1abdf1a938f9a113c0aa7ba09918aaa1d7449a890e111",
+        "retained_bytes": 1212706816,
+        "targets": 67
+      },
+      {
+        "stage": "fit0",
+        "wall_seconds": 135.76543855667114,
+        "peak_allocated_bytes": 888617472,
+        "status": "fit",
+        "completion_sha256": "9d2b5525294799197e842382fe4d807eae45ca98249784e2b8ce9db3e826b830",
+        "retained_bytes": 75752352
+      },
+      {
+        "stage": "fit1",
+        "wall_seconds": 137.16870951652527,
+        "peak_allocated_bytes": 888617472,
+        "status": "fit",
+        "completion_sha256": "dc77ea7ffd4f86dbd4e339cd88dfeeb51281975b77a865423e31679fd235a9b2",
+        "retained_bytes": 75752352
+      },
+      {
+        "stage": "tech1",
+        "wall_seconds": 50.94117832183838,
+        "peak_allocated_bytes": 10070623232,
+        "status": "PASS_TECH",
+        "completion_sha256": "f045d7f5bbaa2f1b9b4fa3daf68e7fd5280e2896c8a8beced4b681d4d1addbd0"
+      },
+      {
+        "stage": "side0",
+        "wall_seconds": 2187.675756931305,
+        "peak_allocated_bytes": null,
+        "status": "TASKS_DONE",
+        "completion_sha256": "9cfcccae615730af75e2a85b9f2d937080869b9a47a64c8ba650cee6aba3affc",
+        "wait_seconds": 24.024792194366455
+      },
+      {
+        "stage": "side1",
+        "wall_seconds": 2142.967357635498,
+        "peak_allocated_bytes": null,
+        "status": "TASKS_DONE",
+        "completion_sha256": "4c9276b975a144a7d09b09d27e7db95104b3a6788262ac15a34fc60a76164db2",
+        "wait_seconds": 32.033180475234985
+      }
+    ],
+    "inputs": {
+      "overlap": {
+        "infovqa": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "textvqa": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "docvqa": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "chartqa": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "test": {
+        "infovqa": "353dba9f703dce8269e3653fe54106518e7b564a809bb8ced501643a78970969",
+        "textvqa": "9891e84b7589cce22ff398bab28b25ff94b0db92a4db63751a11e368fe3c18d8",
+        "docvqa": "f04642bccfe6f08027369cf4f21aff1782227371c120d7fff42888b8d92203b7",
+        "chartqa": "50c32cde2817abdc01fc1406a8e6899339e6ac9ab927d2e71d0d869a87d22282"
+      },
+      "teacher": "e11e5ebdf492f2b37e99da9c3a66ce6336831f8d0d262bf2a38c228a74d37096",
+      "dataset_counts": {
+        "infovqa": 16,
+        "textvqa": 8,
+        "docvqa": 8
+      },
+      "protocol": "bcc8629bbefd7e8f2d9fda3a4a2d6e1b995aa118f2dc82b150505f8e86a84c91"
+    },
+    "source_sha256": {
+      "PLAN.zh.md": "bcc8629bbefd7e8f2d9fda3a4a2d6e1b995aa118f2dc82b150505f8e86a84c91",
+      "common.py": "4f47968e0e269cf06d06b149f966c3073a78c64d8418c3ddce049f80076096f0",
+      "train.py": "89585ee7706c974744a1a7a79e7c82775367f2f042a239f2f670fe3140c7d7f4",
+      "fit.py": "00f31f3370c3f2f0d3223581e7ef254b3bd05618ff78ed2ae40847ae577922f3",
+      "quality.py": "7990bb1befba8f1a50e12912b96b6614a7a2026eae73eb9c2bb7dc42c8e1351c",
+      "codec.py": "1165f8f68b09257ec94d67494d6bea81baefe00ef248bf25a322c697892512f8"
+    },
+    "model": {
+      "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "native_dtype": "BF16",
+      "native_model_source_sha256": "f39b3621fea3f757a01d2e00ebd3a2be3516b7df3048d862a365988aba9fa994",
+      "own_native_calibration_required": true,
+      "FP16_results_or_factors_reused": false,
+      "uniform_generation_protocol": "native immutable image prefix followed by complete question suffix"
+    },
+    "fit_clips": 0,
+    "max_moment_abs_discrepancy": 4.383525197610159e-15,
+    "weight_checks": {
+      "fresh SHA256": 10,
+      "prior full-content official proof plus unchanged exact stat": 2
+    },
+    "totals": {
+      "rescored_decoded": 2000,
+      "unique_images": 2000,
+      "domain_parents": 2000,
+      "storage_tensors": 940000,
+      "standalone_bytes": 351496826968,
+      "visual_tokens": 4081739
+    },
+    "independent_statistics": {
+      "checks": 120,
+      "maximum_error_pp": 2.842170943040401e-14,
+      "draws": 20000,
+      "seed": 20261205
+    },
+    "receipt": {
+      "status": "PASS_M3_PAIRED",
+      "score_sha256": "a054782aa927df90ecd0e592e2bcbdfb810c012c53489af64db9de01dda60bb4",
+      "summary_sha256": "9b9e76ed3fb58327cc5a2ffe6372fefa70f1cb00cd3dd79ee7dd652f66bf2498",
+      "total": 2000,
+      "asset": "47fe3012e9e0c7ada77422426894f59341afb09cca0bf36b097521195381036d"
+    }
+  }
+}
