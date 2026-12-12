@@ -1,0 +1,49 @@
+{
+  "name": "CoreKV C — prospective image-level preservation test",
+  "version": "2026-12-12 C128 v2 before formal generation",
+  "scope": "New unused project sources, official train pools. Pretraining exposure unknown. No fresh method or rate selection.",
+  "domain_order": [
+    "infovqa",
+    "docvqa"
+  ],
+  "models": [
+    "M1",
+    "M2"
+  ],
+  "arms": [
+    "native",
+    "final_corekv_mid",
+    "kvzip_nearcap_mid"
+  ],
+  "native_precision": "FP16",
+  "method": "C_final_VID_C_mid_v1",
+  "core_freeze_sha256": "d29b1d5e058e51431c0f906a28a42630fb89cdef9b450f48c66f1fc3067e86ee",
+  "max_sources_per_domain": 64,
+  "slots": 3,
+  "eligibility": "Rebuild all 22 historic source projections, identity and official legacy source links, T1 project graph. Augment with official DocVQA train shards 1 and 2 from the same repository revision as shard 0, excluding every component containing an old blocked or native-only source. Remove all prior project E sources, subsequent calibration and control sources, both B model calibration lists and all primary question panels by parent, ID, SHA and RGB. Remove any component with an unresolved old or new perceptual neighbor unless already exact same component. Require three unique normalized question identities on one physical page and one page per source.",
+  "allocation": "If both domains have at least 64 eligible source components, requalify all 44+44 previous sources, retain all still eligible, then fill to 64+64 without replacement in deterministic role-specific hash order on all eligible unused sources. Minimum hash-ranked qualifying image per component and three minimum hash-ranked distinct questions per chosen image. Input-only selection, no outcome-based source changes. Halt with an availability report if fewer than 64+64 eligible.",
+  "seed": "CoreKV_ABC_C_20261212_sources_v1",
+  "protocol": "Use one immutable image-only cache per arm per source, reset native text at each question, greedy EOS/64 with M2 repetition penalty 1.05. Read official references only after both model raw banks close. Score original ANLS contract. Keep individual records on project data disk.",
+  "main_endpoint": "Source has at least one question where Native score >=1-1e-12 and method score <1-1e-12. Denominator all selected sources, paired CoreKV minus KVzip, lower is better. Exact two-sided paired discordant test on balanced pooled sources, Holm across the two model comparisons at 0.05. Direction must be negative as well as passing Holm to support the improvement on a model.",
+  "secondary": [
+    "Subset with at least one native full credit",
+    "Any question with score lower than native by more than 1e-12",
+    "Mean ANLS",
+    "All three full credit",
+    "Raw question counts of lost full answers, restored full answers and score changes in both directions"
+  ],
+  "bootstrap": {
+    "repetitions": 20000,
+    "seed": 20261212,
+    "unit": "source component",
+    "scheme": "independent resampling of 64 parents with replacement inside each of the two domains. Same draws for both models and all arms and endpoints. Equal-domain mean for primary and other full-denominator endpoints. Conditional endpoint pools eligible source counts. Draw Info then Doc, all 20000 x n integers per domain using NumPy default_rng(seed).",
+    "interval": "marginal two-sided percentile 95% with linear quantiles on directly paired differences. Counts are descriptive."
+  },
+  "storage": "Charge full actual prefix owner once per source, including states and positions. Report pooled and source-mean BPE separately. KVzip maximum legal keep under the exact per-image CoreKV middle cap. Declare gaps and require <=1024 B and <=0.1 percent for near-match label.",
+  "execution": "No missing IDs, no answer reuse across panels. Original full-model numerical libraries and checking-only reference. Retain all failures. Intake or technical fixes use new outputs with the same locked roster and statistics.",
+  "external_registration": false,
+  "predecessor": "Previous 44/44 panel superseded with zero generated answers, zero scoring calls. Expanded after new request and prospective precision analysis. Earlier freezes retained.",
+  "power_sha256": "06b2f92f3432dbdec75e6b6c80f622e5332bdf045ea3d2a33b9bd5855166eca7",
+  "provenance": "The local official metadata and both chosen supplemental shards predate this study. Same DocVQA train upstream commit. Private image/answer data never distributed in light reports.",
+  "planned_fresh_answers": 2304
+}

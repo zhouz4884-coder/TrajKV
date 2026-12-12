@@ -1,0 +1,1549 @@
+{
+  "status": "PASS_B_RAW_SCORES_AND_INDEPENDENT_CLUSTER_REPLAY",
+  "model": "M2",
+  "n_per_domain": 500,
+  "read_only": true,
+  "full_and_masked_quality_points_with_intervals": 50,
+  "paired_points_with_intervals": 30,
+  "transition_counts": 90,
+  "whole_cost_rows": 50,
+  "maximum_abs_quality_pp_error": 2.842170943040401e-14,
+  "maximum_abs_paired_pp_error": 2.19824158875781e-14,
+  "maximum_abs_bpe_error": 3.552713678800501e-15,
+  "maximum_abs_mean_or_projected_byte_error": 3.725290298461914e-09,
+  "reviewer_computation_sha256": "bf855e03c429f2de16cec76c57defe48b1aaaa55ffaeb8d8358ac67e478c1e33",
+  "comparator_sha256": "c19a1acc5d58ae855b2776094e275d8adcfb3e9ce1c75be08fd1b897ce800c4f",
+  "input_aggregate_sha256": "47f1bb353d206cde0adfa1205394ea982a4de9589fa396eb954d0fd1cb0bdd15",
+  "checks": {
+    "model": "M2",
+    "n": 500,
+    "TASQ_score_sha256": "d72bfb507086d3feaaa5e879424f3d0540cc55ec23f76f9455f6cb5f3a4e9c80",
+    "TASQ_book_sha256": "71b42509d3647c49cdc11be69a20cf514700311d72465421a0c2adac58ce4f61",
+    "native_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "fields": 10000,
+    "shared_bytes": 58892288,
+    "panel_scores_rescored": 2000,
+    "exact_prior_pilot_scores": 512,
+    "sampled_outputs": [
+      {
+        "phase": "pilot",
+        "domain": "Info",
+        "rows": 128,
+        "sha256": "d8c3941fe1872bba423d31f0f5884bca4072f2813ddec50c13b42b38ad72a098",
+        "tokens": 541
+      },
+      {
+        "phase": "tail",
+        "domain": "Info",
+        "rows": 372,
+        "sha256": "5ee293414735868c87066d52b88511abbfedbca2b7e51b89876bf3340caec45b",
+        "tokens": 1563
+      },
+      {
+        "phase": "pilot",
+        "domain": "Text",
+        "rows": 128,
+        "sha256": "5d469d9d77c96a90e4f8ac1198bb97aa6ebdc9a2d74574a9a80a3d245a76e8e6",
+        "tokens": 457
+      },
+      {
+        "phase": "tail",
+        "domain": "Text",
+        "rows": 372,
+        "sha256": "6a94f9dd0e00f9ed9d8e263e6b957d6cd62b0ca61f60c04a69dcee04db2edb1e",
+        "tokens": 1427
+      },
+      {
+        "phase": "pilot",
+        "domain": "Doc",
+        "rows": 128,
+        "sha256": "36aa5b31a5ffd9dd6531786247e9737544a6135765072120bd82520c53be39aa",
+        "tokens": 831
+      },
+      {
+        "phase": "tail",
+        "domain": "Doc",
+        "rows": 372,
+        "sha256": "c80d1bf7ce46d8ae338cc0461ec3196b7de18eb568f121b8d8b11a62cd8bfdf2",
+        "tokens": 2203
+      },
+      {
+        "phase": "pilot",
+        "domain": "Chart",
+        "rows": 128,
+        "sha256": "a461a2f3d0e4db4cd456d31ea35e2772725edf3e3002ef0be04689c22665770f",
+        "tokens": 509
+      },
+      {
+        "phase": "tail",
+        "domain": "Chart",
+        "rows": 372,
+        "sha256": "bd3980012802c83196b44f81b502a2469a81ecfc43683dc33ff9f83be13e92ad",
+        "tokens": 1665
+      }
+    ],
+    "all_stops": {
+      "EOS": 2000
+    },
+    "metric_counts": {
+      "infovqa_anls_qwenvl_vendor_rawlen_ge0p5_v1": 500,
+      "textvqa_mmf_ten_vote_leave_one_out_v1": 500,
+      "docvqa_anls_qwenvl_vendor_rawlen_ge0p5_v1": 500,
+      "chartqa_pix2struct_relaxed_5pct_v1": 500
+    },
+    "schema": "standalone_independent_B_crosscheck_v1",
+    "models_or_GPU_calls": 0,
+    "raw_records_exported": false,
+    "official_scorer_reused": true,
+    "independent_method": "Pairwise score differences before resampling. Bipartite parent and image components. Same source multiplicities by question. No main result or statistic module imported.",
+    "verified_locks": 55,
+    "mask_retention": {
+      "Info": 500,
+      "Text": 499,
+      "Doc": 482,
+      "Chart": 500
+    },
+    "results": {
+      "main": {
+        "sources": 2000,
+        "questions": 2000,
+        "replicates": 20000,
+        "attempts": 20000,
+        "seed": 20261205,
+        "weights_sha256": "20732ab98dab49a9e51e3a9f82251f4ce850073c239e3b1d53072db209acb4a5",
+        "values": {
+          "Info": {
+            "Native": {
+              "quality": [
+                81.4125078757407,
+                78.13178593287078,
+                84.54365367117984
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 16420282368,
+                "standalone_sum_bytes": 32840568736,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 16.000001948809363,
+                "mean_marginal_bytes": 65681137.472,
+                "mean_standalone_bytes": 65681137.472,
+                "mean_of_individual_bpe": 16.000002091066385,
+                "projected_mean_32_bytes": 2101796399.104,
+                "projected_32_bpe": 16.000001948809363,
+                "projected_mean_64_bytes": 4203592798.208,
+                "projected_64_bpe": 16.000001948809363,
+                "marginal_bpe": 16.000001948809363
+              }
+            },
+            "CoreKV_low": {
+              "quality": [
+                75.48627092303822,
+                71.8296209604052,
+                78.92143598144577
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 16420282368,
+                "standalone_sum_bytes": 2787485416,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.3580694185538624,
+                "mean_marginal_bytes": 5574970.832,
+                "mean_standalone_bytes": 5574970.832,
+                "mean_of_individual_bpe": 1.3591554264410592,
+                "projected_mean_32_bytes": 178399066.624,
+                "projected_32_bpe": 1.3580694185538624,
+                "projected_mean_64_bytes": 356798133.248,
+                "projected_64_bpe": 1.3580694185538624,
+                "marginal_bpe": 1.3580694185538624
+              },
+              "delta": [
+                -2.3980607810480374,
+                -5.1566220515968695,
+                0.3112754281479668
+              ],
+              "transitions": [
+                37,
+                409,
+                54
+              ]
+            },
+            "CoreKV_mid": {
+              "quality": [
+                78.60793644716927,
+                75.16130698107156,
+                81.89653508659399
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 16420282368,
+                "standalone_sum_bytes": 3220481176,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.5690259662165633,
+                "mean_marginal_bytes": 6440962.352,
+                "mean_standalone_bytes": 6440962.352,
+                "mean_of_individual_bpe": 1.5723831050124877,
+                "projected_mean_32_bytes": 206110795.264,
+                "projected_32_bpe": 1.5690259662165633,
+                "projected_mean_64_bytes": 412221590.528,
+                "projected_64_bpe": 1.5690259662165633,
+                "marginal_bpe": 1.5690259662165633
+              },
+              "delta": [
+                0.7236047430830043,
+                -1.5392453702770084,
+                2.9847066091531866
+              ],
+              "transitions": [
+                36,
+                433,
+                31
+              ]
+            },
+            "CoreKV_high": {
+              "quality": [
+                78.6912697805026,
+                75.23125375956818,
+                82.00235438294948
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 16420282368,
+                "standalone_sum_bytes": 3691973842,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.7987382965812833,
+                "mean_marginal_bytes": 7383947.684,
+                "mean_standalone_bytes": 7383947.684,
+                "mean_of_individual_bpe": 1.7986487300124876,
+                "projected_mean_32_bytes": 236286325.888,
+                "projected_32_bpe": 1.7987382965812833,
+                "projected_mean_64_bytes": 472572651.776,
+                "projected_64_bpe": 1.7987382965812833,
+                "marginal_bpe": 1.7987382965812833
+              },
+              "delta": [
+                0.8069380764163376,
+                -1.4363917748216355,
+                3.064378061020864
+              ],
+              "transitions": [
+                35,
+                435,
+                30
+              ]
+            },
+            "TaSQ_b10": {
+              "quality": [
+                77.88433170408626,
+                74.35734919170174,
+                81.29954350782812
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 16420282368,
+                "standalone_sum_bytes": 32190625648,
+                "verified_shared_bytes": 58892288,
+                "standalone_bpe": 15.683348155197814,
+                "mean_marginal_bytes": 5488963.295999996,
+                "mean_standalone_bytes": 64381251.296,
+                "mean_of_individual_bpe": 16.73058303753772,
+                "projected_mean_32_bytes": 234539113.472,
+                "projected_32_bpe": 1.785437578170641,
+                "projected_mean_64_bytes": 410185938.944,
+                "projected_64_bpe": 1.5612777301540737,
+                "marginal_bpe": 1.3371178821375065
+              }
+            }
+          },
+          "Text": {
+            "Native": {
+              "quality": [
+                81.52,
+                78.26169752038044,
+                84.65448056477607
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 13786759168,
+                "standalone_sum_bytes": 27573522336,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 16.000002321067598,
+                "mean_marginal_bytes": 55147044.672,
+                "mean_standalone_bytes": 55147044.672,
+                "mean_of_individual_bpe": 16.00000236636785,
+                "projected_mean_32_bytes": 1764705429.504,
+                "projected_32_bpe": 16.000002321067598,
+                "projected_mean_64_bytes": 3529410859.008,
+                "projected_64_bpe": 16.000002321067598,
+                "marginal_bpe": 16.000002321067598
+              }
+            },
+            "CoreKV_low": {
+              "quality": [
+                81.74,
+                78.52140077821012,
+                84.8187761707812
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 13786759168,
+                "standalone_sum_bytes": 2345319516,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.3609112844698963,
+                "mean_marginal_bytes": 4690639.032,
+                "mean_standalone_bytes": 4690639.032,
+                "mean_of_individual_bpe": 1.3612571122298511,
+                "projected_mean_32_bytes": 150100449.024,
+                "projected_32_bpe": 1.3609112844698963,
+                "projected_mean_64_bytes": 300200898.048,
+                "projected_64_bpe": 1.3609112844698963,
+                "marginal_bpe": 1.3609112844698963
+              },
+              "delta": [
+                -0.6,
+                -2.4193709677419357,
+                1.209032919090427
+              ],
+              "transitions": [
+                15,
+                462,
+                23
+              ]
+            },
+            "CoreKV_mid": {
+              "quality": [
+                82.52,
+                79.3857885029863,
+                85.53852611940297
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 13786759168,
+                "standalone_sum_bytes": 2721328212,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.5790966847764407,
+                "mean_marginal_bytes": 5442656.424,
+                "mean_standalone_bytes": 5442656.424,
+                "mean_of_individual_bpe": 1.5799591211584225,
+                "projected_mean_32_bytes": 174165005.568,
+                "projected_32_bpe": 1.5790966847764407,
+                "projected_mean_64_bytes": 348330011.136,
+                "projected_64_bpe": 1.5790966847764407,
+                "marginal_bpe": 1.5790966847764407
+              },
+              "delta": [
+                0.18,
+                -1.6736423835188994,
+                2.0766129032258065
+              ],
+              "transitions": [
+                18,
+                463,
+                19
+              ]
+            },
+            "CoreKV_high": {
+              "quality": [
+                82.34,
+                79.18438653267472,
+                85.39197902520284
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 13786759168,
+                "standalone_sum_bytes": 3098661330,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.7980506033308843,
+                "mean_marginal_bytes": 6197322.66,
+                "mean_standalone_bytes": 6197322.66,
+                "mean_of_individual_bpe": 1.7980484068727083,
+                "projected_mean_32_bytes": 198314325.12,
+                "projected_32_bpe": 1.7980506033308843,
+                "projected_mean_64_bytes": 396628650.24,
+                "projected_64_bpe": 1.7980506033308843,
+                "marginal_bpe": 1.7980506033308843
+              },
+              "delta": [
+                -3.552713678800501e-18,
+                -1.7270420263732091,
+                1.7276422764227641
+              ],
+              "transitions": [
+                18,
+                462,
+                20
+              ]
+            },
+            "TaSQ_b10": {
+              "quality": [
+                82.34,
+                79.21302855813413,
+                85.38015011756194
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 13786759168,
+                "standalone_sum_bytes": 31750480448,
+                "verified_shared_bytes": 58892288,
+                "standalone_bpe": 18.423752855098833,
+                "mean_marginal_bytes": 4608672.895999998,
+                "mean_standalone_bytes": 63500960.896,
+                "mean_of_individual_bpe": 18.757233760509997,
+                "projected_mean_32_bytes": 206369820.672,
+                "projected_32_bpe": 1.8710871256730723,
+                "projected_mean_64_bytes": 353847353.344,
+                "projected_64_bpe": 1.6041086461662053,
+                "marginal_bpe": 1.3371301666593383
+              }
+            }
+          },
+          "Doc": {
+            "Native": {
+              "quality": [
+                95.07487093050564,
+                93.26677344850627,
+                96.72001921060878
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 17654640640,
+                "standalone_sum_bytes": 35309285280,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 16.000001812554594,
+                "mean_marginal_bytes": 70618570.56,
+                "mean_standalone_bytes": 70618570.56,
+                "mean_of_individual_bpe": 16.000001829908232,
+                "projected_mean_32_bytes": 2259794257.92,
+                "projected_32_bpe": 16.000001812554594,
+                "projected_mean_64_bytes": 4519588515.84,
+                "projected_64_bpe": 16.000001812554594,
+                "marginal_bpe": 16.000001812554594
+              }
+            },
+            "CoreKV_low": {
+              "quality": [
+                92.55845169549718,
+                90.38199670803874,
+                94.5744841744735
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 17654640640,
+                "standalone_sum_bytes": 2994732930,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.3570292326267368,
+                "mean_marginal_bytes": 5989465.86,
+                "mean_standalone_bytes": 5989465.86,
+                "mean_of_individual_bpe": 1.3571617124736948,
+                "projected_mean_32_bytes": 191662907.52,
+                "projected_32_bpe": 1.3570292326267368,
+                "projected_mean_64_bytes": 383325815.04,
+                "projected_64_bpe": 1.3570292326267368,
+                "marginal_bpe": 1.3570292326267368
+              },
+              "delta": [
+                -1.4700896123770786,
+                -3.162264574642604,
+                0.15648856316679813
+              ],
+              "transitions": [
+                18,
+                461,
+                21
+              ]
+            },
+            "CoreKV_mid": {
+              "quality": [
+                93.7503261446279,
+                91.68949623104342,
+                95.62937361121799
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 17654640640,
+                "standalone_sum_bytes": 3451503630,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.5640096903156222,
+                "mean_marginal_bytes": 6903007.26,
+                "mean_standalone_bytes": 6903007.26,
+                "mean_of_individual_bpe": 1.5644429624736946,
+                "projected_mean_32_bytes": 220896232.32,
+                "projected_32_bpe": 1.5640096903156222,
+                "projected_mean_64_bytes": 441792464.64,
+                "projected_64_bpe": 1.5640096903156222,
+                "marginal_bpe": 1.5640096903156222
+              },
+              "delta": [
+                -0.27821516324635104,
+                -1.8118509428017773,
+                1.2313224295903666
+              ],
+              "transitions": [
+                22,
+                463,
+                15
+              ]
+            },
+            "CoreKV_high": {
+              "quality": [
+                93.95061082371694,
+                91.9497604047717,
+                95.79453137168002
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 17654640640,
+                "standalone_sum_bytes": 3969674022,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.7988127214579204,
+                "mean_marginal_bytes": 7939348.044,
+                "mean_standalone_bytes": 7939348.044,
+                "mean_of_individual_bpe": 1.7987945249736947,
+                "projected_mean_32_bytes": 254059137.408,
+                "projected_32_bpe": 1.7988127214579201,
+                "projected_mean_64_bytes": 508118274.816,
+                "projected_64_bpe": 1.7988127214579201,
+                "marginal_bpe": 1.7988127214579204
+              },
+              "delta": [
+                -0.07793048415732413,
+                -1.5867608808650746,
+                1.4237961581304768
+              ],
+              "transitions": [
+                21,
+                465,
+                14
+              ]
+            },
+            "TaSQ_b10": {
+              "quality": [
+                94.02854130787426,
+                92.04817866138227,
+                95.83866389959634
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 17654640640,
+                "standalone_sum_bytes": 32396926040,
+                "verified_shared_bytes": 58892288,
+                "standalone_bpe": 14.680299282489388,
+                "mean_marginal_bytes": 5901564.079999998,
+                "mean_standalone_bytes": 64793852.08,
+                "mean_of_individual_bpe": 14.808049291100886,
+                "projected_mean_32_bytes": 247742338.56,
+                "projected_32_bpe": 1.7540879450039035,
+                "projected_mean_64_bytes": 436592389.12,
+                "projected_64_bpe": 1.5456006653670409,
+                "marginal_bpe": 1.3371133857301782
+              }
+            }
+          },
+          "Chart": {
+            "Native": {
+              "quality": [
+                88.2,
+                85.34136546184739,
+                90.94569474459928
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 8593801216,
+                "standalone_sum_bytes": 17187606432,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 16.00000372361417,
+                "mean_marginal_bytes": 34375212.864,
+                "mean_standalone_bytes": 34375212.864,
+                "mean_of_individual_bpe": 16.000004043117126,
+                "projected_mean_32_bytes": 1100006811.648,
+                "projected_32_bpe": 16.00000372361417,
+                "projected_mean_64_bytes": 2200013623.296,
+                "projected_64_bpe": 16.00000372361417,
+                "marginal_bpe": 16.00000372361417
+              }
+            },
+            "CoreKV_low": {
+              "quality": [
+                83.6,
+                80.32446214879803,
+                86.79255492934738
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 8593801216,
+                "standalone_sum_bytes": 1473427092,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.3716185003272015,
+                "mean_marginal_bytes": 2946854.184,
+                "mean_standalone_bytes": 2946854.184,
+                "mean_of_individual_bpe": 1.3740576258385797,
+                "projected_mean_32_bytes": 94299333.888,
+                "projected_32_bpe": 1.3716185003272015,
+                "projected_mean_64_bytes": 188598667.776,
+                "projected_64_bpe": 1.3716185003272015,
+                "marginal_bpe": 1.3716185003272015
+              },
+              "delta": [
+                1.0,
+                -1.2,
+                3.2327586206896552
+              ],
+              "transitions": [
+                18,
+                469,
+                13
+              ]
+            },
+            "CoreKV_mid": {
+              "quality": [
+                85.8,
+                82.69617706237425,
+                88.79668049792531
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 8593801216,
+                "standalone_sum_bytes": 1739955576,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.6197308103990475,
+                "mean_marginal_bytes": 3479911.152,
+                "mean_standalone_bytes": 3479911.152,
+                "mean_of_individual_bpe": 1.6273835186957226,
+                "projected_mean_32_bytes": 111357156.864,
+                "projected_32_bpe": 1.6197308103990473,
+                "projected_mean_64_bytes": 222714313.728,
+                "projected_64_bpe": 1.6197308103990473,
+                "marginal_bpe": 1.6197308103990475
+              },
+              "delta": [
+                3.2,
+                1.4314928425357873,
+                5.091649694501018
+              ],
+              "transitions": [
+                19,
+                478,
+                3
+              ]
+            },
+            "CoreKV_high": {
+              "quality": [
+                86.0,
+                82.897384305835,
+                88.95463510848126
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 8593801216,
+                "standalone_sum_bytes": 1932281130,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.7987673500312902,
+                "mean_marginal_bytes": 3864562.26,
+                "mean_standalone_bytes": 3864562.26,
+                "mean_of_individual_bpe": 1.7987853044100084,
+                "projected_mean_32_bytes": 123665992.32,
+                "projected_32_bpe": 1.7987673500312902,
+                "projected_mean_64_bytes": 247331984.64,
+                "projected_64_bpe": 1.7987673500312902,
+                "marginal_bpe": 1.7987673500312902
+              },
+              "delta": [
+                3.4,
+                1.593625498007968,
+                5.32319391634981
+              ],
+              "transitions": [
+                20,
+                477,
+                3
+              ]
+            },
+            "TaSQ_b10": {
+              "quality": [
+                82.6,
+                79.24901185770752,
+                85.91276827632461
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 8593801216,
+                "standalone_sum_bytes": 30882572576,
+                "verified_shared_bytes": 58892288,
+                "standalone_bpe": 28.74869622862824,
+                "mean_marginal_bytes": 2872857.1520000026,
+                "mean_standalone_bytes": 61765145.152,
+                "mean_of_individual_bpe": 31.100739292066706,
+                "projected_mean_32_bytes": 150823716.864,
+                "projected_32_bpe": 2.193786443756625,
+                "projected_mean_64_bytes": 242755145.728,
+                "projected_64_bpe": 1.7654814472264375,
+                "marginal_bpe": 1.3371764506962502
+              }
+            }
+          },
+          "Macro": {
+            "Native": {
+              "quality": [
+                86.55184470156158,
+                85.10338148034845,
+                87.97307620554356
+              ],
+              "cost": {
+                "prefixes": 2000,
+                "native_elements": 56455483392,
+                "standalone_sum_bytes": 112910982784,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 16.00000226727312,
+                "mean_marginal_bytes": 56455491.392,
+                "mean_standalone_bytes": 56455491.392,
+                "mean_of_individual_bpe": 16.000002582614897,
+                "projected_mean_32_bytes": 1806575724.544,
+                "projected_32_bpe": 16.00000226727312,
+                "projected_mean_64_bytes": 3613151449.088,
+                "projected_64_bpe": 16.00000226727312,
+                "marginal_bpe": 16.00000226727312
+              }
+            },
+            "CoreKV_low": {
+              "quality": [
+                83.34618065463386,
+                81.77016196980819,
+                84.8788457276928
+              ],
+              "cost": {
+                "prefixes": 2000,
+                "native_elements": 56455483392,
+                "standalone_sum_bytes": 9600964954,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.360500610696817,
+                "mean_marginal_bytes": 4800482.477,
+                "mean_standalone_bytes": 4800482.477,
+                "mean_of_individual_bpe": 1.3629079692457962,
+                "projected_mean_32_bytes": 153615439.264,
+                "projected_32_bpe": 1.360500610696817,
+                "projected_mean_64_bytes": 307230878.528,
+                "projected_64_bpe": 1.360500610696817,
+                "marginal_bpe": 1.360500610696817
+              },
+              "delta": [
+                -0.867037598356279,
+                -1.954450976721905,
+                0.20278201196057055
+              ],
+              "transitions": [
+                88,
+                1801,
+                111
+              ]
+            },
+            "CoreKV_mid": {
+              "quality": [
+                85.16956564794928,
+                83.68152792478055,
+                86.64031893942453
+              ],
+              "cost": {
+                "prefixes": 2000,
+                "native_elements": 56455483392,
+                "standalone_sum_bytes": 11133268594,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.5776350391611575,
+                "mean_marginal_bytes": 5566634.297,
+                "mean_standalone_bytes": 5566634.297,
+                "mean_of_individual_bpe": 1.5860421768350819,
+                "projected_mean_32_bytes": 178132297.504,
+                "projected_32_bpe": 1.5776350391611578,
+                "projected_mean_64_bytes": 356264595.008,
+                "projected_64_bpe": 1.5776350391611578,
+                "marginal_bpe": 1.5776350391611575
+              },
+              "delta": [
+                0.9563473949591634,
+                0.008672990819885765,
+                1.9046931905607654
+              ],
+              "transitions": [
+                95,
+                1837,
+                68
+              ]
+            },
+            "CoreKV_high": {
+              "quality": [
+                85.24547015105489,
+                83.75185457925278,
+                86.72302032210106
+              ],
+              "cost": {
+                "prefixes": 2000,
+                "native_elements": 56455483392,
+                "standalone_sum_bytes": 12692590324,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.7985980544520284,
+                "mean_marginal_bytes": 6346295.162,
+                "mean_standalone_bytes": 6346295.162,
+                "mean_of_individual_bpe": 1.7985692415672248,
+                "projected_mean_32_bytes": 203081445.184,
+                "projected_32_bpe": 1.7985980544520284,
+                "projected_mean_64_bytes": 406162890.368,
+                "projected_64_bpe": 1.7985980544520284,
+                "marginal_bpe": 1.7985980544520284
+              },
+              "delta": [
+                1.0322518980647533,
+                0.09417706370073622,
+                1.958408771814733
+              ],
+              "transitions": [
+                94,
+                1839,
+                67
+              ]
+            },
+            "TaSQ_b10": {
+              "quality": [
+                84.21321825299013,
+                82.70062942845549,
+                85.71937378269418
+              ],
+              "cost": {
+                "prefixes": 2000,
+                "native_elements": 56455483392,
+                "standalone_sum_bytes": 127220604712,
+                "verified_shared_bytes": 58892288,
+                "standalone_bpe": 18.027741089897777,
+                "mean_marginal_bytes": 4718014.355999999,
+                "mean_standalone_bytes": 63610302.356,
+                "mean_of_individual_bpe": 20.349151345303827,
+                "projected_mean_32_bytes": 209868747.392,
+                "projected_32_bpe": 1.8587100382683055,
+                "projected_mean_64_bytes": 360845206.784,
+                "projected_64_bpe": 1.5979192148549268,
+                "marginal_bpe": 1.3371283914415482
+              }
+            }
+          }
+        }
+      },
+      "sensitivity": {
+        "sources": 1981,
+        "questions": 1981,
+        "replicates": 20000,
+        "attempts": 20000,
+        "seed": 20261205,
+        "weights_sha256": "d5bdf3106c048534de36b6bcd60ae17aec3d67a9ebb489cc6375fd924d5a2e33",
+        "values": {
+          "Info": {
+            "Native": {
+              "quality": [
+                81.4125078757407,
+                78.11660029716002,
+                84.58509423361627
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 16420282368,
+                "standalone_sum_bytes": 32840568736,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 16.000001948809363,
+                "mean_marginal_bytes": 65681137.472,
+                "mean_standalone_bytes": 65681137.472,
+                "mean_of_individual_bpe": 16.000002091066385,
+                "projected_mean_32_bytes": 2101796399.104,
+                "projected_32_bpe": 16.000001948809363,
+                "projected_mean_64_bytes": 4203592798.208,
+                "projected_64_bpe": 16.000001948809363,
+                "marginal_bpe": 16.000001948809363
+              }
+            },
+            "CoreKV_low": {
+              "quality": [
+                75.48627092303822,
+                71.91961695073583,
+                78.96121811705572
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 16420282368,
+                "standalone_sum_bytes": 2787485416,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.3580694185538624,
+                "mean_marginal_bytes": 5574970.832,
+                "mean_standalone_bytes": 5574970.832,
+                "mean_of_individual_bpe": 1.3591554264410592,
+                "projected_mean_32_bytes": 178399066.624,
+                "projected_32_bpe": 1.3580694185538624,
+                "projected_mean_64_bytes": 356798133.248,
+                "projected_64_bpe": 1.3580694185538624,
+                "marginal_bpe": 1.3580694185538624
+              },
+              "delta": [
+                -2.3980607810480374,
+                -5.132682701808054,
+                0.3272702688287916
+              ],
+              "transitions": [
+                37,
+                409,
+                54
+              ]
+            },
+            "CoreKV_mid": {
+              "quality": [
+                78.60793644716927,
+                75.15565840755143,
+                81.959768115101
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 16420282368,
+                "standalone_sum_bytes": 3220481176,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.5690259662165633,
+                "mean_marginal_bytes": 6440962.352,
+                "mean_standalone_bytes": 6440962.352,
+                "mean_of_individual_bpe": 1.5723831050124877,
+                "projected_mean_32_bytes": 206110795.264,
+                "projected_32_bpe": 1.5690259662165633,
+                "projected_mean_64_bytes": 412221590.528,
+                "projected_64_bpe": 1.5690259662165633,
+                "marginal_bpe": 1.5690259662165633
+              },
+              "delta": [
+                0.7236047430830043,
+                -1.5257416694347394,
+                2.9444462831174754
+              ],
+              "transitions": [
+                36,
+                433,
+                31
+              ]
+            },
+            "CoreKV_high": {
+              "quality": [
+                78.6912697805026,
+                75.2202458920092,
+                82.03492254924029
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 16420282368,
+                "standalone_sum_bytes": 3691973842,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.7987382965812833,
+                "mean_marginal_bytes": 7383947.684,
+                "mean_standalone_bytes": 7383947.684,
+                "mean_of_individual_bpe": 1.7986487300124876,
+                "projected_mean_32_bytes": 236286325.888,
+                "projected_32_bpe": 1.7987382965812833,
+                "projected_mean_64_bytes": 472572651.776,
+                "projected_64_bpe": 1.7987382965812833,
+                "marginal_bpe": 1.7987382965812833
+              },
+              "delta": [
+                0.8069380764163376,
+                -1.4019969996896544,
+                3.046418597152562
+              ],
+              "transitions": [
+                35,
+                435,
+                30
+              ]
+            },
+            "TaSQ_b10": {
+              "quality": [
+                77.88433170408626,
+                74.38903866261845,
+                81.29510494152345
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 16420282368,
+                "standalone_sum_bytes": 32190625648,
+                "verified_shared_bytes": 58892288,
+                "standalone_bpe": 15.683348155197814,
+                "mean_marginal_bytes": 5488963.295999996,
+                "mean_standalone_bytes": 64381251.296,
+                "mean_of_individual_bpe": 16.73058303753772,
+                "projected_mean_32_bytes": 234539113.472,
+                "projected_32_bpe": 1.785437578170641,
+                "projected_mean_64_bytes": 410185938.944,
+                "projected_64_bpe": 1.5612777301540737,
+                "marginal_bpe": 1.3371178821375065
+              }
+            }
+          },
+          "Text": {
+            "Native": {
+              "quality": [
+                81.48296593186373,
+                78.2560242913233,
+                84.56743500216987
+              ],
+              "cost": {
+                "prefixes": 499,
+                "native_elements": 13751635968,
+                "standalone_sum_bytes": 27503275928,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 16.00000232234187,
+                "mean_marginal_bytes": 55116785.42685371,
+                "mean_standalone_bytes": 55116785.42685371,
+                "mean_of_individual_bpe": 16.00000236745845,
+                "projected_mean_32_bytes": 1763737133.6593187,
+                "projected_32_bpe": 16.00000232234187,
+                "projected_mean_64_bytes": 3527474267.3186374,
+                "projected_64_bpe": 16.00000232234187,
+                "marginal_bpe": 16.00000232234187
+              }
+            },
+            "CoreKV_low": {
+              "quality": [
+                81.70340681362725,
+                78.49906191369605,
+                84.76400346024067
+              ],
+              "cost": {
+                "prefixes": 499,
+                "native_elements": 13751635968,
+                "standalone_sum_bytes": 2339361293,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.3609210124198656,
+                "mean_marginal_bytes": 4688098.783567134,
+                "mean_standalone_bytes": 4688098.783567134,
+                "mean_of_individual_bpe": 1.3612654380220761,
+                "projected_mean_32_bytes": 150019161.0741483,
+                "projected_32_bpe": 1.3609210124198656,
+                "projected_mean_64_bytes": 300038322.1482966,
+                "projected_64_bpe": 1.3609210124198656,
+                "marginal_bpe": 1.3609210124198656
+              },
+              "delta": [
+                -0.6012024048096193,
+                -2.43590373280943,
+                1.2139519750495305
+              ],
+              "transitions": [
+                15,
+                461,
+                23
+              ]
+            },
+            "CoreKV_mid": {
+              "quality": [
+                82.48496993987976,
+                79.32095265368461,
+                85.47949915224588
+              ],
+              "cost": {
+                "prefixes": 499,
+                "native_elements": 13751635968,
+                "standalone_sum_bytes": 2714443889,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.5791249246658359,
+                "mean_marginal_bytes": 5439767.312625251,
+                "mean_standalone_bytes": 5439767.312625251,
+                "mean_of_individual_bpe": 1.5799830070887808,
+                "projected_mean_32_bytes": 174072554.00400802,
+                "projected_32_bpe": 1.579124924665836,
+                "projected_mean_64_bytes": 348145108.00801605,
+                "projected_64_bpe": 1.579124924665836,
+                "marginal_bpe": 1.5791249246658359
+              },
+              "delta": [
+                0.18036072144288579,
+                -1.6732303071179846,
+                2.0953262786596043
+              ],
+              "transitions": [
+                18,
+                462,
+                19
+              ]
+            },
+            "CoreKV_high": {
+              "quality": [
+                82.30460921843688,
+                79.1188381367883,
+                85.33339920948616
+              ],
+              "cost": {
+                "prefixes": 499,
+                "native_elements": 13751635968,
+                "standalone_sum_bytes": 3090762707,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.798048007781586,
+                "mean_marginal_bytes": 6193913.240480962,
+                "mean_standalone_bytes": 6193913.240480962,
+                "mean_of_individual_bpe": 1.798046365949359,
+                "projected_mean_32_bytes": 198205223.6953908,
+                "projected_32_bpe": 1.798048007781586,
+                "projected_mean_64_bytes": 396410447.3907816,
+                "projected_64_bpe": 1.798048007781586,
+                "marginal_bpe": 1.798048007781586
+              },
+              "delta": [
+                -3.5598333454914836e-18,
+                -1.7374714767352806,
+                1.7757409593948212
+              ],
+              "transitions": [
+                18,
+                461,
+                20
+              ]
+            },
+            "TaSQ_b10": {
+              "quality": [
+                82.30460921843688,
+                79.18693933957232,
+                85.3007632031887
+              ],
+              "cost": {
+                "prefixes": 499,
+                "native_elements": 13751635968,
+                "standalone_sum_bytes": 31685717696,
+                "verified_shared_bytes": 58892288,
+                "standalone_bpe": 18.433133494651855,
+                "mean_marginal_bytes": 4606144.256513029,
+                "mean_standalone_bytes": 63498432.25651303,
+                "mean_of_individual_bpe": 18.765262302607923,
+                "projected_mean_32_bytes": 206288904.20841682,
+                "projected_32_bpe": 1.87138031139598,
+                "projected_mean_64_bytes": 353685520.41683364,
+                "projected_64_bpe": 1.6042552600531432,
+                "marginal_bpe": 1.3371302087103067
+              }
+            }
+          },
+          "Doc": {
+            "Native": {
+              "quality": [
+                95.15769065108765,
+                93.30845994639067,
+                96.81239919183203
+              ],
+              "cost": {
+                "prefixes": 482,
+                "native_elements": 17010237440,
+                "standalone_sum_bytes": 34020478736,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 16.000001813496144,
+                "mean_marginal_bytes": 70581906.0912863,
+                "mean_standalone_bytes": 70581906.0912863,
+                "mean_of_individual_bpe": 16.000001831476286,
+                "projected_mean_32_bytes": 2258620994.9211617,
+                "projected_32_bpe": 16.000001813496144,
+                "projected_mean_64_bytes": 4517241989.842323,
+                "projected_64_bpe": 16.000001813496144,
+                "marginal_bpe": 16.000001813496144
+              }
+            },
+            "CoreKV_low": {
+              "quality": [
+                92.75476613344404,
+                90.55190607291485,
+                94.81192896346622
+              ],
+              "cost": {
+                "prefixes": 482,
+                "native_elements": 17010237440,
+                "standalone_sum_bytes": 2885438966,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.3570364205333514,
+                "mean_marginal_bytes": 5986387.89626556,
+                "mean_standalone_bytes": 5986387.89626556,
+                "mean_of_individual_bpe": 1.3571736831729528,
+                "projected_mean_32_bytes": 191564412.6804979,
+                "projected_32_bpe": 1.3570364205333516,
+                "projected_mean_64_bytes": 383128825.3609958,
+                "projected_64_bpe": 1.3570364205333516,
+                "marginal_bpe": 1.3570364205333514
+              },
+              "delta": [
+                -1.1100514651214508,
+                -2.780872042706104,
+                0.5200575089030842
+              ],
+              "transitions": [
+                18,
+                445,
+                19
+              ]
+            },
+            "CoreKV_mid": {
+              "quality": [
+                93.73737151932356,
+                91.6557887125455,
+                95.6495217683747
+              ],
+              "cost": {
+                "prefixes": 482,
+                "native_elements": 17010237440,
+                "standalone_sum_bytes": 3325623116,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.5640572344650352,
+                "mean_marginal_bytes": 6899633.020746888,
+                "mean_standalone_bytes": 6899633.020746888,
+                "mean_of_individual_bpe": 1.5645059482885428,
+                "projected_mean_32_bytes": 220788256.6639004,
+                "projected_32_bpe": 1.5640572344650352,
+                "projected_mean_64_bytes": 441576513.3278008,
+                "projected_64_bpe": 1.5640572344650352,
+                "marginal_bpe": 1.5640572344650352
+              },
+              "delta": [
+                -0.12744607924191714,
+                -1.6602819387069687,
+                1.3885796004950994
+              ],
+              "transitions": [
+                21,
+                447,
+                14
+              ]
+            },
+            "CoreKV_high": {
+              "quality": [
+                93.99144572703298,
+                91.95488799962557,
+                95.87235928017131
+              ],
+              "cost": {
+                "prefixes": 482,
+                "native_elements": 17010237440,
+                "standalone_sum_bytes": 3824779658,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.7988130601897112,
+                "mean_marginal_bytes": 7935227.506224066,
+                "mean_standalone_bytes": 7935227.506224066,
+                "mean_of_individual_bpe": 1.7987941170051995,
+                "projected_mean_32_bytes": 253927280.1991701,
+                "projected_32_bpe": 1.7988130601897112,
+                "projected_mean_64_bytes": 507854560.3983402,
+                "projected_64_bpe": 1.7988130601897112,
+                "marginal_bpe": 1.7988130601897112
+              },
+              "delta": [
+                0.1266281284675061,
+                -1.365021473581931,
+                1.6544718433733065
+              ],
+              "transitions": [
+                21,
+                448,
+                13
+              ]
+            },
+            "TaSQ_b10": {
+              "quality": [
+                93.86481759856548,
+                91.84469838175976,
+                95.73320477980451
+              ],
+              "cost": {
+                "prefixes": 482,
+                "native_elements": 17010237440,
+                "standalone_sum_bytes": 31229159904,
+                "verified_shared_bytes": 58892288,
+                "standalone_bpe": 14.687230564137263,
+                "mean_marginal_bytes": 5898500.182572611,
+                "mean_standalone_bytes": 64790788.18257261,
+                "mean_of_individual_bpe": 14.81959260858226,
+                "projected_mean_32_bytes": 247644293.84232366,
+                "projected_32_bpe": 1.7543045776555606,
+                "projected_mean_64_bytes": 436396299.6846473,
+                "projected_64_bpe": 1.5457089972284364,
+                "marginal_bpe": 1.337113416801312
+              }
+            }
+          },
+          "Chart": {
+            "Native": {
+              "quality": [
+                88.2,
+                85.31314235303832,
+                90.94490169362632
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 8593801216,
+                "standalone_sum_bytes": 17187606432,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 16.00000372361417,
+                "mean_marginal_bytes": 34375212.864,
+                "mean_standalone_bytes": 34375212.864,
+                "mean_of_individual_bpe": 16.000004043117126,
+                "projected_mean_32_bytes": 1100006811.648,
+                "projected_32_bpe": 16.00000372361417,
+                "projected_mean_64_bytes": 2200013623.296,
+                "projected_64_bpe": 16.00000372361417,
+                "marginal_bpe": 16.00000372361417
+              }
+            },
+            "CoreKV_low": {
+              "quality": [
+                83.6,
+                80.29045643153528,
+                86.7238988172667
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 8593801216,
+                "standalone_sum_bytes": 1473427092,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.3716185003272015,
+                "mean_marginal_bytes": 2946854.184,
+                "mean_standalone_bytes": 2946854.184,
+                "mean_of_individual_bpe": 1.3740576258385797,
+                "projected_mean_32_bytes": 94299333.888,
+                "projected_32_bpe": 1.3716185003272015,
+                "projected_mean_64_bytes": 188598667.776,
+                "projected_64_bpe": 1.3716185003272015,
+                "marginal_bpe": 1.3716185003272015
+              },
+              "delta": [
+                1.0,
+                -1.1929023468749256,
+                3.1955588598361517
+              ],
+              "transitions": [
+                18,
+                469,
+                13
+              ]
+            },
+            "CoreKV_mid": {
+              "quality": [
+                85.8,
+                82.7037773359841,
+                88.77551020408163
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 8593801216,
+                "standalone_sum_bytes": 1739955576,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.6197308103990475,
+                "mean_marginal_bytes": 3479911.152,
+                "mean_standalone_bytes": 3479911.152,
+                "mean_of_individual_bpe": 1.6273835186957226,
+                "projected_mean_32_bytes": 111357156.864,
+                "projected_32_bpe": 1.6197308103990473,
+                "projected_mean_64_bytes": 222714313.728,
+                "projected_64_bpe": 1.6197308103990473,
+                "marginal_bpe": 1.6197308103990475
+              },
+              "delta": [
+                3.2,
+                1.4373716632443532,
+                5.0682261208577
+              ],
+              "transitions": [
+                19,
+                478,
+                3
+              ]
+            },
+            "CoreKV_high": {
+              "quality": [
+                86.0,
+                82.86937901498929,
+                88.958366507431
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 8593801216,
+                "standalone_sum_bytes": 1932281130,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.7987673500312902,
+                "mean_marginal_bytes": 3864562.26,
+                "mean_standalone_bytes": 3864562.26,
+                "mean_of_individual_bpe": 1.7987853044100084,
+                "projected_mean_32_bytes": 123665992.32,
+                "projected_32_bpe": 1.7987673500312902,
+                "projected_mean_64_bytes": 247331984.64,
+                "projected_64_bpe": 1.7987673500312902,
+                "marginal_bpe": 1.7987673500312902
+              },
+              "delta": [
+                3.4,
+                1.593625498007968,
+                5.304518664047151
+              ],
+              "transitions": [
+                20,
+                477,
+                3
+              ]
+            },
+            "TaSQ_b10": {
+              "quality": [
+                82.6,
+                79.2156862745098,
+                85.91836734693878
+              ],
+              "cost": {
+                "prefixes": 500,
+                "native_elements": 8593801216,
+                "standalone_sum_bytes": 30882572576,
+                "verified_shared_bytes": 58892288,
+                "standalone_bpe": 28.74869622862824,
+                "mean_marginal_bytes": 2872857.1520000026,
+                "mean_standalone_bytes": 61765145.152,
+                "mean_of_individual_bpe": 31.100739292066706,
+                "projected_mean_32_bytes": 150823716.864,
+                "projected_32_bpe": 2.193786443756625,
+                "projected_mean_64_bytes": 242755145.728,
+                "projected_64_bpe": 1.7654814472264375,
+                "marginal_bpe": 1.3371764506962502
+              }
+            }
+          },
+          "Macro": {
+            "Native": {
+              "quality": [
+                86.56329111467302,
+                85.14539713714687,
+                87.94748435283506
+              ],
+              "cost": {
+                "prefixes": 1981,
+                "native_elements": 55775956992,
+                "standalone_sum_bytes": 111551929832,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 16.000002273094122,
+                "mean_marginal_bytes": 56310918.64310954,
+                "mean_standalone_bytes": 56310918.64310954,
+                "mean_of_individual_bpe": 16.000002590219633,
+                "projected_mean_32_bytes": 1801949396.5795052,
+                "projected_32_bpe": 16.000002273094122,
+                "projected_mean_64_bytes": 3603898793.1590104,
+                "projected_64_bpe": 16.000002273094122,
+                "marginal_bpe": 16.000002273094122
+              }
+            },
+            "CoreKV_low": {
+              "quality": [
+                83.38611096752737,
+                81.84350210709357,
+                84.90376068637892
+              ],
+              "cost": {
+                "prefixes": 1981,
+                "native_elements": 55775956992,
+                "standalone_sum_bytes": 9485712767,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.3605450489515467,
+                "mean_marginal_bytes": 4788345.667339727,
+                "mean_standalone_bytes": 4788345.667339727,
+                "mean_of_individual_bpe": 1.3629660247360922,
+                "projected_mean_32_bytes": 153227061.35487127,
+                "projected_32_bpe": 1.3605450489515467,
+                "projected_mean_64_bytes": 306454122.70974255,
+                "projected_64_bpe": 1.3605450489515467,
+                "marginal_bpe": 1.3605450489515467
+              },
+              "delta": [
+                -0.7773286627447769,
+                -1.8416365917761641,
+                0.30626677712394157
+              ],
+              "transitions": [
+                88,
+                1784,
+                109
+              ]
+            },
+            "CoreKV_mid": {
+              "quality": [
+                85.15756947659315,
+                83.6925592690003,
+                86.6108039050757
+              ],
+              "cost": {
+                "prefixes": 1981,
+                "native_elements": 55775956992,
+                "standalone_sum_bytes": 11000503757,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.5778130004765765,
+                "mean_marginal_bytes": 5553005.4300858155,
+                "mean_standalone_bytes": 5553005.4300858155,
+                "mean_of_individual_bpe": 1.5862628467776296,
+                "projected_mean_32_bytes": 177696173.7627461,
+                "projected_32_bpe": 1.5778130004765765,
+                "projected_mean_64_bytes": 355392347.5254922,
+                "projected_64_bpe": 1.5778130004765765,
+                "marginal_bpe": 1.5778130004765765
+              },
+              "delta": [
+                0.9941298463209933,
+                0.0740674777983891,
+                1.9272366849791538
+              ],
+              "transitions": [
+                94,
+                1820,
+                67
+              ]
+            },
+            "CoreKV_high": {
+              "quality": [
+                85.24683118149312,
+                83.78774897015805,
+                86.6799577806551
+              ],
+              "cost": {
+                "prefixes": 1981,
+                "native_elements": 55775956992,
+                "standalone_sum_bytes": 12539797337,
+                "verified_shared_bytes": 0,
+                "standalone_bpe": 1.7985953824223717,
+                "mean_marginal_bytes": 6330033.991418475,
+                "mean_standalone_bytes": 6330033.991418475,
+                "mean_of_individual_bpe": 1.7985668441274532,
+                "projected_mean_32_bytes": 202561087.7253912,
+                "projected_32_bpe": 1.7985953824223717,
+                "projected_mean_64_bytes": 405122175.4507824,
+                "projected_64_bpe": 1.7985953824223717,
+                "marginal_bpe": 1.7985953824223717
+              },
+              "delta": [
+                1.0833915512209609,
+                0.1675009590436483,
+                2.0113795583228
+              ],
+              "transitions": [
+                94,
+                1821,
+                66
+              ]
+            },
+            "TaSQ_b10": {
+              "quality": [
+                84.16343963027217,
+                82.65622805986077,
+                85.6636169977967
+              ],
+              "cost": {
+                "prefixes": 1981,
+                "native_elements": 55775956992,
+                "standalone_sum_bytes": 125988075824,
+                "verified_shared_bytes": 58892288,
+                "standalone_bpe": 18.070592795683716,
+                "mean_marginal_bytes": 4705933.011610299,
+                "mean_standalone_bytes": 63598221.0116103,
+                "mean_of_individual_bpe": 20.405134119707327,
+                "projected_mean_32_bytes": 209482144.37152952,
+                "projected_32_bpe": 1.8600493401642646,
+                "projected_mean_64_bytes": 360072000.74305904,
+                "projected_64_bpe": 1.5985889618494347,
+                "marginal_bpe": 1.337128583534605
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

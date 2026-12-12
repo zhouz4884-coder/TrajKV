@@ -1,0 +1,315 @@
+{
+  "status": "PASS_M2_TASQ_FULL_2000_AND_PHYSICAL_CHECKS",
+  "source_age": "Original test panels observed; 2000 new TaSQ scores on this backbone, first 512 contained in final 2000.",
+  "assessed_with": [
+    "independent model-specific TaSQ b10 fit",
+    "original FP16 model",
+    "question-unknown image write",
+    "fixed greedy 64-token cap",
+    "native mRoPE",
+    "independent CPU storage replay"
+  ],
+  "model_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "dataset_manifest_sha256": {
+    "infovqa": "353dba9f703dce8269e3653fe54106518e7b564a809bb8ced501643a78970969",
+    "textvqa": "9891e84b7589cce22ff398bab28b25ff94b0db92a4db63751a11e368fe3c18d8",
+    "docvqa": "f04642bccfe6f08027369cf4f21aff1782227371c120d7fff42888b8d92203b7",
+    "chartqa": "50c32cde2817abdc01fc1406a8e6899339e6ac9ab927d2e71d0d869a87d22282"
+  },
+  "external_source_commit": "28532bc03266a87c4e079e2c3da52dab257c115a",
+  "teacher_capture_sha256": "c5d12868bb6639e89f3fdfd180fa7063e13a46bffcf67f1a96eb73a8f0f0e97f",
+  "training_source_sha256": "b3af1abf187107b1ab5604575491be7f47d509fdd7b571fe2bce5c5157f604a8",
+  "teacher_count_by_domain": {
+    "infovqa": 16,
+    "textvqa": 8,
+    "docvqa": 8
+  },
+  "teacher_targets": 126,
+  "new_teacher_generations": 0,
+  "calibration_max_absolute_NLL_deviation": 0.0,
+  "prequery_calibration_overlap": {
+    "checked_fields": [
+      "parent",
+      "image bytes",
+      "question ID",
+      "question text"
+    ],
+    "all_intersections_empty": true
+  },
+  "training_wall_seconds": {
+    "successful_model_loading_and_gradients": 303.5090213168878,
+    "successful_fit_only": 113.18815060891211
+  },
+  "training_notes": "One earlier teacher-forced backward attempt failed in a post-check due to a missing math import, then the complete pass was executed with that import. No failed task generation was reused.",
+  "asset_sha256": "71b42509d3647c49cdc11be69a20cf514700311d72465421a0c2adac58ce4f61",
+  "asset_serialized_B": 58916406,
+  "asset_live_unique_B": 58892288,
+  "technical_gate": {
+    "status": "PASS_M2_TASQ_TECH",
+    "source_scope": "previous calibration 2, first Info and first Text, no scoring",
+    "underlying_native": "verified M2 FP16 original SDPA",
+    "native_bypass_bitwise_first_logits_and_all_EOS": true,
+    "compressed_repeat_bitwise_first_logits_and_all_EOS": true,
+    "packed_actual_queries_checked": 112,
+    "packed_independent_reference_layers": 56,
+    "pre_rope_real_native_replay": true,
+    "all_group_indices_exact_original_loop": true,
+    "independent_unpack_exact": true,
+    "reader_atol": 0.002,
+    "reader_rtol": 0.005,
+    "reader_max_abs": 0.015625,
+    "reader_max_ratio": 0.48916155099868774,
+    "shared": {
+      "status": "PASS_TWO_LIVE_M2_PREFIXES",
+      "single_prefix_bytes": [
+        62639896,
+        64762752
+      ],
+      "shared_table_bytes": 58892288,
+      "observed_shared_pool_bytes": 68510360,
+      "measured_alias_savings_B": 58892288,
+      "number_shared_leaves": 112,
+      "original_N": [
+        782,
+        1225
+      ],
+      "scope": "Visual fields plus mRoPE delta only. Read workspace released."
+    },
+    "details": [
+      {
+        "dataset": "infovqa",
+        "n": 782,
+        "scale_floor_count": 0,
+        "owner_B": 62639896,
+        "phase_workspace_B": 200192,
+        "technical_reads": 56,
+        "native_tokens": 5,
+        "compressed_tokens": 5,
+        "stop": "EOS"
+      },
+      {
+        "dataset": "textvqa",
+        "n": 1225,
+        "scale_floor_count": 0,
+        "owner_B": 64762752,
+        "phase_workspace_B": 313600,
+        "technical_reads": 56,
+        "native_tokens": 3,
+        "compressed_tokens": 3,
+        "stop": "EOS"
+      }
+    ],
+    "asset_sha256": "71b42509d3647c49cdc11be69a20cf514700311d72465421a0c2adac58ce4f61",
+    "technical_generations": 8,
+    "new_quality_answers": 0,
+    "reference_answers_read": false,
+    "method_files": {
+      "common_m2": "ebac7d9ef8ec1b24d121672d61ee6bfe802bac2d7af56123c10d7080c4acc975",
+      "codec_m2": "d73f4ddda6d3c801381e83547e560d7de8ceace8c77818932e526b799029a1d5",
+      "packed_m2": "9d49479d9c2465a07e8d333fd7f8856920fe81859029399e9c8702158a922f0d",
+      "quality_m2": "09f1885e5c77bc19ef7e6af2b5056d97a031a2bcd9178a585a9bec292e03180d"
+    },
+    "elapsed_s": 41.041590742068365,
+    "calls": {
+      "model_load_attempts": 1,
+      "model_loads": 1,
+      "outer_forward_attempts": 34,
+      "outer_forward_returns": 34,
+      "outer_attempts_by_role": {
+        "M2_TaSQ_native_question_free_prefix": 2,
+        "M2_verification_native": 8,
+        "M2_verification_FP16_bridge": 8,
+        "M2_TaSQ_technical": 8,
+        "M2_TaSQ_replay": 8
+      },
+      "outer_returns_by_role": {
+        "M2_TaSQ_native_question_free_prefix": 2,
+        "M2_verification_native": 8,
+        "M2_verification_FP16_bridge": 8,
+        "M2_TaSQ_technical": 8,
+        "M2_TaSQ_replay": 8
+      },
+      "actual_technical_generations": 8
+    },
+    "peak_allocated_B": 17103435264
+  },
+  "technical_gate_sha256": "a3b4a3941ba5e336c6b3db246c9f0a05d08a1fe4d919323476469eb2c6b70a9a",
+  "pilot_precedes_remainder": true,
+  "pilot_summary_sha256": "e4208d1c20f0576227a81c2d715ffa56d55c90d1cfa9083a339fc8c19e83f845",
+  "pilot_paired_release_sha256": "8085be4f70e08342555dfa496fb345d77e22afe04132e29b4e05fb1e0e4c0c25",
+  "full_summary_sha256": "db45de17ac4f0ca850866b76d2cba196433054e77c9a1f8b741d45b4fd93aae1",
+  "official_formal_generated": 2000,
+  "actual_prefixes": 2000,
+  "outer_model_forward_calls_by_role": {
+    "M2_TaSQ_native_question_free_prefix": 2000,
+    "M2_TaSQ_formal": 9196
+  },
+  "EOS_and_cap": {
+    "EOS": 2000
+  },
+  "formal_clipped_scales": 0,
+  "formal_wall_seconds_by_block": [
+    {
+      "phase": "pilot",
+      "dataset": "infovqa",
+      "queries": 128,
+      "peak_allocated_B": 17062655488,
+      "peak_reserved_B": 17509122048,
+      "wall_s": 317.6507512740791,
+      "capped64": 0
+    },
+    {
+      "phase": "pilot",
+      "dataset": "textvqa",
+      "queries": 128,
+      "peak_allocated_B": 17052718080,
+      "peak_reserved_B": 17513316352,
+      "wall_s": 122.47842174582183,
+      "capped64": 0
+    },
+    {
+      "phase": "pilot",
+      "dataset": "docvqa",
+      "queries": 128,
+      "peak_allocated_B": 17062655488,
+      "peak_reserved_B": 17513316352,
+      "wall_s": 175.20516733196564,
+      "capped64": 0
+    },
+    {
+      "phase": "pilot",
+      "dataset": "chartqa",
+      "queries": 128,
+      "peak_allocated_B": 17026883072,
+      "peak_reserved_B": 17513316352,
+      "wall_s": 90.70701778912917,
+      "capped64": 0
+    },
+    {
+      "phase": "tail",
+      "dataset": "infovqa",
+      "queries": 372,
+      "peak_allocated_B": 17062656000,
+      "peak_reserved_B": 17513316352,
+      "wall_s": 477.74663776392117,
+      "capped64": 0
+    },
+    {
+      "phase": "tail",
+      "dataset": "textvqa",
+      "queries": 372,
+      "peak_allocated_B": 17052718592,
+      "peak_reserved_B": 17513316352,
+      "wall_s": 335.9372286738362,
+      "capped64": 0
+    },
+    {
+      "phase": "tail",
+      "dataset": "docvqa",
+      "queries": 372,
+      "peak_allocated_B": 17060291072,
+      "peak_reserved_B": 17513316352,
+      "wall_s": 448.8856660060119,
+      "capped64": 0
+    },
+    {
+      "phase": "tail",
+      "dataset": "chartqa",
+      "queries": 372,
+      "peak_allocated_B": 17062033408,
+      "peak_reserved_B": 17513316352,
+      "wall_s": 275.59197753621265,
+      "capped64": 0
+    }
+  ],
+  "total_formal_block_seconds": 2244.2028681209777,
+  "peak_bytes_scope": "Per-process allocated and reserved maxima during each block; model is included. Wall includes instrumented work. No isolated throughput measured.",
+  "raw_storage_aggregate": {
+    "original_stream_files": 16,
+    "rehash_and_size_verified_on_server": true,
+    "total_bytes": 149035271,
+    "records": 2000,
+    "full_owners": 2000,
+    "source_records_public": false,
+    "answer_and_owner_file_commitments": [
+      {
+        "phase": "pilot",
+        "dataset": "infovqa",
+        "complete_sha256": "0974e4c5b3da2f1b32c78d755f7c81af0dd34874e02a2b294a2702ab4e7f847e",
+        "owner_sha256": "5aa91838d6894aa1cb0a5eaa7c1eac9f5402f508986d9e8652b5c117a942ed75",
+        "answer_sha256": "d8c3941fe1872bba423d31f0f5884bca4072f2813ddec50c13b42b38ad72a098",
+        "owner_B": 9383824,
+        "answers_B": 164698
+      },
+      {
+        "phase": "pilot",
+        "dataset": "textvqa",
+        "complete_sha256": "f60ace9e7e5db5be49904d66871b2e3d962dbb41809d019f7a50d2b02d8efd66",
+        "owner_sha256": "14dcbf0152fb92051a78e0155a31c0baea5bf91dec711bfad3101c42902fb1ac",
+        "answer_sha256": "5d469d9d77c96a90e4f8ac1198bb97aa6ebdc9a2d74574a9a80a3d245a76e8e6",
+        "owner_B": 9367300,
+        "answers_B": 165079
+      },
+      {
+        "phase": "pilot",
+        "dataset": "docvqa",
+        "complete_sha256": "c0cefbd59458cac054b8add083c84d2a435f151929498a36204d4f53cb5c2764",
+        "owner_sha256": "c646ed78daaee410f5b0b36bae53039ad0d74cc273fc6a8c045b8a1c0e245167",
+        "answer_sha256": "36aa5b31a5ffd9dd6531786247e9737544a6135765072120bd82520c53be39aa",
+        "owner_B": 9382086,
+        "answers_B": 166889
+      },
+      {
+        "phase": "pilot",
+        "dataset": "chartqa",
+        "complete_sha256": "b656354f16097c8f427254b13e297e5a576ea37aedcf3dd00f46ee586494cb0c",
+        "owner_sha256": "818e07b337156bfe7d7d402991ef7abd7043c612177ba217432d4d1b89681349",
+        "answer_sha256": "a461a2f3d0e4db4cd456d31ea35e2772725edf3e3002ef0be04689c22665770f",
+        "owner_B": 9360113,
+        "answers_B": 164844
+      },
+      {
+        "phase": "tail",
+        "dataset": "infovqa",
+        "complete_sha256": "93e681fe486096fb68afe1f833f19f38e1ff201bc0ca619e0aa56b0185cef413",
+        "owner_sha256": "c5e277af40761cec5ffdef7b81ccb34ff4be7f72400fdef7b4eff339a856f422",
+        "answer_sha256": "5ee293414735868c87066d52b88511abbfedbca2b7e51b89876bf3340caec45b",
+        "owner_B": 27261845,
+        "answers_B": 478273
+      },
+      {
+        "phase": "tail",
+        "dataset": "textvqa",
+        "complete_sha256": "3a246ab12d9a5d771f02f9a5ce2d35f1795ea9a59a9701351451c712ca4f1f4f",
+        "owner_sha256": "060e008ea0a2ee9acf5f769e489ca20b8123a31ee86bfa0e1d282baa153f9a57",
+        "answer_sha256": "6a94f9dd0e00f9ed9d8e263e6b957d6cd62b0ca61f60c04a69dcee04db2edb1e",
+        "owner_B": 27220210,
+        "answers_B": 480536
+      },
+      {
+        "phase": "tail",
+        "dataset": "docvqa",
+        "complete_sha256": "b6fc618093a176ce099c3df89cd60095d548916ef89baa75f4f689d267f4ba07",
+        "owner_sha256": "9dd78457d6261207f9a64d92ac41e1eaa2c459f6eab8bcaca8d22dffe834ffad",
+        "answer_sha256": "c80d1bf7ce46d8ae338cc0461ec3196b7de18eb568f121b8d8b11a62cd8bfdf2",
+        "owner_B": 27260373,
+        "answers_B": 483465
+      },
+      {
+        "phase": "tail",
+        "dataset": "chartqa",
+        "complete_sha256": "a5e94efe539a40652bd8a1266c1475f66169d828eea7c6fae8de0fb79039d775",
+        "owner_sha256": "6474bb29c7e6f080100fa7025cb7ef9ebef9fa1a9d201490262549e9edac375e",
+        "answer_sha256": "bd3980012802c83196b44f81b502a2469a81ecfc43683dc33ff9f83be13e92ad",
+        "owner_B": 27215610,
+        "answers_B": 480126
+      }
+    ]
+  },
+  "all_layer_native_post_replay_checks": 56000,
+  "charged_tensor_and_alias_records": 564000,
+  "verification_source_sha256": "90c83b93d101c342251dec444aa1f7a6c4e3cc5eb37ce586f19d0cb876ff8912",
+  "field_formula_B": "4792*N + 58892288 + 256 + 8",
+  "shared_weight_scope": "Observed actual two-prefix overlap, 32/64/128-prefix calculations only.",
+  "score_validation": "Task scoring and paired comparisons separate; inference and independent price verification did not read evaluation answers."
+}

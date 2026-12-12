@@ -1,0 +1,227 @@
+{
+  "estimated_before_any_C_inference": true,
+  "created_utc": "2026-12-12T05:47:52.193721+00:00",
+  "analysis_script_sha256": "ca78486e6ff7985aa58448d07cb5cd01027010c53bbdae37521c8305b769a2b4",
+  "source_sha256": {
+    "isolated": "897a4803d9d9c90010aa7bf81eb954629a3b334883a963f78fc238facc8d5ed9",
+    "doc": "bbb77b637472cd9c387e560d0649fe647b8e694858f828fee3145aa91f8d9e2a",
+    "gqa": "36d8243453bcadbe004dfc3ae1079acc4ef3f5da03153cc2c861364b900e1fff"
+  },
+  "assumptions": "Joint pairs iid across independent image sources at fixed pooled historic probabilities. Planning approximation only; ignores heterogeneity across strata, uncertainty in the historical effect, shift in shard composition and model dependence. Absolute effect is fixed or halved at the same discordance.",
+  "precision": "100*1.96*sqrt((p_discordant-gap^2)/n), rough two-sided normal half width in pp. Not a measured interval.",
+  "power": "Binomial(n,p_discordant) mixture. Given D discordances, Core-only losses follow Binomial(D,p_Core_only/p_discordant). Exact two-sided McNemar reject in improving direction only. Per-model threshold .025 lower bound for Holm with two planned tests. .05 is the looser ceiling.",
+  "old_data_only": true,
+  "observed_new_outcomes": 0,
+  "results": {
+    "isolated": {
+      "M1": {
+        "earlier_sources": 64,
+        "CoreKV_only": 4,
+        "KVzip_only": 15,
+        "discordance": 0.296875,
+        "CoreKV_minus_KVzip_pp": -17.1875,
+        "results": {
+          "88": {
+            "sources": 88,
+            "expected_discordances": 26.125,
+            "approx_SE_pp": 5.511702265253036,
+            "approx_95_half_width_pp": 10.802936439895952,
+            "power_own_at_025": 0.7454098488251186,
+            "power_own_at_05": 0.823358546949532,
+            "power_own_at_025_half_observed_effect": 0.17162255952355202,
+            "power_own_at_025_five_pp": 0.05805067021196626,
+            "power_own_at_025_ten_pp": 0.24241161635130357
+          },
+          "128": {
+            "sources": 128,
+            "expected_discordances": 38.0,
+            "approx_SE_pp": 4.570062092499059,
+            "approx_95_half_width_pp": 8.957321701298156,
+            "power_own_at_025": 0.9139269126970659,
+            "power_own_at_05": 0.9483944591629949,
+            "power_own_at_025_half_observed_effect": 0.2741398203206295,
+            "power_own_at_025_five_pp": 0.0873050580621139,
+            "power_own_at_025_ten_pp": 0.38323616735208976
+          }
+        }
+      },
+      "M2": {
+        "earlier_sources": 64,
+        "CoreKV_only": 1,
+        "KVzip_only": 21,
+        "discordance": 0.34375,
+        "CoreKV_minus_KVzip_pp": -31.25,
+        "results": {
+          "88": {
+            "sources": 88,
+            "expected_discordances": 30.25,
+            "approx_SE_pp": 5.288213201416559,
+            "approx_95_half_width_pp": 10.364897874776455,
+            "power_own_at_025": 0.9999012548971773,
+            "power_own_at_05": 0.9999723495008268,
+            "power_own_at_025_half_observed_effect": 0.5603969884451165,
+            "power_own_at_025_five_pp": 0.05392870798654208,
+            "power_own_at_025_ten_pp": 0.21160376510772055
+          },
+          "128": {
+            "sources": 128,
+            "expected_discordances": 44.0,
+            "approx_SE_pp": 4.384754750125713,
+            "approx_95_half_width_pp": 8.594119310246397,
+            "power_own_at_025": 0.9999998375623024,
+            "power_own_at_05": 0.999999959338625,
+            "power_own_at_025_half_observed_effect": 0.7604247355771797,
+            "power_own_at_025_five_pp": 0.07653300994653102,
+            "power_own_at_025_ten_pp": 0.3262253782974354
+          }
+        }
+      }
+    },
+    "doc": {
+      "M1": {
+        "earlier_sources": 202,
+        "CoreKV_only": 8,
+        "KVzip_only": 29,
+        "discordance": 0.18316831683168316,
+        "CoreKV_minus_KVzip_pp": -10.396039603960396,
+        "results": {
+          "88": {
+            "sources": 88,
+            "expected_discordances": 16.11881188118812,
+            "approx_SE_pp": 4.425655484154705,
+            "approx_95_half_width_pp": 8.674284748943222,
+            "power_own_at_025": 0.4469001971563141,
+            "power_own_at_05": 0.5616923148814195,
+            "power_own_at_025_half_observed_effect": 0.08799532025725933,
+            "power_own_at_025_five_pp": 0.08121933933747127,
+            "power_own_at_025_ten_pp": 0.40774483710917414
+          },
+          "128": {
+            "sources": 128,
+            "expected_discordances": 23.445544554455445,
+            "approx_SE_pp": 3.6695596730799562,
+            "approx_95_half_width_pp": 7.192336959236714,
+            "power_own_at_025": 0.6558316837735918,
+            "power_own_at_05": 0.7535151327305607,
+            "power_own_at_025_half_observed_effect": 0.1409348315170907,
+            "power_own_at_025_five_pp": 0.1293797155217707,
+            "power_own_at_025_ten_pp": 0.6105127297742764
+          }
+        }
+      },
+      "M2": {
+        "earlier_sources": 202,
+        "CoreKV_only": 5,
+        "KVzip_only": 33,
+        "discordance": 0.18811881188118812,
+        "CoreKV_minus_KVzip_pp": -13.861386138613863,
+        "results": {
+          "88": {
+            "sources": 88,
+            "expected_discordances": 16.554455445544555,
+            "approx_SE_pp": 4.381067342357812,
+            "approx_95_half_width_pp": 8.586891991021313,
+            "power_own_at_025": 0.778762801792,
+            "power_own_at_05": 0.8532323498597635,
+            "power_own_at_025_half_observed_effect": 0.1624092980864308,
+            "power_own_at_025_five_pp": 0.07916827382487093,
+            "power_own_at_025_ten_pp": 0.3945273866490344
+          },
+          "128": {
+            "sources": 128,
+            "expected_discordances": 24.07920792079208,
+            "approx_SE_pp": 3.6325891389700917,
+            "approx_95_half_width_pp": 7.11987471238138,
+            "power_own_at_025": 0.9318564760517976,
+            "power_own_at_05": 0.963163256103414,
+            "power_own_at_025_half_observed_effect": 0.2662760529215148,
+            "power_own_at_025_five_pp": 0.12674007060054046,
+            "power_own_at_025_ten_pp": 0.5961488320756858
+          }
+        }
+      }
+    },
+    "gqa": {
+      "M1": {
+        "earlier_sources": 256,
+        "CoreKV_only": 14,
+        "KVzip_only": 31,
+        "discordance": 0.17578125,
+        "CoreKV_minus_KVzip_pp": -6.640625,
+        "results": {
+          "88": {
+            "sources": 88,
+            "expected_discordances": 15.46875,
+            "approx_SE_pp": 4.4129388780058605,
+            "approx_95_half_width_pp": 8.649360200891486,
+            "power_own_at_025": 0.15870284311202512,
+            "power_own_at_05": 0.23713562140609204,
+            "power_own_at_025_half_observed_effect": 0.04009995313680482,
+            "power_own_at_025_five_pp": 0.08451307660224014,
+            "power_own_at_025_ten_pp": 0.42895026669838365
+          },
+          "128": {
+            "sources": 128,
+            "expected_discordances": 22.5,
+            "approx_SE_pp": 3.6590156202793453,
+            "approx_95_half_width_pp": 7.171670615747517,
+            "power_own_at_025": 0.25702211902302996,
+            "power_own_at_05": 0.354487654719396,
+            "power_own_at_025_half_observed_effect": 0.05878278606974371,
+            "power_own_at_025_five_pp": 0.1337121664713574,
+            "power_own_at_025_ten_pp": 0.6335585404935243
+          }
+        }
+      },
+      "M2": {
+        "earlier_sources": 256,
+        "CoreKV_only": 8,
+        "KVzip_only": 49,
+        "discordance": 0.22265625,
+        "CoreKV_minus_KVzip_pp": -16.015625,
+        "results": {
+          "88": {
+            "sources": 88,
+            "expected_discordances": 19.59375,
+            "approx_SE_pp": 4.731497763849316,
+            "approx_95_half_width_pp": 9.27373561714466,
+            "power_own_at_025": 0.8336541669209685,
+            "power_own_at_05": 0.8989868955517071,
+            "power_own_at_025_half_observed_effect": 0.1893056378174418,
+            "power_own_at_025_five_pp": 0.06829554161335397,
+            "power_own_at_025_ten_pp": 0.3223010209716573
+          },
+          "128": {
+            "sources": 128,
+            "expected_discordances": 28.5,
+            "approx_SE_pp": 3.923150694773445,
+            "approx_95_half_width_pp": 7.689375361755952,
+            "power_own_at_025": 0.9605259920485893,
+            "power_own_at_05": 0.9786816668504021,
+            "power_own_at_025_half_observed_effect": 0.3163434721873697,
+            "power_own_at_025_five_pp": 0.1116840102808914,
+            "power_own_at_025_ten_pp": 0.5124819520219875
+          }
+        }
+      }
+    }
+  },
+  "conservative_joint_lower_bound": {
+    "88": {
+      "any_dependence_lower_bound_both_at_025": 0.7453111037222959,
+      "any_dependence_lower_bound_both_at_025_half_shift": 0.0
+    },
+    "128": {
+      "any_dependence_lower_bound_both_at_025": 0.9139267502593684,
+      "any_dependence_lower_bound_both_at_025_half_shift": 0.03456455589780916
+    }
+  },
+  "unbalanced_84_44": {
+    "Info_share": 0.65625,
+    "Doc_share": 0.34375,
+    "effective_n_equal_domain_common_variance": 115.5,
+    "equal_domain_half_width_ratio_vs_64_64": 1.0527227119356304,
+    "equal_domain_half_width_ratio_vs_44_44": 0.8728715609439694,
+    "warning": "Pooled exact McNemar estimates a source-weighted difference, not an equally weighted domain difference."
+  }
+}

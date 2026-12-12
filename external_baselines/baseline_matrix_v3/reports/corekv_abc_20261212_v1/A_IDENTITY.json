@@ -1,0 +1,399 @@
+{
+  "A": {
+    "M1": {
+      "status": "PASS_OBSERVED_FOUR_BY_128_SAME_OWNER_SCORE",
+      "runner_sha256": "3ec69aeb6baa1ddf65d767bec1de79be89dd62f261eab55aff71cb339d4f37dd",
+      "scorer_sha256": "255339564154fcd13fb7eb6422d1ff60cbda9d48a0f82afba4d92c99858fd3ed",
+      "raw_predictions_sha256": "4905f9569d5a171a6b3dbcd56cd4c0fba935b4d58f065c8d93443871c0879148",
+      "source_pins_sha256": "17d716848ccad02ef2e25f28a87858496e67e84013a7e8b7117d59fd01a8e6a2",
+      "panel_sha256": "a02290f4b9381759375cc1fa7288c75a8bfab245665a7d6d38a1dbd61bf8443e",
+      "retained_raw_bytes": 799538,
+      "resources": {
+        "gpu_worker_wall_hours_including_technical": 1.0343113200711216,
+        "worker_hours_exclude_queue_and_scoring": true,
+        "active_kernel_hours": null,
+        "answers": 512,
+        "mean_tokens": 44.541015625,
+        "cap64_candidates": 298,
+        "normalized_empty": 23,
+        "metric_counts": {
+          "infovqa_anls_qwenvl_vendor_rawlen_ge0p5_v1": 128,
+          "textvqa_mmf_ten_vote_leave_one_out_v1": 128,
+          "docvqa_anls_qwenvl_vendor_rawlen_ge0p5_v1": 128,
+          "chartqa_pix2struct_relaxed_5pct_v1": 128
+        },
+        "post_correction_instrumented_wall_s": 32.72716254135594,
+        "post_correction_scope": "Includes K local decode, FP64 means, correction rounding and numerical checks, excludes prefix build, initial encode, owner hashing, cache creation and generation. No deployment latency claim.",
+        "total_wall_s_since_preflight": 3723.5207522560377,
+        "formal_wall_s": 3573.1670848589856,
+        "allocated_peak_B": 16434295296,
+        "owner_fee_gap_max_abs_B": 0,
+        "nonmean_bytes_exact": 512,
+        "mean_offset_component_MSE_pre": 38.37365902718622,
+        "mean_offset_component_MSE_post": 1.4759003583503266e-06,
+        "mean_MSE_scope": "Squared norm of remaining per-head mean error divided by d, averaged across heads, layers and questions. Not full key MSE."
+      },
+      "technical": {
+        "cases": 4,
+        "technical_generations": 16,
+        "all_layers_checked": 112,
+        "same_input_raw_and_sham_replay": true,
+        "post_repeated": true,
+        "independent_packed_gate_max_abs": 0.0078125,
+        "clone_outputs_exact": 224,
+        "clone_outputs_checked": 224,
+        "conditional_probability_max_abs": 5.514173090270802e-05,
+        "pairwise_visual_score_drift_max_abs": 0.000244140625,
+        "fp64_mu_geometry_sse_max_errors": [
+          7.815970093361102e-14,
+          5.861977570020827e-14,
+          2.2737367544323206e-13
+        ]
+      },
+      "bootstrap": {
+        "replicates": 20000,
+        "seed": 20261205,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "within_model_parent_image_connected_component",
+        "joint_cluster_count": 512
+      },
+      "protocol": {
+        "status": "LOCKED_A_EVALUATION_PROTOCOL",
+        "scope": "Original 4 x 128 observed development questions, same 512 sources in all three models; no replacement or independent source claim.",
+        "canonical_panel_sha256": "a02290f4b9381759375cc1fa7288c75a8bfab245665a7d6d38a1dbd61bf8443e",
+        "identity": "CoreKV native-V Mid frozen vs original matched affine Raw-K vs same Raw-K except Q16(post correction) replacing the paid vector. Post means use FP64 inverse Hadamard of the actual refined local rows after K read operand cast (M3 BF16, M1/M2 FP16), followed by Half storage. No residual re-encoding after replacement.",
+        "event": "original greedy free EOS up to 64 tokens, M2 repetition penalty 1.05, original image-first prompt/preprocessors and exact native text states",
+        "technical": "one fixed first input per domain per model; original-affine first-logits and EOS replay against frozen streams; identity substitution, post repeat, independent dense checks and paired queries held at the raw-run first suffix decision, all layers. No native-query claim.",
+        "required": "512 paired official scores with exact original images, parent, question, N, elements and bytes per model. Byte-exact alias and all non-K-mean fields. No sequential selection by score.",
+        "primary_contrast": "CoreKV_mid minus Raw_post, per-model equal-domain macro",
+        "diagnostic_contrasts": [
+          "Raw_post minus Raw_affine",
+          "CoreKV_mid minus Raw_affine"
+        ],
+        "extra": "Report four individual domains, output length and cap-64 candidates separately; fixed-query and geometric diagnostics do not attribute a fraction of task loss.",
+        "intervals": "Direct 20000 paired source-cluster draws seed 20261205, original equal-four-domain ratio bootstrap, 95% percentile descriptive marginal CIs, no equivalence or multiplicity-adjusted inference.",
+        "source_code_sha256": {
+          "metrics.py": "98b260c766e095f2b629d603de5cfd6519a91dccaaee471f02486955bb590d47",
+          "vendor_textvqa_metric.py": "b1a8e90abbf35e32e1e6c146c36c4a47ad72b71e73011f97cc3729aa1402b4c5",
+          "round21_macro_statistics_v2.py": "e5cdcbd2a3dce4f24c0430135315385673332ad4d93489f32f6e8c1dc61d2681"
+        },
+        "reference_closure_sha256": "47b0efdab3a2413d686a0636cf402dff3c7e78db3347ee0037a3ccd0062100d3",
+        "historical_projection_sha256": {
+          "M12": "18e0d3fc56c7c9533bf39804ebfb1dde7ff6dc8aa184c39444ee6de1239473c4",
+          "M3": "b019130f1df301296db9207060148eb6d1ff16537d2dc9cd6baf357a6a3f650e"
+        }
+      },
+      "retained": {
+        "model": "M1",
+        "summary_sha256": "aea43f1ca9c8cf8ce26512954cf642ed7677f1108481854d8f5bf67eeb9ab84e",
+        "retention": {
+          "answers.jsonl": {
+            "size": 799538,
+            "readable": true
+          },
+          "SCORES.jsonl": {
+            "size": 418143,
+            "readable": true
+          },
+          "EOS_LEDGER.jsonl": {
+            "size": 141109,
+            "readable": true
+          }
+        },
+        "score_records_sha256": "b6ce13d0c564e8f7795ada0fd6d351664639a9186a3bce990e5dd6639799b63a",
+        "raw_records_exported": false,
+        "technical_and_generation_data_on_server": true
+      }
+    },
+    "M2": {
+      "status": "PASS_OBSERVED_FOUR_BY_128_SAME_OWNER_SCORE",
+      "runner_sha256": "65f1648cf0d46aa8005e9ce3ac341029583b90b68f423d7f534849e7c7870add",
+      "scorer_sha256": "255339564154fcd13fb7eb6422d1ff60cbda9d48a0f82afba4d92c99858fd3ed",
+      "raw_predictions_sha256": "4c4645ad144f4e51339f5ad001316e5a153d61c2e805e0485cdc056ab582bad1",
+      "source_pins_sha256": "d46eaf397351b791732e7917713f5adee09e7bf5b3d3ca0a80d84522a53115bd",
+      "panel_sha256": "a02290f4b9381759375cc1fa7288c75a8bfab245665a7d6d38a1dbd61bf8443e",
+      "retained_raw_bytes": 668696,
+      "resources": {
+        "gpu_worker_wall_hours_including_technical": 0.5847352129144646,
+        "worker_hours_exclude_queue_and_scoring": true,
+        "active_kernel_hours": null,
+        "answers": 512,
+        "mean_tokens": 8.416015625,
+        "cap64_candidates": 0,
+        "normalized_empty": 80,
+        "metric_counts": {
+          "infovqa_anls_qwenvl_vendor_rawlen_ge0p5_v1": 128,
+          "textvqa_mmf_ten_vote_leave_one_out_v1": 128,
+          "docvqa_anls_qwenvl_vendor_rawlen_ge0p5_v1": 128,
+          "chartqa_pix2struct_relaxed_5pct_v1": 128
+        },
+        "post_correction_instrumented_wall_s": 28.25169142894447,
+        "post_correction_scope": "Includes K local decode, FP64 means, correction rounding and numerical checks, excludes prefix build, initial encode, owner hashing, cache creation and generation. No deployment latency claim.",
+        "total_wall_s_since_preflight": 2105.0467664920725,
+        "formal_wall_s": 1960.6177852011751,
+        "allocated_peak_B": 16889932800,
+        "owner_fee_gap_max_abs_B": 0,
+        "nonmean_bytes_exact": 512,
+        "mean_offset_component_MSE_pre": 25.918695792036246,
+        "mean_offset_component_MSE_post": 1.3428992309296244e-06,
+        "mean_MSE_scope": "Squared norm of remaining per-head mean error divided by d, averaged across heads, layers and questions. Not full key MSE."
+      },
+      "technical": {
+        "cases": 4,
+        "technical_generations": 16,
+        "all_layers_checked": 112,
+        "same_input_raw_and_sham_replay": true,
+        "post_repeated": true,
+        "independent_packed_gate_max_abs": 0.0078125,
+        "clone_outputs_exact": 224,
+        "clone_outputs_checked": 224,
+        "conditional_probability_max_abs": 1.8756073689313313e-05,
+        "pairwise_visual_score_drift_max_abs": 0.00048828125,
+        "fp64_mu_geometry_sse_max_errors": [
+          1.1368683772161603e-13,
+          1.2079226507921703e-13,
+          1.1368683772161603e-13
+        ]
+      },
+      "bootstrap": {
+        "replicates": 20000,
+        "seed": 20261205,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "within_model_parent_image_connected_component",
+        "joint_cluster_count": 512
+      },
+      "protocol": {
+        "status": "LOCKED_A_EVALUATION_PROTOCOL",
+        "scope": "Original 4 x 128 observed development questions, same 512 sources in all three models; no replacement or independent source claim.",
+        "canonical_panel_sha256": "a02290f4b9381759375cc1fa7288c75a8bfab245665a7d6d38a1dbd61bf8443e",
+        "identity": "CoreKV native-V Mid frozen vs original matched affine Raw-K vs same Raw-K except Q16(post correction) replacing the paid vector. Post means use FP64 inverse Hadamard of the actual refined local rows after K read operand cast (M3 BF16, M1/M2 FP16), followed by Half storage. No residual re-encoding after replacement.",
+        "event": "original greedy free EOS up to 64 tokens, M2 repetition penalty 1.05, original image-first prompt/preprocessors and exact native text states",
+        "technical": "one fixed first input per domain per model; original-affine first-logits and EOS replay against frozen streams; identity substitution, post repeat, independent dense checks and paired queries held at the raw-run first suffix decision, all layers. No native-query claim.",
+        "required": "512 paired official scores with exact original images, parent, question, N, elements and bytes per model. Byte-exact alias and all non-K-mean fields. No sequential selection by score.",
+        "primary_contrast": "CoreKV_mid minus Raw_post, per-model equal-domain macro",
+        "diagnostic_contrasts": [
+          "Raw_post minus Raw_affine",
+          "CoreKV_mid minus Raw_affine"
+        ],
+        "extra": "Report four individual domains, output length and cap-64 candidates separately; fixed-query and geometric diagnostics do not attribute a fraction of task loss.",
+        "intervals": "Direct 20000 paired source-cluster draws seed 20261205, original equal-four-domain ratio bootstrap, 95% percentile descriptive marginal CIs, no equivalence or multiplicity-adjusted inference.",
+        "source_code_sha256": {
+          "metrics.py": "98b260c766e095f2b629d603de5cfd6519a91dccaaee471f02486955bb590d47",
+          "vendor_textvqa_metric.py": "b1a8e90abbf35e32e1e6c146c36c4a47ad72b71e73011f97cc3729aa1402b4c5",
+          "round21_macro_statistics_v2.py": "e5cdcbd2a3dce4f24c0430135315385673332ad4d93489f32f6e8c1dc61d2681"
+        },
+        "reference_closure_sha256": "47b0efdab3a2413d686a0636cf402dff3c7e78db3347ee0037a3ccd0062100d3",
+        "historical_projection_sha256": {
+          "M12": "18e0d3fc56c7c9533bf39804ebfb1dde7ff6dc8aa184c39444ee6de1239473c4",
+          "M3": "b019130f1df301296db9207060148eb6d1ff16537d2dc9cd6baf357a6a3f650e"
+        }
+      },
+      "retained": {
+        "model": "M2",
+        "summary_sha256": "27509a7caea7167b59dcfa33d141f41c94e5950ac8fbd5473c5aff0698b205aa",
+        "retention": {
+          "answers.jsonl": {
+            "size": 668696,
+            "readable": true
+          },
+          "SCORES.jsonl": {
+            "size": 417985,
+            "readable": true
+          },
+          "EOS_LEDGER.jsonl": {
+            "size": 140113,
+            "readable": true
+          }
+        },
+        "score_records_sha256": "8ca74506564aaa89d3dcbb533149d2539e8967d4a0ec18684f84ec44c061f3d8",
+        "raw_records_exported": false,
+        "technical_and_generation_data_on_server": true
+      }
+    },
+    "M3": {
+      "status": "PASS_OBSERVED_FOUR_BY_128_SAME_OWNER_SCORE",
+      "runner_sha256": "65f1648cf0d46aa8005e9ce3ac341029583b90b68f423d7f534849e7c7870add",
+      "scorer_sha256": "4a12c868290c88869dc79b147d619b2c8645e1a5fde35c9af8e7b0b150865a84",
+      "raw_predictions_sha256": "de04bd59eccce4e7156e92da066b823d09322b909fb3d862231a99299c6cf3e6",
+      "source_pins_sha256": "1a9b1e87d81f223a2e8c33b25cfe50cae1a97f3a8d11e603e21068dde257cd67",
+      "panel_sha256": "a02290f4b9381759375cc1fa7288c75a8bfab245665a7d6d38a1dbd61bf8443e",
+      "retained_raw_bytes": 649218,
+      "resources": {
+        "gpu_worker_wall_hours_including_technical": 0.6471907083680465,
+        "worker_hours_exclude_queue_and_scoring": true,
+        "active_kernel_hours": null,
+        "answers": 512,
+        "mean_tokens": 4.74609375,
+        "cap64_candidates": 0,
+        "normalized_empty": 0,
+        "metric_counts": {
+          "infovqa_anls_qwenvl_vendor_rawlen_ge0p5_v1": 128,
+          "textvqa_mmf_ten_vote_leave_one_out_v1": 128,
+          "docvqa_anls_qwenvl_vendor_rawlen_ge0p5_v1": 128,
+          "chartqa_pix2struct_relaxed_5pct_v1": 128
+        },
+        "post_correction_instrumented_wall_s": 41.614427688065916,
+        "post_correction_scope": "Includes K local decode, FP64 means, correction rounding and numerical checks, excludes prefix build, initial encode, owner hashing, cache creation and generation. No deployment latency claim.",
+        "total_wall_s_since_preflight": 2329.8865501249675,
+        "formal_wall_s": 2230.8442510678433,
+        "allocated_peak_B": 13541049344,
+        "owner_fee_gap_max_abs_B": 0,
+        "nonmean_bytes_exact": 512,
+        "mean_offset_component_MSE_pre": 1.3962813589715495,
+        "mean_offset_component_MSE_post": 5.5876301500375367e-08,
+        "mean_MSE_scope": "Squared norm of remaining per-head mean error divided by d, averaged across heads, layers and questions. Not full key MSE."
+      },
+      "technical": {
+        "cases": 4,
+        "technical_generations": 16,
+        "all_layers_checked": 144,
+        "same_input_raw_and_sham_replay": true,
+        "post_repeated": true,
+        "independent_packed_gate_max_abs": 0.0,
+        "clone_outputs_exact": 288,
+        "clone_outputs_checked": 288,
+        "conditional_probability_max_abs": 3.6472288933442343e-07,
+        "pairwise_visual_score_drift_max_abs": 2.86102294921875e-06,
+        "fp64_mu_geometry_sse_max_errors": [
+          6.394884621840902e-14,
+          1.865174681370263e-14,
+          1.4210854715202004e-14
+        ]
+      },
+      "bootstrap": {
+        "replicates": 20000,
+        "seed": 20261205,
+        "attempted_joint_draws": 20000,
+        "rejected_empty_domain_joint_draws": 0,
+        "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+        "distribution": "multinomial_source_clusters_conditioned_on_all_domains_nonempty",
+        "confidence_level": 0.95,
+        "quantile_method": "linear",
+        "independent_unit": "within_model_parent_image_connected_component",
+        "joint_cluster_count": 512
+      },
+      "protocol": {
+        "status": "LOCKED_A_EVALUATION_PROTOCOL",
+        "scope": "Original 4 x 128 observed development questions, same 512 sources in all three models; no replacement or independent source claim.",
+        "canonical_panel_sha256": "a02290f4b9381759375cc1fa7288c75a8bfab245665a7d6d38a1dbd61bf8443e",
+        "identity": "CoreKV native-V Mid frozen vs original matched affine Raw-K vs same Raw-K except Q16(post correction) replacing the paid vector. Post means use FP64 inverse Hadamard of the actual refined local rows after K read operand cast (M3 BF16, M1/M2 FP16), followed by Half storage. No residual re-encoding after replacement.",
+        "event": "original greedy free EOS up to 64 tokens, M2 repetition penalty 1.05, original image-first prompt/preprocessors and exact native text states",
+        "technical": "one fixed first input per domain per model; original-affine first-logits and EOS replay against frozen streams; identity substitution, post repeat, independent dense checks and paired queries held at the raw-run first suffix decision, all layers. No native-query claim.",
+        "required": "512 paired official scores with exact original images, parent, question, N, elements and bytes per model. Byte-exact alias and all non-K-mean fields. No sequential selection by score.",
+        "primary_contrast": "CoreKV_mid minus Raw_post, per-model equal-domain macro",
+        "diagnostic_contrasts": [
+          "Raw_post minus Raw_affine",
+          "CoreKV_mid minus Raw_affine"
+        ],
+        "extra": "Report four individual domains, output length and cap-64 candidates separately; fixed-query and geometric diagnostics do not attribute a fraction of task loss.",
+        "intervals": "Direct 20000 paired source-cluster draws seed 20261205, original equal-four-domain ratio bootstrap, 95% percentile descriptive marginal CIs, no equivalence or multiplicity-adjusted inference.",
+        "source_code_sha256": {
+          "metrics.py": "98b260c766e095f2b629d603de5cfd6519a91dccaaee471f02486955bb590d47",
+          "vendor_textvqa_metric.py": "b1a8e90abbf35e32e1e6c146c36c4a47ad72b71e73011f97cc3729aa1402b4c5",
+          "round21_macro_statistics_v2.py": "e5cdcbd2a3dce4f24c0430135315385673332ad4d93489f32f6e8c1dc61d2681"
+        },
+        "reference_closure_sha256": "47b0efdab3a2413d686a0636cf402dff3c7e78db3347ee0037a3ccd0062100d3",
+        "historical_projection_sha256": {
+          "M12": "18e0d3fc56c7c9533bf39804ebfb1dde7ff6dc8aa184c39444ee6de1239473c4",
+          "M3": "b019130f1df301296db9207060148eb6d1ff16537d2dc9cd6baf357a6a3f650e"
+        }
+      },
+      "retained": {
+        "model": "M3",
+        "summary_sha256": "5f65aef5730fe09913b31e8d1cb3e18109e4c9e9e66c8a38b310b9855568633d",
+        "retention": {
+          "answers.jsonl": {
+            "size": 649218,
+            "readable": true
+          },
+          "SCORES.jsonl": {
+            "size": 419713,
+            "readable": true
+          },
+          "EOS_LEDGER.jsonl": {
+            "size": 139210,
+            "readable": true
+          }
+        },
+        "score_records_sha256": "db7609ae828e26c0598af356ce775a721e1339224c261008defc8cb9c9de6949",
+        "raw_records_exported": false,
+        "technical_and_generation_data_on_server": true
+      }
+    }
+  },
+  "diagnostic_retention": {
+    "count": 192,
+    "readable_and_size_verified": true,
+    "whole_pt_rehash_at_summary": false,
+    "ordered_private_file_commitment": "f0eb13e3eb8ac34a5d75022536d53b5aa525287b670a134a093b839980690876"
+  },
+  "diagnostic_source_digest": "05a65111718ef8316e41b5c89e06e05028775a876e9ceaffe660017a33ca232d",
+  "diagnostic_reproduction_max_error": 1.7763568394002505e-15,
+  "diagnostic_bootstrap": {
+    "replicates": 20000,
+    "seed": 20261205,
+    "attempted_joint_draws": 20000,
+    "rejected_empty_domain_joint_draws": 0,
+    "empty_domain_policy": "reject_entire_joint_draw_and_redraw",
+    "distribution": "multinomial source clusters, conditioned jointly on all identified requested domain/metric/fixed-head denominator patterns nonempty",
+    "confidence_level": 0.95,
+    "quantile_method": "linear",
+    "independent_unit": "global domain-qualified parent/image connected component; shared source same draw across all models",
+    "joint_cluster_count": 64,
+    "linked_models_not_independent_n": true,
+    "denominator_patterns": 4,
+    "numpy_version": "1.26.4",
+    "weight_matrix_sha256": "b001662e6bea2705269acb614fbefba639a3194f73b47319b30eb25bbea4fb1d",
+    "reuse": "original macro-v2 bootstrap code object; only observes accepted cluster weights",
+    "metric_scale": "original unbounded units; no score scaling"
+  },
+  "observed_overlap": {
+    "registered_fixed_queries_per_model": 64,
+    "formal_sources_per_model": 512,
+    "shared_dataset_image_question_sha256": 12,
+    "shared_by_domain": {
+      "infovqa": 6,
+      "docvqa": 1,
+      "textvqa": 3,
+      "chartqa": 2
+    },
+    "same_within_each_of_three_models": true,
+    "distinct_images_from_same_parent_not_tested": true,
+    "fixed_registry_sha256": "b34d59c1051949d3ace6a6305a1e7d168dfe7e7f2d8dc3abc32aeb11b6fdccbf",
+    "task_panel_sha256": "a02290f4b9381759375cc1fa7288c75a8bfab245665a7d6d38a1dbd61bf8443e",
+    "code_sha256": "706156cd7fe52aa5ee20cd8f3010cd1564ece86484dcb05cfe2af38c3207e97a"
+  },
+  "M1_technical_recheck": {
+    "technical_sources": 4,
+    "post_EOS": 1,
+    "post_cap": 3,
+    "all_checked_full_vocab_steps": 589,
+    "all_full_vocab_finite": true,
+    "original_first_logits_and_tokens_exact": true,
+    "post_repeat_each_step_hash_exact": true,
+    "max_dense_numerical_residual": 8.526512829121202e-14,
+    "dense_checked_layers": 112,
+    "half_coordinate_disagreements": 0,
+    "mean_key_MSE": {
+      "mse_raw": 41.91583547275839,
+      "mse_offset_removed": 39.5882466950983,
+      "mse_post": 3.53226316769664,
+      "mse_reverse_sign": 147.762819838752
+    },
+    "additional_technical_generations": 12,
+    "formal_predictions_added": 0,
+    "technical_only": true,
+    "wall_s_including_load": 117.28717939392664,
+    "peak_allocated_B": 16434295296
+  }
+}
