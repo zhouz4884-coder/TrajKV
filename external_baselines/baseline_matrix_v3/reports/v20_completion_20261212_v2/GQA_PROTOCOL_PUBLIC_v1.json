@@ -1,0 +1,74 @@
+{
+  "schema": "trajkv.v20.public.GQA_three_views_protocol.v1",
+  "frozen_before_new_views": true,
+  "source_protocol_sha256": "f1076adccd4ab08f1436ffdd5beeecbdca93a5562dad421acc148e34c3654875",
+  "models": {
+    "M1": "InternVL3-8B, native FP16",
+    "M2": "Qwen2.5-VL-7B-Instruct, native FP16"
+  },
+  "dataset": "GQA",
+  "source_count_shared_by_models": 256,
+  "views": {
+    "first3": [
+      0,
+      1,
+      2
+    ],
+    "fourth": [
+      3
+    ],
+    "all4": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "expected_question_counts": {
+    "first3": 768,
+    "fourth": 256,
+    "all4": 1024
+  },
+  "method_order": [
+    "FP16",
+    "KIVI_g32_R32",
+    "KIVI_g128_R0",
+    "KVzip",
+    "C_final_VID_C_mid_v1"
+  ],
+  "C_frozen_method_sha256": "d29b1d5e058e51431c0f906a28a42630fb89cdef9b450f48c66f1fc3067e86ee",
+  "primary_contrasts": [
+    [
+      "C_final_VID_C_mid_v1",
+      "KVzip"
+    ],
+    [
+      "C_final_VID_C_mid_v1",
+      "FP16"
+    ]
+  ],
+  "repetitions": 20000,
+  "alpha": 0.05,
+  "bootstrap_unit": "original source_cluster_id, each resampled source retains all selected slots and paired methods",
+  "estimand": "sum scores or paired score differences divided by selected question count",
+  "interval": "two sided source cluster percentile bootstrap",
+  "statistics_helper_sha256": "d9aba8a347b792e4d3525358d792bfc061f559499fa8588ed886a646057f3010",
+  "community_scorer_sha256": "af1e163ca90c4e06022268665563e69cb8d13e4a640a60f67af9575448f18818",
+  "new_view_quality_seed_key": [
+    "V20_GQA_view_quality_v1",
+    "MODEL",
+    "VIEW",
+    "ARM"
+  ],
+  "new_view_paired_seed_key": [
+    "V20_GQA_view_paired_v1",
+    "MODEL",
+    "VIEW",
+    "C_final_VID_C_mid_v1",
+    "REFERENCE"
+  ],
+  "all4_seed_keys": "reuse original R20_multiquery_quality and R20_multiquery_paired keys; exact reproduction guard before decomposition",
+  "fee_rule": "One immutable visual prefix per original source. Reuse the same 256-prefix fee contract for all three views; do not multiply by question count.",
+  "heldout_history": "fourth question historically excluded from early representation selection; full final pool already observed, not blind new confirmation",
+  "raw_records_public": false
+}
